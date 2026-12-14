@@ -130,6 +130,71 @@ section.on{animation:fu .45s ease both}
 .dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-inline-end:6px;border:1px solid rgba(255,255,255,.4)}
 @media(max-width:800px){.grid{grid-template-columns:1fr}aside{position:fixed;right:8px;top:70px;z-index:8;}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+#s-cu [hidden]{display:none!important}
+#s-cu .cu-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+#s-cu .cu-card{text-align:right;padding:14px;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid var(--b);cursor:pointer;color:var(--t);font:inherit;display:block;transition:border-color .2s}
+#s-cu .cu-card:hover{border-color:var(--c)}
+#s-cu .cu-card b{display:block;font-size:.98rem;margin-bottom:6px}
+#s-cu .cu-card small{display:block;color:var(--m);font-size:.78rem;line-height:1.6}
+#s-cu .cu-wrap{display:grid;grid-template-columns:1fr 300px;gap:16px;align-items:start}
+#s-cu .cu-sec{border-inline-start:3px solid var(--c);padding:4px 12px 8px;margin:14px 0;background:rgba(56,189,248,.05);border-radius:8px}
+#s-cu .cu-sec h3{margin:8px 0 4px;font-size:1rem;color:var(--c)}
+#s-cu .cu-sec p{margin:6px 0;font-size:.9rem;line-height:1.9;color:var(--t)}
+#s-cu table{width:100%;border-collapse:collapse;margin:8px 0;font-size:.82rem}
+#s-cu th,#s-cu td{border:1px solid var(--b);padding:6px;text-align:right;vertical-align:top}
+#s-cu th{background:rgba(168,85,247,.14);color:#e9dcff}
+#s-cu .cu-demo{margin:8px 0 4px;font:inherit;font-size:.82rem;background:rgba(34,229,255,.12);border:1px solid rgba(34,229,255,.45);color:#bff6ff;border-radius:10px;padding:7px 12px;cursor:pointer}
+#s-cu .cu-demo:hover{background:rgba(34,229,255,.22)}
+#s-cu #custage{position:relative;min-height:440px;display:flex;justify-content:center}
+#s-cu #custage #stage{width:100%}
+#cuout .blk{margin-top:8px}
+#s-cu .cu-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+#tube.mirror{box-shadow:inset 0 0 0 3px rgba(235,235,235,.55),inset 0 0 26px rgba(255,255,255,.75),0 0 24px rgba(34,229,255,.25)}
+#tube.mirror::after{content:'';position:absolute;inset:0;width:auto;height:auto;border-radius:0 0 48px 48px;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.5) 44%,rgba(220,220,220,.8) 50%,rgba(255,255,255,.35) 56%,transparent 70%);pointer-events:none;animation:mir .9s ease-out}
+@keyframes mir{from{opacity:0}to{opacity:1}}
+#fx{position:absolute;left:50%;bottom:292px;width:64px;height:84px;transform:translateX(-50%);opacity:0;pointer-events:none;z-index:3}
+#fx.fire{opacity:1;border-radius:50% 50% 44% 44%/72% 72% 28% 28%;background:radial-gradient(50% 66% at 50% 100%,#fff 0 8%,var(--fx) 34%,transparent 72%);box-shadow:0 0 26px var(--fx);animation:fl .34s ease-in-out infinite alternate}
+@keyframes fl{from{transform:translateX(-50%) scale(1,1)}to{transform:translateX(-50%) scale(.9,1.14)}}
+#fx.bead{opacity:1;width:30px;height:30px;bottom:298px;border-radius:50%;background:radial-gradient(circle at 34% 30%,#fff,var(--fx) 58%,rgba(0,0,0,.4));box-shadow:0 0 18px var(--fx);animation:bd 1.8s ease-in-out infinite}
+@keyframes bd{50%{transform:translateX(-50%) scale(1.09)}}
+#fx.spot{opacity:1;width:46px;height:22px;bottom:250px;border-radius:50%;background:radial-gradient(ellipse at 50% 50%,var(--fx),transparent 72%);filter:blur(1px);box-shadow:0 0 14px var(--fx)}
+#fx.ring{opacity:1;width:84px;height:14px;bottom:126px;border-radius:50%;background:radial-gradient(ellipse at 50% 50%,var(--fx) 0 36%,transparent 74%);filter:blur(.6px);box-shadow:0 0 12px var(--fx)}
+#cuout .stp{background:rgba(34,229,255,.06);border:1px dashed rgba(34,229,255,.35);border-radius:10px;padding:8px 12px;margin:8px 0}
+#cuout .stp b{color:#bff6ff;font-size:.85rem}
+#cuout .stp ol{margin:6px 0 0;padding-inline-start:18px;font-size:.84rem;line-height:1.85}
+@media(max-width:800px){#s-cu .cu-wrap{grid-template-columns:1fr}}
+/* ===== بنك الأسئلة ===== */
+#s-cu .qz-sec{border-inline-start-color:#f59e0b;background:rgba(245,158,11,.06)}
+#s-cu .qz-sec h3{color:#fbbf24}
+#s-cu .qz-intro{font-size:.84rem}
+#s-cu .qz-tabs{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+#s-cu .qz-tabs button{font:inherit;font-size:.82rem;padding:7px 14px;border-radius:10px;border:1px solid var(--b);background:rgba(255,255,255,.04);color:var(--m);cursor:pointer}
+#s-cu .qz-tabs button.on{background:rgba(245,158,11,.18);border-color:#f59e0b;color:#fde68a}
+#s-cu .qz{border:1px solid var(--b);border-radius:12px;padding:10px 12px;margin:10px 0;background:rgba(255,255,255,.02)}
+#s-cu .qz.ok{border-color:rgba(34,197,94,.6)}
+#s-cu .qz.no{border-color:rgba(239,68,68,.6)}
+#s-cu .qz-q{font-size:.9rem;line-height:1.9;margin-bottom:8px}
+#s-cu .qz-n{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:rgba(245,158,11,.2);color:#fbbf24;font-size:.76rem;margin-inline-end:6px}
+#s-cu .rz{font-size:.68rem;background:rgba(168,85,247,.18);border:1px solid rgba(168,85,247,.5);color:#e9d5ff;border-radius:6px;padding:1px 6px;white-space:nowrap}
+#s-cu .qz-opts{display:flex;flex-direction:column;gap:6px}
+#s-cu .qz-opts.two{flex-direction:row}
+#s-cu .qz-opts.two button{flex:1}
+#s-cu .qz-opts button{font:inherit;font-size:.84rem;text-align:right;padding:8px 12px;border-radius:9px;border:1px solid var(--b);background:rgba(255,255,255,.03);color:var(--t);cursor:pointer;transition:.15s}
+#s-cu .qz-opts button:hover:not(:disabled){border-color:#f59e0b;background:rgba(245,158,11,.1)}
+#s-cu .qz-opts button:disabled{cursor:default;opacity:.85}
+#s-cu .qz-opts button.ok{border-color:#22c55e;background:rgba(34,197,94,.14);color:#bbf7d0}
+#s-cu .qz-opts button.no{border-color:#ef4444;background:rgba(239,68,68,.12);color:#fecaca}
+#s-cu .qz-fb{font-size:.82rem;line-height:1.9;margin-top:8px;padding:8px 10px;border-radius:9px;background:rgba(255,255,255,.03)}
+#s-cu .qz-fb.ok{color:#bbf7d0}
+#s-cu .qz-fb.no{color:#fecaca}
+#s-cu .qz-reveal{font:inherit;font-size:.8rem;padding:6px 12px;border-radius:9px;border:1px solid rgba(245,158,11,.5);background:rgba(245,158,11,.12);color:#fde68a;cursor:pointer}
+#s-cu .qz-ans{font-size:.86rem;line-height:1.95;margin-top:8px;padding:10px;border-radius:9px;background:rgba(34,229,255,.05);border:1px dashed rgba(34,229,255,.3)}
+#s-cu .qz-ans b{color:#bff6ff}
+#s-cu .qz-score{font-size:.84rem;margin:12px 0 4px;padding:8px 12px;border-radius:9px;background:rgba(34,229,255,.07);border:1px solid rgba(34,229,255,.25);color:#bff6ff}
+#s-cu .qz-note{font-size:.82rem;color:var(--m)}
+#s-cu .qz-jump{border-color:rgba(245,158,11,.5);background:rgba(245,158,11,.12);color:#fde68a}
+#s-cu .qz-jump:hover{background:rgba(245,158,11,.22)}
 </style></head><body>
 <div id="splash"><div class="lg">A</div><div class="lt">A-Lab</div></div>
 <div id="gate" role="dialog" aria-modal="true" aria-labelledby="gt"><form class="gc glass" id="gf" novalidate>
@@ -155,7 +220,7 @@ section.on{animation:fu .45s ease both}
 <div class="lbl">٢) اختر الكاشف</div><div class="chips" id="rea"></div>
 <div style="display:flex;gap:8px;flex-wrap:wrap"><button id="go" disabled>🧴 اسكب الكاشف</button><button id="nx" style="display:none"></button><button id="rs">↺ أنبوبة جديدة</button><button id="sn" class="on">🔊 صوت</button></div>
 <div class="out" id="out"></div></div>
-<div id="stage"><div id="dropper"><i id="stream"></i></div><div id="tube"><div id="liq"></div><div id="cloud"></div><div id="ppt"></div><div id="bub"></div><div class="sc"></div></div></div></div></section>
+<div id="stage"><div id="dropper"><i id="stream"></i></div><div id="tube"><div id="liq"></div><div id="cloud"></div><div id="ppt"></div><div id="bub"></div><div class="sc"></div></div><div id="fx"></div></div></div></section>
 <section id="s-fr"><h2>تجارب حرة (خارج المنهج)</h2><div class="grid"><div>
 <div class="lbl">١) اختر الكاتيون (في الأنبوبة)</div><div class="chips" id="fcat"></div>
 <div class="ex" id="finf" style="display:none;margin:0 0 12px"></div>
@@ -173,7 +238,7 @@ section.on{animation:fu .45s ease both}
 <div class="ex" id="bt">اختر فلزًا لتلوين الخرزة.</div></div>
 <svg id="bs" viewBox="0 0 300 300" width="300" style="max-width:100%"><line x1="150" y1="300" x2="150" y2="160" stroke="#cbd2e6" stroke-width="3"/><circle cx="150" cy="130" r="30" fill="none" stroke="#cbd2e6" stroke-width="3"/><circle id="bead" cx="150" cy="130" r="25" fill="rgba(220,235,255,.35)" stroke="rgba(255,255,255,.65)" stroke-width="2"/></svg></div></section>
 <section id="s-qz"><h2>بنك أسئلة «علل» — اضغط على البطاقة لقلبها</h2><div class="cards" id="cards"></div></section>
-<section id="s-ab" class="abt"><h2>عن التطبيق</h2><p><b>A-Lab</b> <span class="ver">الإصدار 1.0</span></p><p>تطبيق تعليمي لمحاكاة التحليل الوصفي للشقوق القاعدية: تفاعلات الكاتيونات، واختبار اللهب، وخرزة البوراكس، مع معادلات موزونة وشرح مبسّط.</p><p>يعمل بدون إنترنت بعد أول تحميل، وعلى الكمبيوتر والهاتف.</p><p class="ex">المحتوى للأغراض التعليمية فقط. راجع التفاعلات والملاحظات مع منهجك الرسمي ومشرف العمل، والتزم بإجراءات الأمان في المعمل الحقيقي.</p><p>الخصوصية: عند التسجيل يُحفظ اسمك وبريدك على جهازك فقط، ولا تُحفظ كلمة المرور ولا يُرسل أي شيء لأي مكان.</p><p>تطوير: <bdi>Amir El-Shaer</bdi></p><div class="lbl">للتواصل</div><div class="chips" id="abl"></div></section>
+<section id="s-cu"><h2>المنهج 2026 — دروس عملي الكيمياء</h2><p class="lbl">مرتّب حسب دروس المقرر: الاختبارات الجافة، ثم الفصل الجماعي للكاتيونات، ثم الشقوق الحامضية، ثم الكيمياء العضوية. كل درس يحتوي الشرح والمعادلات، وكل تجربة لها زر «نفّذ التجربة» يعرض خطوات التنفيذ والمشاهدة والمعادلات داخل أنبوبة اختبار.</p><div class="chips" id="cuf"></div><div id="culist" class="cu-list"></div><div id="cuview" hidden><div id="cuhead"></div><div class="cu-wrap"><div id="cubody"></div><div><div id="custage"></div><div id="cuout"></div></div></div></div></section><section id="s-ab" class="abt"><h2>عن التطبيق</h2><p><b>A-Lab</b> <span class="ver">الإصدار 1.0</span></p><p>تطبيق تعليمي لمحاكاة التحليل الوصفي للشقوق القاعدية: تفاعلات الكاتيونات، واختبار اللهب، وخرزة البوراكس، مع معادلات موزونة وشرح مبسّط.</p><p>يعمل بدون إنترنت بعد أول تحميل، وعلى الكمبيوتر والهاتف.</p><p class="ex">المحتوى للأغراض التعليمية فقط. راجع التفاعلات والملاحظات مع منهجك الرسمي ومشرف العمل، والتزم بإجراءات الأمان في المعمل الحقيقي.</p><p>الخصوصية: عند التسجيل يُحفظ اسمك وبريدك على جهازك فقط، ولا تُحفظ كلمة المرور ولا يُرسل أي شيء لأي مكان.</p><p>تطوير: <bdi>Amir El-Shaer</bdi></p><div class="lbl">للتواصل</div><div class="chips" id="abl"></div></section>
 </main></div>
 <footer id="bar" class="glass"><span>© 2026 A-Lab — جميع الحقوق محفوظة لـ <bdi>Amir El-Shaer</bdi></span><nav id="soc2" aria-label="التواصل"><a id="wa" class="sc2 so" href="#" aria-label="واتساب" title="واتساب"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.4L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c.3 2.6 3.9 6.2 6.5 6.5l1.5-1.5-2-1-1 .8c-1-.4-2-1.4-2.4-2.4l.8-1-1-2z"/></svg></a><a id="fb" class="sc2 so" href="#" aria-label="فيسبوك" title="فيسبوك"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg></a><a id="tg" class="sc2 so" href="#" aria-label="تيليجرام" title="تيليجرام"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 4 3 11l5.5 2L10 19l3-3.5 4.5 3.3z"/><path d="M8.5 13 21 4"/></svg></a><a id="ig" class="sc2 so" href="#" aria-label="إنستجرام" title="إنستجرام"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a></nav></footer>
 <script>
@@ -203,11 +268,11 @@ const R=[
 ['cr','NaOH','#7f9a82',0,'راسب رمادي مخضر من Cr(OH)3 يذوب في الزيادة.',['CrCl3 + 3NaOH → Cr(OH)3↓ (رمادي مخضر) + 3NaCl'],'هيدروكسيد الكروم أمفوتيري.',[['زِد NaOH','d','#2f9a4a','يذوب الراسب مكوّنًا محلول كروميت الصوديوم الأخضر.',['Cr(OH)3 + NaOH → NaCrO2 (محلول أخضر) + 2H2O'],'تكوّن الكروميت الذائب.'],['أضف H2O2 وسخّن','l','#e8d41a','يتحول المحلول إلى الأصفر (كرومات الصوديوم).',['2NaCrO2 + 3H2O2 + 2NaOH → 2Na2CrO4 (محلول أصفر) + 4H2O'],'يؤكسد فوق أكسيد الهيدروجين Cr³⁺ إلى Cr⁶⁺ في صورة كرومات.']]]
 ];
 // ===== الواجهة العامة =====
-const IC={home: `<path d="M3 11l9-8 9 8"/><path d="M5 10v10h5v-6h4v6h5V10"/>`, lab: `<path d="M9 3h6M10 3v6L4.5 19a1.5 1.5 0 0 0 1.3 2h12.4a1.5 1.5 0 0 0 1.3-2L14 9V3"/><path d="M7.5 15h9"/>`, fl: `<path d="M12 3c1 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 1-3 0-6 1-9z"/>`, bx: `<circle cx="12" cy="9" r="5"/><path d="M12 14v8"/>`, qz: `<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 1-1 1.7M12 17h.01"/>`, fr:`<path d="M8 3h8M9 3v5l-4 8a3 3 0 0 0 3 4h8a3 3 0 0 0 3-4l-4-8V3"/><path d="M12 12v4M10 14h4"/>`,ab: `<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5h.01"/>`};const sv=k=>`<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${IC[k]}</svg>`;
-const secs={home:'الرئيسية',lab:'المحاكي',fr:'تجارب حرة',fl:'تلوين اللهب',bx:'خرزة البوراكس',qz:'أسئلة علل',ab:'عن التطبيق'};
+const IC={home: `<path d="M3 11l9-8 9 8"/><path d="M5 10v10h5v-6h4v6h5V10"/>`, lab: `<path d="M9 3h6M10 3v6L4.5 19a1.5 1.5 0 0 0 1.3 2h12.4a1.5 1.5 0 0 0 1.3-2L14 9V3"/><path d="M7.5 15h9"/>`, fl: `<path d="M12 3c1 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 1-3 0-6 1-9z"/>`, bx: `<circle cx="12" cy="9" r="5"/><path d="M12 14v8"/>`, qz: `<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 1-1 1.7M12 17h.01"/>`, fr:`<path d="M8 3h8M9 3v5l-4 8a3 3 0 0 0 3 4h8a3 3 0 0 0 3-4l-4-8V3"/><path d="M12 12v4M10 14h4"/>`,cu: `<path d="M4 5h16v14H4z"/><path d="M4 9h16M8 13h8M8 16h5"/>`,ab: `<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5h.01"/>`};const sv=k=>`<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${IC[k]}</svg>`;
+const secs={home:'الرئيسية',cu:'المنهج 2026',lab:'المحاكي',fr:'تجارب حرة',fl:'تلوين اللهب',bx:'خرزة البوراكس',qz:'أسئلة علل',ab:'عن التطبيق'};
 function show(k){stageFor(k);if(innerWidth<=800)$('sb').classList.add('hide');document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id=='s-'+k));document.querySelectorAll('#sb [data-s]').forEach(b=>b.classList.toggle('on',b.dataset.s==k))}
 $('sb').innerHTML='<h3>الفهرس</h3>'+Object.entries(secs).map(([k,v])=>`<button data-s="${k}" onclick="show('${k}')">${sv(k)}${v}</button>`).join('')+'<h3>الكاتيونات (اختصار للمحاكي)</h3>'+Object.entries(C).map(([k,v])=>`<button onclick="show('lab');pick('${k}')">${v[0]} ${f(v[1])}</button>`).join('');
-const HC=[['lab','محاكي التحليل الرطب',`${R.length} تفاعلًا لـ ${Object.keys(C).length} كاتيونًا بمعادلات موزونة وشرح مبسّط`],['fr','تجارب حرة','اخلط أي كاتيون مع أي كاشف وشاهد اللون والمعادلة، حتى خارج المنهج'],['fl','تلوين اللهب','خمسة عناصر مع زجاجة الكوبلت الزرقاء'],['bx','خرزة البوراكس','اللهب المؤكسد والمختزل لخمسة فلزات'],['qz','أسئلة علل','بطاقات تفاعلية لمراجعة التعليلات']];
+const HC=[['cu','المنهج 2026','دروس المقرر كاملة: اختبارات جافة، كاتيونات، أنيونات، وكيمياء عضوية بتجارب تفاعلية'],['lab','محاكي التحليل الرطب',`${R.length} تفاعلًا لـ ${Object.keys(C).length} كاتيونًا بمعادلات موزونة وشرح مبسّط`],['fr','تجارب حرة','اخلط أي كاتيون مع أي كاشف وشاهد اللون والمعادلة، حتى خارج المنهج'],['fl','تلوين اللهب','خمسة عناصر مع زجاجة الكوبلت الزرقاء'],['bx','خرزة البوراكس','اللهب المؤكسد والمختزل لخمسة فلزات'],['qz','أسئلة علل','بطاقات تفاعلية لمراجعة التعليلات']];
 $('hc').innerHTML=HC.map(h=>`<button class="hcd glass" onclick="show('${h[0]}')">${sv(h[0])}<b>${h[1]}</b><span>${h[2]}</span></button>`).join('');
 if(innerWidth<=800)$('sb').classList.add('hide');
 show('home');
@@ -265,7 +330,7 @@ let S={k:null,i:-1,st:-1,lv:45,busy:0,tm:[]};
 const base=()=>(C[S.k]&&C[S.k][2])||'rgba(150,210,255,.22)';
 $('cat').innerHTML=Object.entries(C).map(([k,v])=>`<button data-k="${k}" onclick="pick('${k}')">${v[0]} ${f(v[1])}</button>`).join('');
 function setLv(v){S.lv=v;$('liq').style.height=v+'%';$('cloud').style.height=v+'%'}
-function reset(){S.tm.forEach(clearTimeout);S.tm=[];S.i=-1;S.st=-1;S.busy=0;setLv(45);$('liq').style.background=base();$('ppt').style.transition='none';$('ppt').style.height='0';$('ppt').offsetWidth;$('ppt').style.transition='';$('cloud').style.opacity=0;$('bub').innerHTML='';$('out').innerHTML='';$('nx').style.display='none';$('go').disabled=true;document.querySelectorAll('#rea button').forEach(b=>b.classList.remove('on'))}
+function reset(){S.tm.forEach(clearTimeout);S.tm=[];S.i=-1;S.st=-1;S.busy=0;setLv(45);const _tb=$('tube');if(_tb)_tb.classList.remove('mirror');const _fx=$('fx');if(_fx){_fx.className='';_fx.style.removeProperty('--fx')}$('liq').style.background=base();$('ppt').style.transition='none';$('ppt').style.height='0';$('ppt').offsetWidth;$('ppt').style.transition='';$('cloud').style.opacity=0;$('bub').innerHTML='';$('out').innerHTML='';$('nx').style.display='none';$('go').disabled=true;document.querySelectorAll('#rea button').forEach(b=>b.classList.remove('on'))}
 function pick(k){S.k=k;document.querySelectorAll('#cat button').forEach(b=>b.classList.toggle('on',b.dataset.k==k));$('rea').innerHTML=R.map((r,i)=>r[0]==k?`<button onclick="selR(${i},this)">${f(r[1])}</button>`:'').join('');reset();$('out').innerHTML=`<p class="ex">ملح ${C[k][0]}: <span dir="ltr">${f(C[k][1])}</span> — اختر الكاشف ثم اضغط «اسكب الكاشف».</p>`}
 function selR(i,el){if(S.busy)return;S.i=i;S.st=-1;document.querySelectorAll('#rea button').forEach(b=>b.classList.remove('on'));el.classList.add('on');$('go').disabled=false;$('nx').style.display='none';$('ppt').style.height='0';$('cloud').style.opacity=0;setLv(45);$('liq').style.background=base();$('out').innerHTML=''}
 const T=(fn,ms)=>S.tm.push(setTimeout(fn,ms));
@@ -362,7 +427,1109 @@ $('fgo').onclick=()=>{if(S.busy||!FS.c||!FS.a)return;const r=fres(FS.c,FS.a);$('
 $('fnx').onclick=()=>{if(S.busy||!FS.r||!FS.r.e)return;const e=FS.r.e;$('fnx').style.display='none';pour(()=>{$('ppt').style.height='0';$('cloud').style.opacity=0;$('liq').style.background=e[0]||fbase();fadd({obs:e[1],eq:e[2],x:'تكوّن أيون معقد ذائب فاختفى الراسب.'},'بزيادة الكاشف')})};
 $('frs').onclick=fReset;
 function stageFor(k){const st=$('stage');if(!st)return;stageFor.h=stageFor.h||st.parentNode;
-if(k=='fr'){$('fstage').appendChild(st);fReset()}
+if(k=='cu'){$('custage').appendChild(st)}
+else if(k=='fr'){$('fstage').appendChild(st);fReset()}
 else if(k=='lab'&&st.parentNode!==stageFor.h){stageFor.h.appendChild(st);S.k?pick(S.k):reset()}}
 if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
+/* ===== المنهج 2026 — دروس عملي الكيمياء العضوية وغير العضوية ===== */
+const CURR=[
+{k:'dry',tag:'غير عضوي',n:'١',t:'الاختبارات الجافة',s:'تلوين اللهب • خرزة البوراكس • تجويف الفحم',sec:[
+ {h:'١) اختبار تلوين اللهب',
+  p:'يُبلَّل طرف سلك بلاتين أو قضيب من الأسبستوس ثم يُغمس في الملح الصلب ويُعرَض على اللهب المؤكسد. اللون المميز يدل على العنصر الفلزي. الصوديوم يحجب ألوان غيره، لذلك يُنظر عبر زجاجة الكوبلت الزرقاء أو يُستبعد تمامًا.',
+  tbl:[['العنصر','لون اللهب','ملاحظة عملية'],['Na⁺','أصفر ذهبي لامع','لون قوي يحجب غيره'],['K⁺','بنفسجي باهت','يظهر قرمزيًا عبر زجاجة الكوبلت'],['Ca²⁺','أحمر طوبي','—'],['Sr²⁺','قرمزي','—'],['Ba²⁺','أخضر تفاحي','—'],['Li⁺','قرمزي','—'],['Cu²⁺','أخضر مزرق','—'],['Pb²⁺','أزرق باهت','—']]},
+ {h:'٢) اختبار خرزة البوراكس',
+  p:'تُسخَّن كمية صغيرة من بوراكس Na₂B₄O₇·10H₂O على طرف السلك حتى تنصهر وتكوّن خرزة زجاجية شفافة، ثم تلمس العينة وهي ساخنة. الأكاسيد الفلزية تذوب في الخرزة وتعطي ألوانًا مميزة، وتختلف في اللهب المؤكسد عن المختزل.',
+  tbl:[['الفلز','لهب مؤكسد','لهب مختزل'],['Cu','أخضر مزرق','بني محروق أو أحمر'],['Fe','أصفر إلى بني','أخضر فاتح'],['Cr','أصفر زمردي','أخضر زمردي'],['Mn','بنفسجي مزرق','عديم اللون أو وردي باهت'],['Co','أزرق غامق','أزرق غامق']],
+  eq:['Na₂B₄O₇·10H₂O → Na₂B₄O₇ + 10H₂O','CuO + B₂O₃ → Cu(BO₂)₂ (خرزة خضراء مزرقاء)']},
+ {h:'٣) اختبار تجويف الفحم',
+  p:'يُحفر تجويف صغير في قطعة فحم نباتي، توضع فيه العينة مع قليل من كربونات الصوديوم، ثم يُوجَّه اللهب المختزل على العينة. تظهر طبقة ملونة على جدار التجويف البارد تدل على الفلز.',
+  tbl:[['العنصر','الطبقة على الفحم'],['Cu','بني أو أحمر داكن'],['Pb','أصفر'],['Bi','أصفر بني'],['Sb','أبيض'],['Zn','أصفر على البارد ثم أبيض'],['Sn','أبيض']]},
+ {h:'٤) لماذا نبدأ بالاختبارات الجافة؟',
+  p:'لأنها سريعة وتستهلك كمية قليلة من العينة، وتعطي فكرة أولية عن الفلز قبل التحليل الرطب. لكنها لا تُغني عن التأكيد بالمحاليل، لأن بعض الألوان تتشابه أو تتأثر بوجود أكثر من عنصر في العينة.'}
+]},
+
+{k:'wet',tag:'غير عضوي',n:'٢',t:'أساس التحليل الرطب',s:'الإلكتروليتات • التوازن • الذوبانية • الجواهر المرسبة',sec:[
+ {h:'١) المحاليل والإلكتروليتات',
+  p:'الإلكتروليت مادة تتفكك في الماء إلى أيونات فتوصّل التيار الكهربائي. الإلكتروليت القوي يتأين تمامًا (مثل HCl وNaOH والأملاح الذائبة)، والضعيف يتأين جزئيًا (مثل CH₃COOH وNH₄OH).',
+  eq:['HCl → H⁺ + Cl⁻','CH₃COOH ⇌ CH₃COO⁻ + H⁺']},
+ {h:'٢) التفاعلات التامة والعكسية',
+  p:'التفاعل التام يسير في اتجاه واحد وينتهي باختفاء المواد المتفاعلة تقريبًا، ويُكتب بسهم واحد. التفاعل العكسي يصل إلى حالة اتزان تتساوى فيها سرعتا التفاعل الأمامي والعكسي، ويُكتب بسهم مزدوج ⇌. تكوين راسب أو غاز أو ماء يسحب التفاعل نحو التمام.',
+  eq:['Ag⁺ + Cl⁻ → AgCl↓','N₂ + 3H₂ ⇌ 2NH₃']},
+ {h:'٣) ثابت الاتزان وحاصل الإذابة',
+  p:'ثابت الاتزان K يقيس مدى سير التفاعل عند درجة حرارة ثابتة. أما حاصل الإذابة SP فهو حاصل ضرب تراكيز الأيونات في محلول مشبع، ولهذا الملح قيمة ثابتة عند درجة حرارة معينة. إذا زاد حاصل ضرب الأيونات في المحلول عن SP يترسب الملح حتى يعود إلى SP.',
+  eq:['K = [النواتج] / [المتفاعلات]','AgCl(s) ⇌ Ag⁺ + Cl⁻   SP = [Ag⁺][Cl⁻]']},
+ {h:'٤) تأثير الأيون المشترك والجوهر المعدِّل',
+  p:'إضافة أيون مشترك تزيد تركيز أحد أيونات الملح فيتجاوز حاصل الضرب SP فيترسب. الجوهر المعدِّل كاشف يضاف لرفع تركيز أيون معين أو لضبط الوسط، مثل NH₄Cl مع NH₄OH لتقليل تركيز OH⁻ ومنع ترسب هيدروكسيدات المجموعة الخامسة والسادسة مع المجموعة الثالثة.'},
+ {h:'٥) مجموعات الفصل الجماعي للكاتيونات',
+  p:'يُفصل الكاتيون بترتيب ثابت حسب ذوبانية مركباته، لأن كل مجموعة تُرسَّب بكاشف لا يرسّب أفراد المجموعات التالية تحت الظروف المضبوطة.',
+  tbl:[['المجموعة','الكاتيونات','الكاشف','الراسب'],['الأولى','Ag⁺, Pb²⁺, Hg₂²⁺','HCl مخفف','كلوريدات بيضاء'],['الثانية','Cu²⁺, Cd²⁺, Bi³⁺, Hg²⁺, As³⁺, Sb³⁺, Sn⁴⁺','H₂S في وسط حمضي','كبريتيدات'],['الثالثة','Al³⁺, Cr³⁺, Fe³⁺, Fe²⁺','NH₄OH + NH₄Cl','هيدروكسيدات'],['الرابعة','Zn²⁺, Mn²⁺, Ni²⁺, Co²⁺','H₂S في وسط قاعدي نشادري','كبريتيدات'],['الخامسة','Ba²⁺, Sr²⁺, Ca²⁺','(NH₄)₂CO₃ في وسط نشادري','كربونات'],['السادسة','Mg²⁺, Na⁺, K⁺, NH₄⁺','لا يوجد كاشف جماعي','تبقى في الراشح']]}
+]},
+
+{k:'g1',tag:'غير عضوي',n:'٣',t:'المجموعة الأولى',s:'الفضة والرصاص والزئبقوز مع HCl',sec:[
+ {h:'١) الترسيب بكاشف المجموعة',
+  p:'تُرسَّب المجموعة الأولى بإضافة حمض الهيدروكلوريك المخفف على البارد. كلوريدات هذه المجموعة شحيحة الذوبان جدًا، أما كلوريدات المجموعات الأخرى فذائبة، ولذلك تُفصل أولًا.',
+  eq:['Ag⁺ + Cl⁻ → AgCl↓ (أبيض)','Pb²⁺ + 2Cl⁻ → PbCl₂↓ (أبيض)','Hg₂²⁺ + 2Cl⁻ → Hg₂Cl₂↓ (أبيض)']},
+ {h:'٢) التمييز بين الكلوريدات الثلاثة',
+  p:'يُغسل الراسب ثم يُعامل بالماء الساخن: يذوب PbCl₂ ويعود بالتبريد بلورات لامعة، بينما لا يتأثر AgCl ولا Hg₂Cl₂. ثم يُعامل الباقي بمحلول النشادر: يذوب AgCl مكوّنًا معقدًا ذائبًا، أما Hg₂Cl₂ فيتحول إلى راسب أسود من الزئبق الحر وكلوريد الزئبق الأميني.',
+  eq:['PbCl₂↓ (بارد) ⇌ PbCl₂ (محلول ساخن) — بلورات عند التبريد','AgCl↓ + 2NH₄OH → [Ag(NH₃)₂]Cl + 2H₂O','Hg₂Cl₂ + 2NH₄OH → Hg↓ (أسود) + HgNH₂Cl↓ (أبيض) + NH₄Cl + 2H₂O']},
+ {h:'٣) تجارب تأكيدية',
+  p:'الرصاص: راسب أصفر من يوديد الرصاص يذوب في الماء الساخن، أو راسب أصفر من كرومات الرصاص. الفضة: راسب أصفر باهت من يوديد الفضة لا يذوب في النشادر. الزئبقوز: اسوداد فوري مع النشادر، أو راسب أبيض يتحول إلى أسود مع كلوريد القصديروز.',
+  tbl:[['الأيون','الكاشف','الراسب','الملاحظة'],['Pb²⁺','KI','PbI₂ أصفر','يذوب بالغليان ويعود بالتبريد'],['Pb²⁺','K₂CrO₄','PbCrO₄ أصفر','لا يذوب في حمض الخليك'],['Ag⁺','KI','AgI أصفر باهت','لا يذوب في NH₄OH'],['Hg₂²⁺','SnCl₂','Hg₂Cl₂ أبيض ثم Hg أسود','بزيادة الكاشف'],['Hg₂²⁺','NH₄OH','أسود','زئبق حر + كلوريد أميني']],
+  eq:['Pb²⁺ + 2I⁻ → PbI₂↓ (أصفر)','Ag⁺ + I⁻ → AgI↓ (أصفر باهت)','Hg₂Cl₂ + SnCl₂ → 2Hg↓ (أسود) + SnCl₄'],
+  demo:{liq:'rgba(210,230,255,.25)',ppt:['#f2d21b','أصفر ذهبي'],obs:'يترسب يوديد الرصاص الأصفر، ويذوب بالغليان ثم يعود بلورات ذهبية متلألئة بالتبريد.',eq:['Pb(NO₃)₂ + 2KI → PbI₂↓ (أصفر) + 2KNO₃','PbI₂↓ + 2KI → K₂[PbI₄] (محلول)'],x:'الرصاص يعطي راسبًا أصفر مميزًا مع KI، وهو تأكيد قوي للمجموعة الأولى.'}}
+]},
+
+{k:'g2',tag:'غير عضوي',n:'٤',t:'المجموعة الثانية',s:'كبريتيدات الوسط الحمضي وتقسيمها',sec:[
+ {h:'١) الترسيب بكاشف المجموعة',
+  p:'بعد فصل المجموعة الأولى، يُمرَّر غاز كبريتيد الهيدروجين في الوسط الحمضي. تترسب كبريتيدات المجموعة الثانية لأن حاصل إذابتها منخفض جدًا، بينما تبقى كبريتيدات المجموعتين الرابعة والخامسة ذائبة في هذا الوسط.',
+  eq:['Cu²⁺ + H₂S → CuS↓ (أسود) + 2H⁺','Cd²⁺ + H₂S → CdS↓ (أصفر) + 2H⁺','2Bi³⁺ + 3H₂S → Bi₂S₃↓ (بني غامق) + 6H⁺','Hg²⁺ + H₂S → HgS↓ (أسود) + 2H⁺','2As³⁺ + 3H₂S → As₂S₃↓ (أصفر) + 6H⁺','2Sb³⁺ + 3H₂S → Sb₂S₃↓ (برتقالي) + 6H⁺','Sn⁴⁺ + 2H₂S → SnS₂↓ (أصفر) + 4H⁺']},
+ {h:'٢) تقسيم المجموعة إلى تحت مجموعتين',
+  p:'تُعامل الكبريتيدات بمحلول كبريتيد الأمونيوم الأصفر. كبريتيدات النحاس والكادميوم والبزموث والزئبق لا تذوب (تحت المجموعة أ)، أما كبريتيدات الزرنيخ والأنتيمون والقصدير فتذوب مكوّنة أملاح ثيو ذائبة (تحت المجموعة ب).',
+  eq:['As₂S₃ + 3(NH₄)₂S → 2(NH₄)₃AsS₃','Sb₂S₃ + 3(NH₄)₂S → 2(NH₄)₃SbS₃','SnS₂ + (NH₄)₂S → (NH₄)₂SnS₃']},
+ {h:'٣) التأكيد داخل تحت المجموعة أ',
+  p:'النحاس: محلول أزرق غامق مع زيادة النشادر. الكادميوم: راسب أصفر من CdS بعد إضافة النشادر ثم H₂S. البزموث: راسب أبيض من هيدروكسيد البزموث يذوب في الحمض. الزئبقيك: راسب أسود يعطي مع SnCl₂ راسبًا أبيض يتحول إلى رمادي ثم أسود.',
+  tbl:[['الأيون','الكاشف','النتيجة'],['Cu²⁺','NH₄OH زيادة','محلول أزرق غامق [Cu(NH₃)₄]²⁺'],['Cd²⁺','NH₄OH ثم H₂S','CdS أصفر'],['Bi³⁺','NH₄OH','Bi(OH)₃ أبيض'],['Hg²⁺','SnCl₂','أبيض ثم رمادي ثم أسود (Hg)']],
+  eq:['Cu²⁺ + 4NH₃ → [Cu(NH₃)₄]²⁺ (أزرق غامق)','Cd²⁺ + S²⁻ → CdS↓ (أصفر)','2HgCl₂ + SnCl₂ → Hg₂Cl₂↓ (أبيض) + SnCl₄','Hg₂Cl₂ + SnCl₂ → 2Hg↓ (أسود) + SnCl₄'],
+  demo:{liq:'rgba(200,230,255,.22)',ppt:['#151515','أسود'],gas:1,obs:'عند تمرير H₂S في وسط حمضي يتكون راسب أسود من كبريتيد النحاس، وتتصاعد أيونات الهيدروجين في المحلول.',eq:['CuSO₄ + H₂S → CuS↓ (أسود) + H₂SO₄'],x:'الكبريتيدات شديدة الشح في الذوبان، ولذلك تترسب حتى في وسط حمضي.'}}
+]},
+
+{k:'g3',tag:'غير عضوي',n:'٥',t:'المجموعة الثالثة',s:'الألومنيوم والكروم والحديد مع النشادر',sec:[
+ {h:'١) الترسيب بكاشف المجموعة',
+  p:'بعد التخلص من H₂S بالغليان، يُضاف NH₄Cl ثم NH₄OH حتى القلوية. يترسب الألومنيوم والكروم والحديد في صورة هيدروكسيدات، بينما تبقى كاتيونات المجموعتين الرابعة والخامسة في الراشح لأن NH₄Cl يخفض تركيز OH⁻.',
+  eq:['Al³⁺ + 3NH₄OH → Al(OH)₃↓ (أبيض جيلاتيني) + 3NH₄⁺','Cr³⁺ + 3NH₄OH → Cr(OH)₃↓ (رمادي مخضر) + 3NH₄⁺','Fe³⁺ + 3NH₄OH → Fe(OH)₃↓ (بني محمر) + 3NH₄⁺','Fe²⁺ + 2NH₄OH → Fe(OH)₂↓ (أخضر باهت) + 2NH₄⁺']},
+ {h:'٢) سلوك هيدروكسيدات المجموعة',
+  p:'هيدروكسيد الألومنيوم أمفوتيري يذوب في الصودا الكاوية مكوّنًا ألومينات، وهيدروكسيد الكروم أمفوتيري أيضًا يذوب مكوّنًا كروميت أخضر، ثم يتأكسد بفوق أكسيد الهيدروجين إلى كرومات صفراء. هيدروكسيد الحديدوز يتأكسد بالهواء إلى هيدروكسيد الحديديك البني.',
+  eq:['Al(OH)₃ + NaOH → NaAlO₂ + 2H₂O','Cr(OH)₃ + NaOH → NaCrO₂ + 2H₂O','2NaCrO₂ + 3H₂O₂ + 2NaOH → 2Na₂CrO₄ (أصفر) + 4H₂O','4Fe(OH)₂ + O₂ + 2H₂O → 4Fe(OH)₃']},
+ {h:'٣) تجارب تأكيدية',
+  p:'الحديديك: لون أحمر دموي مع ثيوسيانات البوتاسيوم، وراسب أزرق بروسيا مع حديدوسيانيد البوتاسيوم. الحديدوز: راسب أزرق تيرنبول مع حديديسيانيد البوتاسيوم. الألومنيوم: راسب أبيض جيلاتيني يذوب في NaOH. الكروم: لون أخضر يتحول إلى أصفر بعد الأكسدة.',
+  tbl:[['الأيون','الكاشف','النتيجة'],['Fe³⁺','KSCN','أحمر دموي'],['Fe³⁺','K₄[Fe(CN)₆]','أزرق بروسيا'],['Fe²⁺','K₃[Fe(CN)₆]','أزرق تيرنبول'],['Al³⁺','NaOH زيادة','ذوبان الراسب (ألومينات)'],['Cr³⁺','NaOH ثم H₂O₂','أخضر ثم أصفر (كرومات)']],
+  eq:['Fe³⁺ + 3SCN⁻ → Fe(SCN)₃ (أحمر دموي)','4Fe³⁺ + 3[Fe(CN)₆]⁴⁻ → Fe₄[Fe(CN)₆]₃↓ (أزرق بروسيا)','3Fe²⁺ + 2[Fe(CN)₆]³⁻ → Fe₃[Fe(CN)₆]₂↓ (أزرق تيرنبول)'],
+  demo:{liq:'rgba(255,235,210,.2)',ppt:['#8b3a14','بني محمر'],obs:'يترسب هيدروكسيد الحديديك البني المحمر، ولا يذوب في زيادة النشادر.',eq:['FeCl₃ + 3NH₄OH → Fe(OH)₃↓ (بني محمر) + 3NH₄Cl'],x:'لون الراسب البني المحمر علامة مميزة للحديديك داخل المجموعة الثالثة.'}}
+]},
+
+{k:'g4',tag:'غير عضوي',n:'٦',t:'المجموعة الرابعة',s:'الزنك والمنجنيز والنيكل والكوبلت',sec:[
+ {h:'١) الترسيب بكاشف المجموعة',
+  p:'بعد فصل المجموعة الثالثة، يُضاف NH₄Cl وNH₄OH حتى القلوية ثم يُمرَّر H₂S. في الوسط القاعدي النشادري يرتفع تركيز أيون الكبريتيد فيترسب الزنك والمنجنيز والنيكل والكوبلت في صورة كبريتيدات.',
+  eq:['Zn²⁺ + S²⁻ → ZnS↓ (أبيض)','Mn²⁺ + S²⁻ → MnS↓ (وردي لحمي)','Ni²⁺ + S²⁻ → NiS↓ (أسود)','Co²⁺ + S²⁻ → CoS↓ (أسود)']},
+ {h:'٢) تجارب تأكيدية',
+  p:'الزنك: كبريتيد أبيض يذوب في HCl ولا يترسب في الوسط الحمضي. المنجنيز: أكسدة Mn²⁺ إلى برمنجنات بنفسجية بواسطة PbO₂ في وجود HNO₃ مركز. النيكل: راسب أحمر من ثنائي ميثيل جليوكسيم في وسط نشادري. الكوبلت: معقد أزرق مع ثيوسيانات الأمونيوم في وجود كحول الأميل.',
+  tbl:[['الأيون','الكاشف','النتيجة'],['Zn²⁺','H₂S في وسط قلوي','ZnS أبيض'],['Mn²⁺','PbO₂ + HNO₃ مركز','محلول بنفسجي (MnO₄⁻)'],['Ni²⁺','ثنائي ميثيل جليوكسيم','راسب أحمر'],['Co²⁺','NH₄SCN + كحول أميل','لون أزرق']],
+  eq:['2Mn²⁺ + 5PbO₂ + 4H⁺ → 2MnO₄⁻ (بنفسجي) + 5Pb²⁺ + 2H₂O','Ni²⁺ + 2C₄H₈N₂O₂ → Ni(C₄H₇N₂O₂)₂↓ (أحمر) + 2H⁺','Co²⁺ + 4SCN⁻ → [Co(SCN)₄]²⁻ (أزرق)'],
+  demo:{liq:'rgba(255,225,225,.2)',ppt:['#f5f5f5','أبيض'],gas:1,obs:'يتكون راسب أبيض من كبريتيد الزنك في الوسط القاعدي النشادري.',eq:['ZnSO₄ + (NH₄)₂S → ZnS↓ (أبيض) + (NH₄)₂SO₄'],x:'ZnS يذوب في الحمض المخفف، لذلك لا يترسب في مجموعة H₂S الحمضية.'}}
+]},
+
+{k:'g5',tag:'غير عضوي',n:'٧',t:'المجموعة الخامسة',s:'الباريوم والاسترانشيوم والكالسيوم',sec:[
+ {h:'١) الترسيب بكاشف المجموعة',
+  p:'بعد فصل المجموعة الرابعة، يُضاف كربونات الأمونيوم في وسط نشادري. تترسب كربونات الباريوم والاسترانشيوم والكالسيوم، بينما تبقى أملاح المغنيسيوم والصوديوم والبوتاسيوم والأمونيوم ذائبة.',
+  eq:['Ba²⁺ + CO₃²⁻ → BaCO₃↓ (أبيض)','Sr²⁺ + CO₃²⁻ → SrCO₃↓ (أبيض)','Ca²⁺ + CO₃²⁻ → CaCO₃↓ (أبيض)']},
+ {h:'٢) التمييز بين أفراد المجموعة',
+  p:'تُستخدم ألوان اللهب أولًا: الباريوم أخضر تفاحي، الاسترانشيوم قرمزي، الكالسيوم أحمر طوبي. ثم تُذاب الكربونات في حمض الخليك وتُجرى تجارب تأكيدية: كرومات الباريوم صفراء، كرومات الاسترانشيوم صفراء في المحاليل المركزة فقط، وأكسالات الكالسيوم بيضاء.',
+  tbl:[['الأيون','الكاشف','النتيجة'],['Ba²⁺','K₂CrO₄','BaCrO₄ أصفر'],['Sr²⁺','K₂CrO₄ مركز','SrCrO₄ أصفر (بعد إزالة Ba)'],['Ca²⁺','(NH₄)₂C₂O₄','CaC₂O₄ أبيض'],['Ba²⁺','لهب','أخضر تفاحي'],['Sr²⁺','لهب','قرمزي'],['Ca²⁺','لهب','أحمر طوبي']],
+  eq:['Ba²⁺ + CrO₄²⁻ → BaCrO₄↓ (أصفر)','Ca²⁺ + C₂O₄²⁻ → CaC₂O₄↓ (أبيض)'],
+  demo:{liq:'rgba(255,250,225,.2)',ppt:['#f5f5f5','أبيض'],obs:'يترسب كربونات الكالسيوم البيضاء عند إضافة كربونات الأمونيوم في وسط نشادري.',eq:['CaCl₂ + (NH₄)₂CO₃ → CaCO₃↓ (أبيض) + 2NH₄Cl'],x:'الكربونات البيضاء تؤكد وجود المجموعة الخامسة، ثم يُميَّز كل أيون باللهب والكاشف الخاص.'}}
+]},
+
+{k:'g6',tag:'غير عضوي',n:'٨',t:'المجموعة السادسة',s:'المغنيسيوم والصوديوم والبوتاسيوم والأمونيوم',sec:[
+ {h:'١) خصائص المجموعة',
+  p:'لا يوجد كاشف جماعي لهذه المجموعة لأن كربوناتها وبعض أملاحها ذائبة. تبقى في الراشح بعد فصل المجموعة الخامسة، ويُكشف عن كل أيون على حدة.',
+  eq:['Mg²⁺ + NH₄OH + HPO₄²⁻ → MgNH₄PO₄↓ (أبيض بلوري) + H₂O','NH₄⁺ + OH⁻ → NH₃↑ + H₂O']},
+ {h:'٢) الكشف عن كل أيون',
+  p:'المغنيسيوم: راسب أبيض بلوري من فوسفات الأمونيوم والمغنيسيوم بعد إضافة NH₄OH وNa₂HPO₄. الأمونيوم: رائحة نشادر مع NaOH وتزرق ورقة دوار الشمس الحمراء. الصوديوم: لهب أصفر ذهبي. البوتاسيوم: لهب بنفسجي، ويُأكد براسب أصفر مع كوبالتينيتريت الصوديوم.',
+  tbl:[['الأيون','الكاشف','النتيجة'],['Mg²⁺','Na₂HPO₄ + NH₄OH','MgNH₄PO₄ أبيض بلوري'],['NH₄⁺','NaOH + تسخين','NH₃ رائحة نفاذة'],['Na⁺','لهب','أصفر ذهبي'],['K⁺','لهب + زجاجة كوبلت','بنفسجي'],['K⁺','Na₃[Co(NO₂)₆]','راسب أصفر']],
+  eq:['2K⁺ + Na₃[Co(NO₂)₆] → K₂Na[Co(NO₂)₆]↓ (أصفر) + 2Na⁺'],
+  demo:{liq:'rgba(220,255,230,.18)',gas:1,obs:'تتصاعد رائحة النشادر النفاذة عند تسخين ملح الأمونيوم مع هيدروكسيد الصوديوم.',eq:['NH₄Cl + NaOH → NaCl + NH₃↑ + H₂O'],x:'رائحة النشادر وتزرق ورقة دوار الشمس الحمراء تأكيد بسيط وسريع لأيون الأمونيوم.'}}
+]},
+
+{k:'ani',tag:'غير عضوي',n:'٩',t:'الشقوق الحامضية (الأنيونات)',s:'ثلاث مجموعات حسب الكاشف',sec:[
+ {h:'١) تقسيم الأنيونات',
+  p:'تُقسم الشقوق الحامضية حسب تفاعلها مع الحمض المخفف والمركز إلى ثلاث مجموعات. المجموعة الأولى تُعطي غازًا مع HCl المخفف، والثانية تتفاعل مع H₂SO₄ المركز، والثالثة لا تتأثر بالحمض المخفف ولا المركز وتُكشف على المحلول المتعادل.',
+  tbl:[['المجموعة','الأنيونات','التجربة الأساسية'],['أ','CO₃²⁻, HCO₃⁻, S²⁻, SO₃²⁻, S₂O₃²⁻, NO₂⁻','HCl مخفف: فوران أو غاز'],['ب','Cl⁻, Br⁻, I⁻, NO₃⁻, C₂O₄²⁻','H₂SO₄ مركز: أبخرة أو غاز'],['ج','SO₄²⁻, PO₄³⁻','لا تفاعل مع الحمضين']]},
+ {h:'٢) المجموعة الأولى: HCl المخفف',
+  p:'يُضاف HCl مخفف إلى الملح الصلب. يتصاعد غاز يعكّر ماء الجير في حالة الكربونات والبيكربونات، أو يعطي رائحة البيض الفاسد في حالة الكبريتيد، أو رائحة خانقة في حالة الكبريتيت، أو راسب كبريت أصفر في حالة الثيوكبريتات.',
+  eq:['CO₃²⁻ + 2H⁺ → H₂O + CO₂↑','HCO₃⁻ + H⁺ → H₂O + CO₂↑','S²⁻ + 2H⁺ → H₂S↑','SO₃²⁻ + 2H⁺ → H₂O + SO₂↑','S₂O₃²⁻ + 2H⁺ → S↓ (أصفر) + H₂O + SO₂↑']},
+ {h:'٣) المجموعة الثانية: H₂SO₄ المركز',
+  p:'يُضاف حمض الكبريتيك المركز مع التسخين. الكلوريد يعطي أبخرة بيضاء من HCl، والبروميد أبخرة بنية من Br₂، واليوديد أبخرة بنفسجية من I₂، والنترات أبخرة بنية من NO₂، والأكسالات غازي CO وCO₂.',
+  eq:['Cl⁻ + H₂SO₄ → HCl↑ + HSO₄⁻','2NaBr + 2H₂SO₄ → Na₂SO₄ + SO₂ + Br₂↑ (بني) + 2H₂O','2NaI + 2H₂SO₄ → Na₂SO₄ + SO₂ + I₂↑ (بنفسجي) + 2H₂O','NaNO₃ + H₂SO₄ → NaHSO₄ + HNO₃','4HNO₃ → 4NO₂↑ (بني) + O₂↑ + 2H₂O (بالتسخين)'],
+  demo:{liq:'rgba(255,240,220,.18)',gas:1,obs:'يتصاعد غاز ثاني أكسيد الكربون على شكل فقاعات، ويعكّر ماء الجير الأبيض.',eq:['Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂↑','CO₂ + Ca(OH)₂ → CaCO₃↓ (أبيض) + H₂O'],x:'الفوران مع HCl المخفف أول دليل على الكربونات أو البيكربونات. للتمييز: الكربونات تعطي راسبًا أبيض مع كبريتات المغنيسيوم على البارد، أما البيكربونات فلا ترسب على البارد وتعطي الراسب بعد التسخين.'}},
+ {h:'٤) المجموعة الثالثة: الكشف على المحلول المتعادل',
+  p:'الكبريتات: راسب أبيض من كبريتات الباريوم لا يذوب في الأحماض المعدنية. الفوسفات: راسب أصفر كناري من فوسفوموليبدات الأمونيوم في وجود حمض النيتريك. كما تُستخدم نترات الفضة لتأكيد الهاليدات: كلوريد أبيض يذوب في النشادر، بروميد أصفر باهت شحيح الذوبان، يوديد أصفر لا يذوب.',
+  eq:['SO₄²⁻ + Ba²⁺ → BaSO₄↓ (أبيض)','PO₄³⁻ + 3NH₄⁺ + 12MoO₄²⁻ + 24H⁺ → (NH₄)₃PO₄·12MoO₃↓ (أصفر) + 12H₂O','Ag⁺ + Cl⁻ → AgCl↓ (أبيض)','Ag⁺ + Br⁻ → AgBr↓ (أصفر باهت)','Ag⁺ + I⁻ → AgI↓ (أصفر)'],
+  demo:{liq:'rgba(240,250,255,.2)',ppt:['#f5f5f5','أبيض'],obs:'يترسب كبريتات الباريوم البيضاء، ولا يذوب الراسب في حمض النيتريك المخفف.',eq:['BaCl₂ + Na₂SO₄ → BaSO₄↓ (أبيض) + 2NaCl'],x:'عدم ذوبان BaSO₄ في الأحماض يميز الكبريتات عن الكربونات والكبريتيت.'}},
+ {h:'٥) اختبار الحلقة السمراء للنترات',
+  p:'يُضاف محلول كبريتات الحديدوز حديث التحضير إلى محلول النترات، ثم يُسكب حمض الكبريتيك المركز بحرص على جدار الأنبوبة. تتكون حلقة بنية سمراء عند سطح الانفصال تدل على النترات.',
+  eq:['NO₃⁻ + 3Fe²⁺ + 4H⁺ → NO + 3Fe³⁺ + 2H₂O','Fe²⁺ + NO → [Fe(NO)]²⁺ (بني)']}
+]},
+
+{k:'unk',tag:'غير عضوي',n:'١٠',t:'تحليل مخلوط مجهول',s:'خطوات الكشف عن الكاتيونات والأنيونات',sec:[
+ {h:'١) ترتيب العمل',
+  p:'تُجرى الاختبارات الجافة أولًا (الحالة واللون والرائحة وتلوين اللهب)، ثم يُختبر ذوبان المخلوط في الماء وحمض الهيدروكلوريك المخفف وحمض النيتريك المخفف والماء الملكي. بعد الحصول على محلول متعادل تُكشف الأنيونات ثم الكاتيونات.',
+  tbl:[['الخطوة','ما يُفعل','الغرض'],['١','اختبارات جافة ولون ولهب','توقع أولي للعناصر'],['٢','تجربة الذوبان','اختيار المذيب المناسب'],['٣','كشف الأنيونات','تحديد الشق الحامضي'],['٤','فصل الكاتيونات I إلى VI','تحديد الشق القاعدي'],['٥','تجارب تأكيدية','إثبات كل أيون على حدة']]},
+ {h:'٢) تجهيز المحلول المتعادل',
+  p:'إذا ذاب المخلوط في الماء فالمحلول متعادل مباشرة. إذا احتاج حمضًا أو ماء ملكيًا، يُسخَّن حتى الجفاف للتخلص من الحموضة، ثم يُضاف ماء مقطر ويُعادل بالنشادر حتى القلوية الخفيفة، ويُغلى لطرد النشادر الزائد. الراشح الناتج هو المحلول المتعادل.',
+  eq:['الماء الملكي: 3HCl + HNO₃ → NOCl + Cl₂ + 2H₂O']},
+ {h:'٣) قواعد مهمة',
+  p:'لا يُختبر الأنيون على محلول حمضي قوي، ولا يُختبر الكاتيون قبل التخلص من H₂S بالغليان. يجب ترسيب كل مجموعة تمامًا قبل الانتقال إلى التالية، وعدم إضافة كاشف المجموعة التالية قبل التأكد من عدم وجود راسب. تُدوَّن كل المشاهدات في جدول منظم.',
+  tbl:[['المجموعة','الكاشف','الراسب الدال'],['I','HCl مخفف','كلوريدات بيضاء'],['II','H₂S حمضي','كبريتيدات ملونة'],['III','NH₄OH + NH₄Cl','هيدروكسيدات'],['IV','H₂S نشادري','كبريتيدات'],['V','(NH₄)₂CO₃','كربونات بيضاء'],['VI','لا كاشف','Na, K, NH₄, Mg']]}
+]},
+
+{k:'sol',tag:'عضوي',n:'١١',t:'الذوبان وتصنيف المركبات العضوية',s:'المجموعات السبع • المذيبات • اختبارات الذوبان',sec:[
+ {h:'١) لماذا ندرس الذوبان؟',
+  p:'الذوبان هو الخطوة الأولى للتعرف على مركب عضوي مجهول. المركب الذي يذوب في الماء والإيثر يكون فردًا أوليًا في سلسلته (أقل من خمس ذرات كربون). أما المركبات الكبيرة فتذوب في مذيبات عضوية أو تتفاعل كيميائيًا مع القلويات والأحماض.',
+  p2:'المذيبات المستخدمة: الماء، الإيثر، هيدروكسيد الصوديوم 5%، بيكربونات الصوديوم 5%، حمض الهيدروكلوريك 5%، وحمض الكبريتيك المركز.'},
+ {h:'٢) شجرة التصنيف',
+  p:'تُختبر العينة في الماء أولًا. إذا ذابت، تُختبر في الإيثر. إذا لم تذب في الماء، تُختبر في NaOH ثم NaHCO₃ ثم HCl ثم H₂SO₄ المركز. النتيجة تضع المركب في واحدة من سبع مجموعات.',
+  tbl:[['المجموعة','الذوبان','أمثلة'],['S1','ماء + إيثر','كحولات وأحماض وأمينات أولية صغيرة'],['S2','ماء فقط','أملاح الأحماض والأمينات، مركبات عديدة المجموعات'],['A1','NaOH + NaHCO₃','أحماض كربوكسيلية وفينولات مستبدلة بسالب'],['A2','NaOH فقط','فينولات، أكسيمات، إيميدات، نيترو، ثيولات'],['B','HCl مخفف','أمينات، مركبات أمفوتيرية، أملاح قليلة الذوبان'],['N1','H₂SO₄ مركز','ألكينات، ألكاينات، أروماتيات بألكيل، ألدهيدات وكيتونات كبيرة'],['N2','لا يذوب في أيٍّ','ألكانات، سيكلوألكانات، هاليدات ألكيل، إيثرات أروماتية']]},
+ {h:'٣) اختبارات الذوبان العملية',
+  p:'تُؤخذ 0.1 جم من الصلب أو 0.2 مل من السائل مع 3 مل من المذيب وتُرج جيدًا. تُسجَّل الملاحظات: ذاب / لم يذب / ذاب جزئيًا، مع ملاحظة الفوران أو تغير اللون أو الحرارة أو الراسب. الأنبوبة المستخدمة مع الإيثر وH₂SO₄ المركز يجب أن تكون جافة تمامًا.',
+  tbl:[['العلامة','المعنى'],['✓','ذاب تمامًا'],['✗','لم يذب'],['△','ذاب جزئيًا'],['ف','فوران مع NaHCO₃ (دليل حمض كربوكسيلي)']]}
+]},
+
+{k:'hc',tag:'عضوي',n:'١٢',t:'الهيدروكربونات وهاليدات الألكيل',s:'الألكان والألكين والألكاين والأروماتي',sec:[
+ {h:'١) الألكانات',
+  p:'مركبات مشبعة خاملة نسبيًا. لا تذوب في الماء، تذوب في الإيثر، ولا تتفاعل مع الأحماض أو القواعد المركزة. تحترق بلهب غير مدخن وتتفاعل بالاستبدال لا بالإضافة. لذلك لا تزيل لون البروم ولا لون البرمنجنات.',
+  eq:['CH₄ + 2O₂ → CO₂ + 2H₂O','CH₄ + Cl₂ (ضوء) → CH₃Cl + HCl']},
+ {h:'٢) الألكينات والألكاينات',
+  p:'مركبات غير مشبعة تتفاعل بالإضافة. تزيل لون محلول البروم في رابع كلوريد الكربون دون تصاعد HBr، وتختزل برمنجنات البوتاسيوم البنفسجية إلى MnO₂ بني (اختبار باير). الألكينات تعطي جليكولات، وبالتسخين تنقطع السلسلة وتعطي أحماضًا أو كيتونات.',
+  eq:['RCH=CHR + Br₂ → RCHBr-CHBrR (عديم اللون)','2KMnO₄ + H₂O → 2KOH + 2MnO₂↓ (بني) + 3[O]','RCH=CHR + [O] + H₂O → RCHOH-CHOHR','RCH=CHR + [O] → RCOOH + RCOOH']},
+ {h:'٣) المركبات الأروماتية',
+  p:'تتفاعل بالاستبدال الكهروفيلي. تُكشف بمزيج كلوريد الألومنيوم والكلوروفورم حيث يظهر لون برتقالي أو أحمر. تعطي نترتة إلى مركب نيترو أصفر، وأكسدة السلسلة الجانبية الألكيلية تعطي حمض بنزويك.',
+  eq:['C₆H₆ + HNO₃ (H₂SO₄) → C₆H₅NO₂ (أصفر) + H₂O','C₆H₅CH₃ + 3[O] → C₆H₅COOH + H₂O']},
+ {h:'٤) هاليدات الألكيل',
+  p:'لا تذوب في الماء، تذوب في الإيثر. تُكشف باختبار بيليستين: سلك نحاس ساخن مع الهاليد يعطي لهبًا أخضر مزرقًا. واختبار نترات الفضة الكحولية يميز الهاليدات: راسب فوري في هاليدات الأليل والبنزيل، وراسب بعد تسخين في الهاليدات الثانوية، ولا راسب في هاليدات الأريل والفينيل.',
+  eq:['R-X + AgNO₃ (كحولي) → AgX↓ + RONO₂','R-Cl + AgNO₃ → لا راسب على البارد (يحتاج تسخينًا)'],
+  demo:{liq:'rgba(255,150,60,.5)',decolor:1,obs:'يزول اللون البرتقالي لمحلول البروم في رابع كلوريد الكربون فورًا دون تصاعد غاز، دليل على الرابطة المزدوجة.',eq:['CH₂=CH₂ + Br₂ → CH₂Br-CH₂Br (عديم اللون)'],x:'زوال لون البروم دون تصاعد HBr علامة الإضافة على الرابطة المزدوجة، وليس الاستبدال.'}}
+]},
+
+{k:'alc',tag:'عضوي',n:'١٣',t:'الكحولات والفينولات',s:'التصنيف • الأكسدة • لوكاس • باير • بيرأيوديك',sec:[
+ {h:'١) تصنيف الكحولات',
+  p:'الكحول الأولي: مجموعة OH على كربون يحمل ذرتي هيدروجين ومجموعة ألكيل واحدة. الثانوي: يحمل هيدروجينًا واحدًا ومجموعتين ألكيل. الثالثي: يحمل ثلاث مجموعات ألكيل ولا هيدروجين. وتُصنف أيضًا حسب عدد مجموعات OH إلى أحادية وثنائية وثلاثية وعديدة.',
+  tbl:[['النوع','الصيغة العامة','مثال'],['أولي','R-CH₂-OH','إيثانول'],['ثانوي','R₂CH-OH','بيوتانول ثانوي'],['ثالثي','R₃C-OH','بيوتانول ثالثي'],['ثنائي','HO-R-OH','جليكول'],['ثلاثي','HO-R(OH)-OH','جلسرين']]},
+ {h:'٢) الذوبان',
+  p:'الكحولات الصغيرة (حتى خمس ذرات كربون) تذوب في الماء، والكبيرة تذوب في الإيثر. كل الكحولات قواعد ضعيفة تذوب في H₂SO₄ المركز مكوّنة أملاحًا، ولا تذوب في NaOH 5%.',
+  eq:['ROH + H₂SO₄ → ROH₂⁺ + HSO₄⁻']},
+ {h:'٣) الأكسدة بحمض الكروميك',
+  p:'الكحول الأولي يتأكسد إلى ألدهيد ثم إلى حمض كربوكسيلي، والثانوي إلى كيتون، والثالثي لا يتأكسد في الظروف العادية. يختفي اللون البرتقالي المحمر للكروميك ويظهر لون أخضر أو أزرق مخضر.',
+  eq:['3RCH₂OH + 2CrO₃ + 3H₂SO₄ → 3RCHO + Cr₂(SO₄)₃ + 6H₂O','3R₂CHOH + 2CrO₃ + 3H₂SO₄ → 3R₂C=O + Cr₂(SO₄)₃ + 6H₂O','R₃COH + CrO₃ → لا تفاعل']},
+ {h:'٤) اختبار لوكاس',
+  p:'يُستخدم للتمييز بين الكحولات الأولية والثانوية والثالثية بأقل من خمس ذرات كربون. الكاشف كلوريد الخارصين في HCl مركز. الثالثي يعطي طبقة هاليد الألكيل في أقل من دقيقة، والثانوي في نحو خمس دقائق، والأولي يحتاج ساعات أو لا يتفاعل على البارد.',
+  eq:['R₃COH + HCl (ZnCl₂) → R₃CCl (طبقة) + H₂O']},
+ {h:'٥) اختبار باير وحمض البيرأيوديك',
+  p:'الكحولات تختزل البرمنجنات أيضًا، لكنها لا تزيل لون البروم. الثانوي يتأكسد أسرع من الأولي. حمض البيرأيوديك يكسر الرابطة بين مجموعتين كحوليتين متجاورتين أو كحول وألدهيد/كيتون، ويعطي ألدهيدات أو أحماضًا، ويُكشف اليودات الناتجة بنترات الفضة.',
+  eq:['RCHOH-CHOHR + HIO₄ → 2RCHO + HIO₃ + H₂O','HIO₃ + AgNO₃ → AgIO₃↓ + HNO₃']},
+ {h:'٦) الفينولات',
+  p:'مجموعة OH مرتبطة مباشرة بحلقة بنزين. أكثر حموضة من الكحولات وأقل من الأحماض الكربوكسيلية. تذوب في NaOH ولا تذوب في NaHCO₃. تعطي مع ماء البروم راسبًا أبيض من ثلاثي برومو الفينول، ومع كلوريد الحديديك لونًا بنفسجيًا أو أزرق.',
+  eq:['C₆H₅OH + 3Br₂ → C₆H₂Br₃OH↓ (أبيض) + 3HBr','FeCl₃ + 6C₆H₅OH → H₃[Fe(OC₆H₅)₆] (بنفسجي) + 3HCl'],
+  demo:{liq:'rgba(255,245,235,.2)',ppt:['#f5f5f5','أبيض'],obs:'يتكون راسب أبيض من 2,4,6-ثلاثي برومو الفينول عند إضافة ماء البروم إلى الفينول.',eq:['C₆H₅OH + 3Br₂ → C₆H₂Br₃OH↓ (أبيض) + 3HBr'],x:'الفينول يستهلك ثلاث ذرات بروم في مواضع 2 و4 و6، وهذا يفسر الراسب الأبيض الكثيف.'}}
+]},
+
+{k:'ald',tag:'عضوي',n:'١٤',t:'الألدهيدات والكيتونات',s:'شف • فهلنج • بندكت • تولنس • فينيل هيدرازين',sec:[
+ {h:'١) الفرق بين الألدهيد والكيتون',
+  p:'كلاهما يحتوي مجموعة كربونيل C=O. إذا كان أحد جانبي الكربونيل هيدروجينًا فالمركب ألدهيد، وإذا كان الجانبان ألكيل أو أريل فهو كيتون. الألدهيدات تتأكسد بسهولة، أما الكيتونات فتقاوم الأكسدة في الظروف العادية.',
+  eq:['R-CHO (ألدهيد)','R-CO-R (كيتون)']},
+ {h:'٢) حمض الكروميك',
+  p:'يتأكسد الألدهيد بسرعة فيختفي اللون البرتقالي ويظهر أخضر أو أزرق مخضر. الكيتون لا يتأكسد فلا يتغير اللون. يستخدم هذا الاختبار للتمييز السريع.',
+  eq:['3RCHO + 2CrO₃ + 3H₂SO₄ → 3RCOOH + Cr₂(SO₄)₃ + 3H₂O']},
+ {h:'٣) كاشف شف',
+  p:'محلول وردي من الفوكسين المختزل بـSO₂. يعود اللون البنفسجي عند إضافة ألدهيد. الكيتونات لا تعطي نتيجة. التسخين أو إضافة القلويات يفسد الكاشف.',
+  eq:['RCHO + Schiff → لون بنفسجي (استعادة صبغة الفوكسين)']},
+ {h:'٤) فهلنج وبندكت',
+  p:'كلاهما يحتوي Cu²⁺ في وسط قلوي. الألدهيد يختزل النحاسيك الأزرق إلى أكسيد النحاسوز الأحمر. فهلنج يحتاج خلط المحلولين قبل الاستخدام، وبندكت جاهز وأكثر ثباتًا وغير حساس للألدهيدات العطرية.',
+  eq:['RCHO + 2Cu(OH)₂ + NaOH → RCOONa + Cu₂O↓ (أحمر) + 3H₂O']},
+ {h:'٥) كاشف تولنس (المرآة الفضية)',
+  p:'محلول نترات الفضة النشادرية. يختزل الألدهيد الفضة إلى طبقة لامعة على جدار الأنبوبة. يجب تحضير الكاشف بكميات صغيرة قبل الاستخدام وعدم زيادة النشادر.',
+  eq:['RCHO + 2[Ag(NH₃)₂]OH → RCOONH₄ + 2Ag↓ + 3NH₃ + H₂O']},
+ {h:'٦) الفينيل هيدرازين واليودوفورم',
+  p:'الفينيل هيدرازين يعطي فينيل هيدرازون صلبًا بلوريًا مع الألدهيدات والكيتونات. السكريات ذات مجموعة هيدروكسيل ألفا تعطي أوسازون. اختبار اليودوفورم يكشف الكيتونات الميثيلية والكحولات الثانوية الميثيلية.',
+  eq:['RCHO + H₂N-NHC₆H₅ → RCH=N-NHC₆H₅ + H₂O','CH₃COCH₃ + 3I₂ + 4NaOH → CHI₃↓ (أصفر) + CH₃COONa + 3NaI + 3H₂O'],
+  demo:{liq:'rgba(230,240,255,.2)',mirror:1,obs:'تتكون مرآة فضية لامعة على جدار الأنبوبة عند تسخين الألدهيد مع كاشف تولنس.',eq:['RCHO + 2[Ag(NH₃)₂]OH → RCOONH₄ + 2Ag↓ + 3NH₃ + H₂O'],x:'المرآة الفضية دليل قاطع على مجموعة ألدهيد مختزلة، ولا تعطيها الكيتونات.'}}
+]},
+
+{k:'acid',tag:'عضوي',n:'١٥',t:'الأحماض والإسترات والأنهيدريدات',s:'الكربوكسيل • CO₂ • الأسترة • كلوريد الحديديك',sec:[
+ {h:'١) خصائص الأحماض الكربوكسيلية',
+  p:'تحتوي مجموعة كربوكسيل -COOH. أغلبها أحماض ضعيفة، تذوب في NaOH وتعطي أملاح صوديوم ذائبة، وتتفاعل مع بيكربونات الصوديوم مع تصاعد CO₂. هذا الفوران يميزها عن الفينولات.',
+  eq:['RCOOH + NaOH → RCOONa + H₂O','RCOOH + NaHCO₃ → RCOONa + CO₂↑ + H₂O']},
+ {h:'٢) أمثلة مهمة',
+  p:'الفورميك والخليك سائلان نفاذان، أما الأكساليك والطرطريك والستريك والبنزويك والساليسيليك فمواد صلبة. الفورميك والخليك قابلان للتطاير، والساليسيليك يعطي لونًا بنفسجيًا مع كلوريد الحديديك.',
+  tbl:[['الحمض','الصيغة','ملاحظة'],['الفورميك','HCOOH','سائل، رائحة نفاذة، مختزل'],['الخليك','CH₃COOH','سائل، رائحة خل'],['الأكساليك','(COOH)₂','صلب، حمض ثنائي'],['الطرطريك','C₄H₆O₆','صلب، ثنائي'],['الستريك','C₆H₈O₇','صلب، ثلاثي'],['البنزويك','C₆H₅COOH','صلب، يتحلل بالجير الصودي إلى بنزين'],['الساليسيليك','C₇H₆O₃','صلب، يعطي بنفسجي مع FeCl₃']]},
+ {h:'٣) الأسترة',
+  p:'يُسخَّن الحمض مع كحول في وجود قطرات من H₂SO₄ المركز. يتكون استر له رائحة فاكهية. الخليك مع الإيثانول يعطي رائحة تفاح، والساليسيليك مع الميثانول يعطي رائحة زيت النعناع البري.',
+  eq:['RCOOH + R\'OH (H₂SO₄) → RCOOR\' + H₂O','CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ (رائحة تفاح) + H₂O']},
+ {h:'٤) كلوريد الحديديك',
+  p:'يُجرى الاختبار على محلول متعادل لأن الحموضة تعطل الاختبار. الفورمات والخلات يعطيان لونًا أحمر قاتمًا يتحول إلى راسب بني بالغليان، والبنزوات راسبًا بنيًا على البارد، والساليسيلات لونًا بنفسجيًا. الأحماض اللاكتيك والطرطريك والستريك تعطي لونًا أصفر، والأكساليك لا يظهر فرقًا.',
+  eq:['3C₆H₅COONa + FeCl₃ → (C₆H₅COO)₃Fe↓ (بني) + 3NaCl','ساليسيلات + FeCl₃ → معقد بنفسجي']},
+ {h:'٥) الجير الصودي',
+  p:'تسخين ملح الحمض مع الجير الصودي (NaOH/CaO) ينزع مجموعة الكربوكسيل. بنزوات الصوديوم تعطي بنزينًا، والساليسيلات تعطي فينولًا يُكشف برائحته وبتحوله إلى بنفسجي مع كلوريد الحديديك.',
+  eq:['C₆H₅COONa + NaOH (CaO) → C₆H₆↑ + Na₂CO₃','C₆H₄(OH)COONa + NaOH (CaO) → C₆H₅OH↑ + Na₂CO₃'],
+  demo:{liq:'rgba(255,250,240,.2)',gas:1,obs:'يتصاعد ثاني أكسيد الكربون على شكل فقاعات عند إضافة بيكربونات الصوديوم إلى الحمض.',eq:['CH₃COOH + NaHCO₃ → CH₃COONa + CO₂↑ + H₂O'],x:'الفوران مع البيكربونات هو الفرق العملي بين الحمض الكربوكسيلي والفينول.'}}
+]},
+
+{k:'orgunk',tag:'عضوي',n:'١٦',t:'الكشف عن مجهول عضوي',s:'الخطوات المنهجية • مستخلص الصوديوم • التأكيد',sec:[
+ {h:'١) الاختبارات الأولية',
+  p:'تُلاحظ حالة المركب (صلب أو سائل)، ولونه، ورائحته، وسلوكه بالحرق. السوائل التي تذوب في الماء تشمل الفورميك والخليك والفورمالديهايد والأسيتالديهايد والميثانول والإيثانول والجلسرين والأسيتون. السوائل التي لا تمتزج بالماء قد تكون أخف (إيثر) أو أثقل (كلوروفورم).',
+  tbl:[['الملاحظة','احتمال'],['رائحة فاكهية','استر'],['رائحة نفاذة','حمض فورميك أو خليك'],['رائحة نعناع بري','ساليسيلات'],['لون بني مع FeCl₃','فينول أو ساليسيلات'],['مرآة فضية','ألدهيد أو حمض فورميك']]},
+ {h:'٢) مستخلص الصوديوم (لاسين)',
+  p:'يُسخَّن المركب مع قطعة صوديوم حتى الاحمرار ثم يُسكب على ماء مقطر ويُرشح. المستخلص يكشف عن النيتروجين والكبريت والهالوجينات في صورة NaCN وNa₂S وNaX.',
+  eq:['Na + C + N → NaCN','2Na + S → Na₂S','Na + X → NaX']},
+ {h:'٣) الكشف في المستخلص',
+  p:'النيتروجين: يضاف كبريتات الحديدوز ثم كلوريد الحديديك ويُحمَّض؛ ظهور أزرق بروسيا يدل على النيتروجين. الكبريت: راسب أسود مع خلات الرصاص. الهالوجين: راسب مع نترات الفضة بعد التحميض بحمض النيتريك.',
+  eq:['Fe²⁺ + 6CN⁻ → [Fe(CN)₆]⁴⁻','3[Fe(CN)₆]⁴⁻ + 4Fe³⁺ → Fe₄[Fe(CN)₆]₃↓ (أزرق بروسيا)','S²⁻ + Pb²⁺ → PbS↓ (أسود)','Ag⁺ + X⁻ → AgX↓']},
+ {h:'٤) ترتيب التأكيد',
+  p:'بعد معرفة العناصر، تُجرى اختبارات الذوبان لتحديد المجموعة، ثم تُختار التجارب التأكيدية الخاصة بالمجموعة الدالة: كحول، فينول، ألدهيد، كيتون، حمض، استر، أمين، أو هاليد. تُدوَّن كل النتائج في جدول وتُقارن بالمراجع قبل إعطاء الرمز البنائي النهائي.',
+  tbl:[['المجموعة الدالة','اختبار مميز'],['كحول','لوكاس، أكسدة كروميك، باير'],['فينول','ماء البروم، FeCl₃'],['ألدهيد','تولنس، فهلنج، شف'],['كيتون','يودوفورم للميثيل كيتون'],['حمض','فوران NaHCO₃'],['استر','رائحة + أسترة عكسية'],['أمين','ذوبان في HCl، رائحة سمكية'],['هاليد','بيليستين + AgNO₃ كحولي']]}
+]}
+];
+function cuTbl(t){return t?'<table>'+t.map((r,i)=>'<tr>'+r.map(c=>i?'<td>'+c+'</td>':'<th>'+c+'</th>').join('')+'</tr>').join('')+'</table>':''}
+function cuRender(tag){const list=CURR.filter(x=>tag=='all'||x.tag==tag);$('culist').innerHTML=list.map(x=>'<button class="cu-card" onclick="cuShow(\''+x.k+'\')"><b>الدرس '+x.n+' — '+x.t+'</b><small>'+x.s+'</small><span class="ex" style="display:inline-block;margin-top:8px;font-size:.75rem">'+x.tag+'</span></button>').join('');}
+function cuFilter(t){document.querySelectorAll('#cuf button').forEach(b=>b.classList.toggle('on',b.dataset.t==t));cuRender(t)}
+$('cuf').innerHTML=[['all','كل الدروس'],['غير عضوي','غير عضوي'],['عضوي','عضوي']].map(x=>'<button data-t="'+x[0]+'" onclick="cuFilter(\''+x[0]+'\')">'+x[1]+'</button>').join('');
+function cuShow(k){const L=CURR.find(x=>x.k==k);if(!L)return;
+ $('culist').hidden=true;$('cuview').hidden=false;
+ $('cuhead').innerHTML='<div class="cu-top"><div><div class="lbl">الدرس '+L.n+' · '+L.tag+'</div><h2 style="margin:2px 0">'+L.t+'</h2><div class="ex">'+L.s+'</div></div><button class="cu-demo" onclick="cuHome()">↩ كل الدروس</button></div>';
+ $('cubody').innerHTML=L.sec.map((s,i)=>'<div class="cu-sec"><h3>'+s.h+'</h3>'+(s.p?'<p>'+s.p+'</p>':'')+(s.p2?'<p>'+s.p2+'</p>':'')+cuTbl(s.tbl)+((s.eq||[]).map(e=>'<div class="eq">'+fe(e)+'</div>').join(''))+(s.demo?'<button class="cu-demo" onclick="cuDemo(\''+L.k+'\','+i+')">🧪 شاهد التجربة في الأنبوبة</button>':'')+'</div>').join('');
+ stageFor('cu');S.k=null;reset();$('tube').classList.remove('mirror');$('cuout').innerHTML='';window.scrollTo({top:0,behavior:'smooth'});}
+function cuHome(){$('cuview').hidden=true;$('culist').hidden=false}
+function cuDemo(li,si){const L=CURR.find(x=>x.k==li);const d=L&&L.sec[si]&&L.sec[si].demo;if(!d||S.busy)return;
+ stageFor('cu');S.k=null;reset();$('tube').classList.remove('mirror');$('cuout').innerHTML='';if(d.liq)$('liq').style.background=d.liq;
+ pour(()=>{if(d.decolor)$('liq').style.background='rgba(150,210,255,.16)';if(d.mirror)$('tube').classList.add('mirror');if(d.ppt)showP(d.ppt);if(d.gas)bubbles();$('cuout').innerHTML='<div class="blk"><p class="ob">👁 '+f(d.obs)+'</p><div class="eq">'+d.eq.map(fe).join('<br>')+'</div><p class="ex">💡 '+f(d.x||'')+'</p></div>'});}
+cuRender('all');
+/*END-CURR*/
+
+/* ===== تجارب تفاعلية لكل قسم عملي ===== */
+const DEMOS={
+
+/* ---------- ١) الاختبارات الجافة ---------- */
+dry:{
+ 0:{liq:'rgba(255,255,255,.04)',
+    flame:['#ffd23f','#b06bff','#ff5a3c','#ff2e63','#7cfc00','#38e0ff'],
+    steps:['بلّل طرف سلك بلاتين أو قضيب أسبستوس بالماء المقطر.','اغمس السلك في الملح الصلب ثم قرّبه من اللهب المؤكسد.','لاحظ لون اللهب، وكرر مع أملاح أخرى للمقارنة.','عند وجود الصوديوم استخدم زجاجة الكوبلت الزرقاء.'],
+    obs:'يتغير لون اللهب حسب العنصر: أصفر ذهبي للصوديوم، بنفسجي للبوتاسيوم، أحمر طوبي للكالسيوم، قرمزي للاسترانشيوم، أخضر تفاحي للباريوم، أخضر مزرق للنحاس.',
+    x:'الصوديوم يحجب ألوان غيره، لذلك يُستبعد أو يُنظر عبر زجاجة الكوبلت الزرقاء.'},
+ 1:{liq:'rgba(255,255,255,.04)',
+    bead:['#3ddc84','#d8a520','#28c76f','#a45cff','#1f4fd8'],
+    steps:['سخّن كمية صغيرة من البوراكس على السلك حتى تنصهر وتكوّن خرزة شفافة.','المس الخرزة الساخنة بالعينة ثم أعد التسخين.','قارن لون الخرزة في اللهب المؤكسد والمختزل.'],
+    obs:'تتلون الخرزة بأكسيد الفلز: أخضر مزرق للنحاس، أصفر لبني للحديد، أخضر زمردي للكروم، بنفسجي للمنجنيز، أزرق غامق للكوبلت.',
+    eq:['Na₂B₄O₇·10H₂O → Na₂B₄O₇ + 10H₂O','CuO + B₂O₃ → Cu(BO₂)₂ (خرزة خضراء مزرقاء)'],
+    x:'لون الخرزة في اللهب المؤكسد قد يختلف عن المختزل، خصوصًا مع الحديد والنحاس.'},
+ 2:{liq:'rgba(255,255,255,.04)',
+    spot:['#8b4513','#e8c11c','#a97b1f','#e8e8e8','#f5e6a8'],
+    steps:['احفر تجويفًا صغيرًا في قطعة فحم نباتي.','ضع العينة مع قليل من كربونات الصوديوم في التجويف.','وجّه اللهب المختزل وسخّن بقوة.','لاحظ الطبقة الملونة على الجدار البارد.'],
+    obs:'تظهر طبقة ملونة على جدار التجويف: بني محمر للنحاس، أصفر للرصاص، أصفر بني للبزموث، أبيض للأنتيمون، وأصفر يبهت إلى الأبيض للزنك.',
+    x:'الاختبار الجاف سريع ويستهلك عينة قليلة، لكنه لا يغني عن التأكيد بالمحاليل.'}
+},
+
+/* ---------- ٢) أساس التحليل الرطب ---------- */
+wet:{
+ 1:{liq:'rgba(235,245,255,.18)',ppt:'#f2f4f6',
+    steps:['ضع 2 مل من محلول نترات الفضة في أنبوبة.','أضف قطرات من كلوريد الصوديوم المخفف مع الرج.','لاحظ الراسب الأبيض الكثيف الذي لا يذوب في الحمض المخفف.'],
+    obs:'عند خلط نترات الفضة مع كلوريد الصوديوم يتكون راسب أبيض كثيف من كلوريد الفضة، ويسير التفاعل في اتجاه واحد حتى ينتهي.',
+    eq:['AgNO₃ + NaCl → AgCl↓ (أبيض) + NaNO₃','Ag⁺ + Cl⁻ → AgCl↓'],
+    x:'تكوين الراسب يسحب التفاعل نحو التمام، ولهذا يُكتب بسهم واحد لا بسهم مزدوج.'},
+ 2:{liq:'rgba(230,245,255,.18)',ppt:'#f2f4f6',
+    steps:['ضع 2 مل من كلوريد الكالسيوم في الأنبوبة.','أضف قطرات من كربونات الصوديوم.','لاحظ الراسب الأبيض، ثم أضف HCl مخففًا ولاحظ ذوبانه بفوران.'],
+    obs:'عند خلط محلولي كلوريد الكالسيوم وكربونات الصوديوم يتجاوز حاصل ضرب الأيونات قيمة SP فيترسب كربونات الكالسيوم الأبيض.',
+    eq:['CaCl₂ + Na₂CO₃ → CaCO₃↓ (أبيض) + 2NaCl','SP = [Ca²⁺][CO₃²⁻]'],
+    x:'زيادة حاصل الضرب عن SP سبب الترسيب؛ وكلما قلّت الذوبانية كان الترسيب أسرع وأكمل.'},
+ 3:{liq:'rgba(240,248,255,.18)',ppt:'#f0f2f5',
+    steps:['اشبع محلول كلوريد الصوديوم بإذابة ملح زائد ثم رشّح.','أضف HCl مركزًا قطرات مع الرج.','لاحظ الراسب الأبيض؛ وكرر نفس الفكرة مع NH₄Cl وNH₄OH.'],
+    obs:'إضافة حمض الهيدروكلوريك إلى محلول كلوريد الصوديوم المشبع ترفع تركيز Cl⁻ فيترسب NaCl أبيض، وهذا هو تأثير الأيون المشترك.',
+    eq:['Na⁺ + Cl⁻ ⇌ NaCl↓ (تأثير الأيون المشترك)','NH₄Cl + NH₄OH ⇌ NH₄⁺ + Cl⁻ + NH₃ + H₂O'],
+    x:'الجوهر المعدّل (NH₄Cl مع NH₄OH) يخفض تركيز OH⁻ فيمنع ترسيب هيدروكسيدات المجموعة الرابعة مع الثالثة.'},
+ 4:{liq:'rgba(235,245,255,.16)',ppt:'#f2f4f6',
+    steps:['خذ 2 مل من محلول العينة.','أضف HCl مخففًا قطرة قطرة مع الرج.','أكمل الإضافة حتى تمام الترسيب ثم رشّح.'],
+    obs:'إضافة HCl المخفف على البارد ترسّب كلوريدات المجموعة الأولى البيضاء: AgCl وPbCl₂ وHg₂Cl₂، بينما تبقى كلوريدات المجموعات التالية ذائبة.',
+    eq:['Ag⁺ + Cl⁻ → AgCl↓','Pb²⁺ + 2Cl⁻ → PbCl₂↓','Hg₂²⁺ + 2Cl⁻ → Hg₂Cl₂↓'],
+    x:'الترسيب الجماعي بترتيب ثابت هو أساس الفصل؛ لا تنتقل لمجموعة قبل تمام ترسيب التي قبلها.'}
+},
+
+/* ---------- ٣) المجموعة الأولى ---------- */
+g1:{
+ 0:{liq:'rgba(235,245,255,.16)',ppt:'#f2f4f6',
+    steps:['ضع 2 مل من محلول العينة في أنبوبة.','أضف HCl مخففًا قطرات مع الرج.','لاحظ الراسب الأبيض، ثم أضف قطرات زائدة للتأكد من تمام الترسيب.'],
+    obs:'بإضافة HCl المخفف على البارد تترسب كلوريدات المجموعة الأولى البيضاء: AgCl وPbCl₂ وHg₂Cl₂.',
+    eq:['Ag⁺ + Cl⁻ → AgCl↓ (أبيض)','Pb²⁺ + 2Cl⁻ → PbCl₂↓ (أبيض)','Hg₂²⁺ + 2Cl⁻ → Hg₂Cl₂↓ (أبيض)'],
+    x:'ذوبانية هذه الكلوريدات منخفضة جدًا، لذلك تترسب أولًا وتُفصل عن باقي الكاتيونات.'},
+ 1:{liq:'rgba(235,245,255,.16)',ppt:'#f2f4f6',
+    seq:[{t:2200,clear:1,o:'بالماء الساخن يذوب PbCl₂ ويبقى AgCl وHg₂Cl₂ في الراسب.'},
+         {t:2600,ppt:'#f0f2f5',o:'بالتبريد يعود PbCl₂ بلورات بيضاء لامعة.'}],
+    steps:['اغسل الراسب جيدًا بالماء المقطر.','أضف ماءً ساخنًا ورشّح وهو ساخن.','برّد الراشح ولاحظ البلورات.','عامل الراسب الباقي بمحلول النشادر.'],
+    obs:'الراسب الأبيض يذوب جزئيًا في الماء الساخن (PbCl₂) ويعود بلورات لامعة بالتبريد، بينما لا يتأثر AgCl ولا Hg₂Cl₂.',
+    eq:['PbCl₂↓ ⇌ PbCl₂ (محلول ساخن) → بلورات بالتبريد','AgCl↓ + 2NH₄OH → [Ag(NH₃)₂]Cl + 2H₂O'],
+    x:'AgCl يذوب في النشادر، وHg₂Cl₂ يسود مع النشادر؛ هذه الفروق تميز الثلاثة عن بعضها.'},
+ 2:{liq:'rgba(235,245,255,.18)',ppt:'#f5d90a',
+    seq:[{t:2400,clear:1,o:'بالغليان يذوب PbI₂ ويعطي محلولًا شفافًا.'},
+         {t:2800,ppt:'#f5d90a',o:'بالتبريد يعود PbI₂ بلورات ذهبية متلألئة.'}],
+    steps:['أضف يوديد البوتاسيوم إلى محلول العينة.','سخّن الراسب الأصفر حتى يذوب.','برّد ببطء ولاحظ البلورات الذهبية.','قارن: AgI أصفر باهت ولا يذوب في النشادر.'],
+    obs:'يترسب يوديد الرصاص الأصفر، ويذوب بالغليان ثم يعود بلورات ذهبية بالتبريد.',
+    eq:['Pb²⁺ + 2I⁻ → PbI₂↓ (أصفر)','Ag⁺ + I⁻ → AgI↓ (أصفر باهت)','Hg₂Cl₂ + SnCl₂ → 2Hg↓ (أسود) + SnCl₄'],
+    x:'PbI₂ هو اليوديد الوحيد في المجموعة الذي يذوب في الماء الساخن ويعود بالتبريد.'}
+},
+
+/* ---------- ٤) المجموعة الثانية ---------- */
+g2:{
+ 0:{liq:'rgba(200,230,255,.22)',ppt:['#141414','#e8c11c','#5a3a1a','#111111','#e8c11c','#e07b1a'],gas:1,
+    seq:[{t:1600,o:'CuS أسود.'},{t:1600,ppt:'#e8c11c',o:'CdS أصفر.'},{t:1600,ppt:'#5a3a1a',o:'Bi₂S₃ بني غامق.'},
+         {t:1600,ppt:'#111111',o:'HgS أسود.'},{t:1600,ppt:'#e8c11c',o:'As₂S₃ أصفر.'},{t:1600,ppt:'#e07b1a',o:'Sb₂S₃ برتقالي.'},{t:1600,ppt:'#f0d24a',o:'SnS₂ أصفر.'}],
+    steps:['خذ الراشح بعد فصل المجموعة الأولى.','حمّضه بقليل من HCl ثم مرّر H₂S.','لاحظ لون الراسب وقارنه بجدول ألوان المجموعة.'],
+    obs:'في الوسط الحمضي يترسب CuS أسود، وتختلف ألوان بقية الكبريتيدات: CdS أصفر، Bi₂S₃ بني، HgS أسود، As₂S₃ أصفر، Sb₂S₃ برتقالي، SnS₂ أصفر.',
+    eq:['Cu²⁺ + H₂S → CuS↓ (أسود) + 2H⁺','Cd²⁺ + H₂S → CdS↓ (أصفر) + 2H⁺','2Bi³⁺ + 3H₂S → Bi₂S₃↓ (بني) + 6H⁺'],
+    x:'H₂S في وسط حمضي لا يرسّب كبريتيدات المجموعتين الرابعة والخامسة لأن ذوبانها أعلى.'},
+ 1:{liq:'rgba(210,235,255,.2)',ppt:'#151515',
+    seq:[{t:2400,clear:1,o:'تذوب كبريتيدات الزرنيخ والأنتيمون والقصدير مكوّنة أملاح ثيو ذائبة.'},
+         {t:2400,ppt:'#151515',o:'يبقى راسب أسود من كبريتيدات تحت المجموعة أ.'}],
+    steps:['خذ راسب كبريتيدات المجموعة الثانية.','أضف كبريتيد الأمونيوم الأصفر.','لاحظ الذوبان الجزئي: الذائب تحت المجموعة ب، والباقي أ.'],
+    obs:'كبريتيدات النحاس والكادميوم والبزموث والزئبق لا تذوب في كبريتيد الأمونيوم (تحت المجموعة أ)، بينما تذوب كبريتيدات الزرنيخ والأنتيمون والقصدير مكوّنة أملاح ثيو (تحت المجموعة ب).',
+    eq:['As₂S₃ + 3(NH₄)₂S → 2(NH₄)₃AsS₃','Sb₂S₃ + 3(NH₄)₂S → 2(NH₄)₃SbS₃','SnS₂ + (NH₄)₂S → (NH₄)₂SnS₃'],
+    x:'هذا التقسيم يعتمد على خاصية الأملاح الثيو الذائبة لعناصر تحت المجموعة ب.'},
+ 2:{liq:'rgba(150,200,255,.22)',ppt:'#7fc8f0',
+    seq:[{t:2400,clear:1,liq:'rgba(20,90,230,.7)',o:'بزيادة النشادر يذوب الراسب ويتكون المعقد الأزرق الغامق [Cu(NH₃)₄]²⁺.'}],
+    steps:['أضف قطرتين من NH₄OH إلى محلول Cu²⁺.','لاحظ الراسب الأزرق الفاتح.','أضف نشادر زائدًا حتى يذوب الراسب ويتحول اللون إلى أزرق غامق.'],
+    obs:'بإضافة قليل من النشادر يتكون راسب أزرق فاتح من Cu(OH)₂، وبزيادته يذوب الراسب ويعطي محلولًا أزرق غامق.',
+    eq:['Cu²⁺ + 2NH₄OH → Cu(OH)₂↓ (أزرق فاتح) + 2NH₄⁺','Cu(OH)₂ + 4NH₃ → [Cu(NH₃)₄]²⁺ (أزرق غامق) + 2OH⁻'],
+    x:'اللون الأزرق الغامق مع زيادة النشادر علامة مميزة للنحاس داخل المجموعة الثانية.'}
+},
+
+/* ---------- ٥) المجموعة الثالثة ---------- */
+g3:{
+ 0:{liq:'rgba(255,235,210,.2)',ppt:'#8b3a14',
+    steps:['أضف NH₄Cl إلى المحلول.','أضف NH₄OH حتى تصبح القلوية واضحة.','لاحظ لون الراسب: بني محمر = حديديك، أبيض جيلاتيني = ألومنيوم، رمادي مخضر = كروم.'],
+    obs:'يترسب هيدروكسيد الحديديك البني المحمر، والألومنيوم أبيض جيلاتيني، والكروم رمادي مخضر، والحديدوز أخضر باهت.',
+    eq:['Fe³⁺ + 3NH₄OH → Fe(OH)₃↓ (بني محمر) + 3NH₄⁺','Al³⁺ + 3NH₄OH → Al(OH)₃↓ (أبيض جيلاتيني) + 3NH₄⁺','Cr³⁺ + 3NH₄OH → Cr(OH)₃↓ (رمادي مخضر) + 3NH₄⁺'],
+    x:'NH₄Cl يخفض تركيز OH⁻ فيمنع ترسيب المجموعة الرابعة مع الثالثة.'},
+ 1:{liq:'rgba(235,245,255,.15)',ppt:'#f2f4f6',
+    seq:[{t:2400,clear:1,liq:'rgba(230,245,255,.2)',o:'بزيادة NaOH يذوب Al(OH)₃ مكوّنًا ألومينات ذائبة.'},
+         {t:2000,ppt:'#3fbf78',o:'هيدروكسيد الكروم أخضر ويذوب أيضًا مكوّنًا كروميت.'},
+         {t:2200,clear:1,liq:'rgba(245,210,40,.55)',o:'بفوق أكسيد الهيدروجين يتأكسد الكروميت إلى كرومات صفراء.'}],
+    steps:['أضف NaOH زائدًا إلى راسب الهيدروكسيد.','لاحظ ذوبان الراسب (ألومينات أو كروميت).','أضف H₂O₂ وسخّن قليلًا: يظهر أصفر الكرومات.'],
+    obs:'هيدروكسيد الألومنيوم أبيض جيلاتيني أمفوتيري يذوب في NaOH، وهيدروكسيد الكروم أخضر يذوب ثم يتأكسد إلى كرومات صفراء.',
+    eq:['Al(OH)₃ + NaOH → NaAlO₂ + 2H₂O','Cr(OH)₃ + NaOH → NaCrO₂ + 2H₂O','2NaCrO₂ + 3H₂O₂ + 2NaOH → 2Na₂CrO₄ (أصفر) + 4H₂O'],
+    x:'الذوبان في زيادة NaOH يفرّق بين Al وCr (أمفوتيري) وبين Fe (غير أمفوتيري).'},
+ 2:{liq:'rgba(255,240,190,.25)',ppt:'#1f4fd8',
+    steps:['حمّض قليلًا بـ HCl.','أضف حديدوسيانيد البوتاسيوم K₄[Fe(CN)₆].','لاحظ الراسب الأزرق، ثم كرر مع KSCN لترى اللون الأحمر الدموي.'],
+    obs:'مع حديدوسيانيد البوتاسيوم يتكون راسب أزرق بروسيا، ومع الثيوسيانات يظهر لون أحمر دموي مميز للحديديك.',
+    eq:['4Fe³⁺ + 3[Fe(CN)₆]⁴⁻ → Fe₄[Fe(CN)₆]₃↓ (أزرق بروسيا)','Fe³⁺ + 3SCN⁻ → Fe(SCN)₃ (أحمر دموي)'],
+    x:'الحديدوز يعطي مع K₃[Fe(CN)₆] راسب أزرق تيرنبول، وهي علامة مميزة له.'}
+},
+
+/* ---------- ٦) المجموعة الرابعة ---------- */
+g4:{
+ 0:{liq:'rgba(255,225,225,.2)',ppt:'#f5f5f5',gas:1,
+    steps:['أضف NH₄Cl وNH₄OH حتى القلوية.','مرّر H₂S في الوسط القاعدي النشادري.','لاحظ لون الكبريتيد: أبيض للزنك، وردي لحمي للمنجنيز، أسود للنيكل والكوبلت.'],
+    obs:'في الوسط القاعدي النشادري يترسب ZnS أبيض، MnS وردي لحمي، وNiS وCoS أسود.',
+    eq:['Zn²⁺ + S²⁻ → ZnS↓ (أبيض)','Mn²⁺ + S²⁻ → MnS↓ (وردي لحمي)','Ni²⁺ + S²⁻ → NiS↓ (أسود)','Co²⁺ + S²⁻ → CoS↓ (أسود)'],
+    x:'ZnS يذوب في HCl المخفف، لذلك لا يترسب في مجموعة H₂S الحمضية.'},
+ 1:{liq:'rgba(220,255,235,.2)',ppt:'#c62828',
+    steps:['أضف NH₄OH إلى محلول Ni²⁺.','أضف كاشف ثنائي ميثيل جليوكسيم.','لاحظ الراسب الأحمر؛ وللكوبلت لون أزرق مع SCN، وللمنجنيز بنفسجي مع PbO₂.'],
+    obs:'ثنائي ميثيل جليوكسيم يعطي مع النيكل في وسط نشادري راسبًا أحمر مميزًا.',
+    eq:['Ni²⁺ + 2C₄H₈N₂O₂ → Ni(C₄H₇N₂O₂)₂↓ (أحمر) + 2H⁺'],
+    x:'الراسب الأحمر للنيكل من أدق اختبارات المجموعة الرابعة.'}
+},
+
+/* ---------- ٧) المجموعة الخامسة ---------- */
+g5:{
+ 0:{liq:'rgba(255,250,225,.2)',ppt:'#f5f5f5',
+    steps:['خذ الراشح بعد فصل المجموعة الرابعة.','أضف كربونات الأمونيوم في وسط نشادري.','لاحظ الراسب الأبيض ثم حلّه في حمض الخليك.'],
+    obs:'كربونات الأمونيوم في وسط نشادري ترسّب كربونات الباريوم والاسترانشيوم والكالسيوم البيضاء، وتبقى أملاح المغنيسيوم والصوديوم والبوتاسيوم ذائبة.',
+    eq:['Ba²⁺ + CO₃²⁻ → BaCO₃↓','Sr²⁺ + CO₃²⁻ → SrCO₃↓','Ca²⁺ + CO₃²⁻ → CaCO₃↓'],
+    x:'ذوبان الكربونات في حمض الخليك يفرقها عن كبريتات الباريوم شحيحة الذوبان.'},
+ 1:{liq:'rgba(240,250,255,.18)',ppt:'#f2f4f6',
+    seq:[{t:2200,clear:1,o:'يذوب BaCO₃ في حمض الخليك ويعطي محلولًا شفافًا.'},
+         {t:2000,ppt:'#f0d21b',o:'بإضافة K₂CrO₄ يترسب كرومات الباريوم الأصفر.'}],
+    steps:['حلّل الراسب في حمض الخليك.','أضف K₂CrO₄: راسب أصفر = باريوم.','أضف (NH₄)₂C₂O₄: راسب أبيض = كالسيوم.','أكّد باللهب: أخضر تفاحي / قرمزي / أحمر طوبي.'],
+    obs:'الكربونات البيضاء تذوب في حمض الخليك؛ ثم يعطي الباريوم راسبًا أصفر مع الكرومات، والكالسيوم راسبًا أبيض مع الأكسالات.',
+    eq:['BaCO₃ + 2CH₃COOH → Ba(CH₃COO)₂ + CO₂↑ + H₂O','Ba²⁺ + CrO₄²⁻ → BaCrO₄↓ (أصفر)','Ca²⁺ + C₂O₄²⁻ → CaC₂O₄↓ (أبيض)'],
+    x:'افصل الباريوم أولًا بالكرومات، ثم اختبر الكالسيوم بالأكسالات.'}
+},
+
+/* ---------- ٨) المجموعة السادسة ---------- */
+g6:{
+ 0:{liq:'rgba(225,245,255,.18)',ppt:'#f4f7fa',
+    steps:['أضف NH₄OH إلى محلول Mg²⁺.','أضف Na₂HPO₄.','اترك قليلًا ولاحظ الراسب البلوري، ثم افحص لون اللهب.'],
+    obs:'بإضافة Na₂HPO₄ في وسط نشادري يتكون راسب أبيض بلوري من فوسفات الأمونيوم والمغنيسيوم.',
+    eq:['Mg²⁺ + NH₄OH + HPO₄²⁻ → MgNH₄PO₄↓ (أبيض بلوري) + H₂O'],
+    x:'لا كاشف جماعي للمجموعة السادسة، ويُكشف عن كل أيون على حدة.'},
+ 1:{liq:'rgba(220,255,230,.18)',gas:1,
+    steps:['ضع ملح الأمونيوم في أنبوبة مع NaOH.','سخّن برفق.','شمّ الرائحة بحرص وقرّب ورقة دوار شمس حمراء مبللة.'],
+    obs:'عند تسخين ملح الأمونيوم مع NaOH تتصاعد رائحة النشادر النفاذة، وتزرق ورقة دوار الشمس الحمراء.',
+    eq:['NH₄Cl + NaOH → NaCl + NH₃↑ + H₂O'],
+    x:'رائحة النشادر وتزرق الورقة الحمراء تأكيد سريع لأيون الأمونيوم.'}
+},
+
+/* ---------- ٩) الأنيونات ---------- */
+ani:{
+ 1:{liq:'rgba(255,240,220,.18)',gas:1,ppt:'#f2f4f6',
+    seq:[{t:2600,o:'الغاز الناتج يعكّر ماء الجير ويتكون راسب أبيض من CaCO₃.'}],
+    steps:['ضع قليلًا من الملح الصلب في أنبوبة.','أضف HCl مخففًا ولاحظ الفوران.','مرّر الغاز في ماء الجير: يتعكر ويتكون راسب أبيض.'],
+    obs:'يتصاعد غاز ثاني أكسيد الكربون على شكل فقاعات، ويعكّر ماء الجير الأبيض.',
+    eq:['CO₃²⁻ + 2H⁺ → H₂O + CO₂↑','HCO₃⁻ + H⁺ → H₂O + CO₂↑','CO₂ + Ca(OH)₂ → CaCO₃↓ (أبيض) + H₂O'],
+    x:'لتمييز الكربونات من البيكربونات: الكربونات ترسب مع كبريتات المغنيسيوم على البارد، والبيكربونات لا ترسب إلا بعد التسخين.'},
+ 2:{liq:'rgba(255,210,160,.22)',gas:1,
+    seq:[{t:2000,liq:'rgba(150,80,30,.7)',o:'البروميد: أبخرة بنية من Br₂.'},
+         {t:2000,liq:'rgba(140,60,200,.6)',o:'اليوديد: أبخرة بنفسجية من I₂.'},
+         {t:2000,liq:'rgba(160,90,40,.65)',o:'النترات: أبخرة بنية من NO₂ بعد التسخين.'}],
+    steps:['ضع قليلًا من الملح الصلب في أنبوبة جافة.','أضف H₂SO₄ مركزًا بحرص.','سخّن برفق ولاحظ لون الأبخرة.'],
+    obs:'حمض الكبريتيك المركز مع التسخين يعطي أبخرة HCl بيضاء من الكلوريد، Br₂ بنية من البروميد، I₂ بنفسجية من اليوديد، وNO₂ بنية من النترات.',
+    eq:['Cl⁻ + H₂SO₄ → HCl↑ + HSO₄⁻','2NaBr + 2H₂SO₄ → Na₂SO₄ + SO₂ + Br₂↑ + 2H₂O','2NaI + 2H₂SO₄ → Na₂SO₄ + SO₂ + I₂↑ + 2H₂O','NaNO₃ + H₂SO₄ → NaHSO₄ + HNO₃'],
+    x:'لا تخلط H₂SO₄ المركز مع الماء في الأنبوبة؛ أضف الحمض إلى العينة فقط وبحرص.'},
+ 3:{liq:'rgba(240,250,255,.2)',ppt:'#f5f5f5',
+    steps:['خذ جزءًا من المحلول المتعادل.','أضف BaCl₂ أو Ba(NO₃)₂.','لاحظ الراسب الأبيض، ثم أضف HNO₃ مخففًا للتأكد من عدم ذوبانه.'],
+    obs:'يترسب كبريتات الباريوم البيضاء، ولا يذوب الراسب في حمض النيتريك المخفف.',
+    eq:['BaCl₂ + Na₂SO₄ → BaSO₄↓ (أبيض) + 2NaCl'],
+    x:'عدم ذوبان BaSO₄ في الأحماض يميز الكبريتات عن الكربونات والكبريتيت.'},
+ 4:{liq:'rgba(180,230,190,.25)',ring:'#5a3410',
+    steps:['ضع محلول النترات ثم محلول كبريتات الحديدوز حديث التحضير.','أسكب H₂SO₄ المركز بحرص على جدار الأنبوبة.','لا ترجّ؛ لاحظ الحلقة البنية عند سطح الانفصال.'],
+    obs:'تتكون حلقة بنية سمراء عند سطح الانفصال بين محلول النترات والحديدوز وحمض الكبريتيك المركز، دليل على النترات.',
+    eq:['NO₃⁻ + 3Fe²⁺ + 4H⁺ → NO + 3Fe³⁺ + 2H₂O','Fe²⁺ + NO → [Fe(NO)]²⁺ (بني)'],
+    x:'الحلقة تتكون في الطبقة الباردة عند السطح؛ الرج أو التسخين يفسدها.'}
+},
+
+/* ---------- ١٠) المخلوط المجهول ---------- */
+unk:{
+ 0:{liq:'rgba(255,255,255,.04)',flame:['#ffd23f','#b06bff','#ff5a3c'],
+    steps:['لاحظ حالة العينة ولونها ورائحتها.','خذ جزءًا للاختبارات الجافة: اللهب وخرزة البوراكس.','سجّل التوقع الأولي قبل التحليل الرطب.'],
+    obs:'الاختبارات الجافة تعطي فكرة أولية سريعة: لون اللهب يرجّح الفلز، والرائحة ترجّح الأمونيوم أو الكبريتيد، واللون يرجّح النحاس أو الحديد أو النيكل.',
+    x:'ابدأ دائمًا بالاختبارات الجافة ثم الذوبان ثم الأنيونات ثم الكاتيونات.'},
+ 1:{liq:'rgba(245,250,255,.18)',gas:1,
+    seq:[{t:2400,liq:'rgba(235,245,255,.2)',o:'بعد التبريد والترشيح نحصل على محلول متعادل جاهز للكشف.'}],
+    steps:['سخّن المحلول الحمضي حتى الجفاف للتخلص من الحموضة.','أضف ماءً مقطرًا ثم نشادر حتى قلوية خفيفة.','اغلِ لطرد النشادر الزائد ثم رشّح.'],
+    obs:'المحلول الحمضي يُبخَّر حتى الجفاف، ثم يُذاب في الماء ويُعادل بالنشادر ويُغلى لطرد الزائد، فينتج محلول متعادل صالح للكشف.',
+    eq:['الماء الملكي: 3HCl + HNO₃ → NOCl + Cl₂ + 2H₂O'],
+    x:'لا تختبر الأنيون على محلول حمضي قوي، ولا الكاتيون قبل التخلص من H₂S بالغليان.'}
+},
+
+/* ---------- ١١) الذوبان ---------- */
+sol:{
+ 2:{liq:'rgba(245,250,255,.2)',gas:1,
+    steps:['ضع 0.1 جم من العينة الصلبة في أنبوبة.','أضف 3 مل ماء وارج: ذاب أم لا؟','أضف NaOH 5% ثم NaHCO₃ 5% ولاحظ الفوران.'],
+    obs:'المركب الذي يذوب في NaOH ويعطي فورانًا مع NaHCO₃ حمض كربوكسيلي (مجموعة A1)، أما الفينول فيذوب في NaOH ولا يفور مع البيكربونات (A2).',
+    eq:['C₆H₅COOH + NaHCO₃ → C₆H₅COONa + CO₂↑ + H₂O'],
+    x:'ابدأ دائمًا بالماء ثم الإيثر ثم NaOH ثم NaHCO₃ ثم HCl ثم H₂SO₄ المركز.'}
+},
+
+/* ---------- ١٢) الهيدروكربونات ---------- */
+hc:{
+ 0:{liq:'rgba(255,140,50,.5)',
+    steps:['ضع قليلًا من الهكسان في أنبوبة.','أضف ماء البروم وارج جيدًا.','لاحظ بقاء اللون البرتقالي دون زوال.'],
+    obs:'لا يزول لون البروم ولا لون البرمنجنات مع الألكانات لأنها مركبات مشبعة، وتتفاعل بالاستبدال وليس بالإضافة.',
+    eq:['CH₄ + Cl₂ (ضوء) → CH₃Cl + HCl'],
+    x:'ثبات اللون = مركب مشبع؛ زوال اللون = رابطة غير مشبعة (ألكين أو ألكاين).'},
+ 1:{liq:'rgba(255,150,60,.5)',decolor:1,
+    seq:[{t:2200,liq:'rgba(120,40,180,.5)',o:'أضف برمنجنات البوتاسيوم: اللون البنفسجي يختفي تدريجيًا.'},
+         {t:1800,ppt:'#6b3f1d',o:'يتكون راسب بني من MnO₂ يؤكد اختزال البرمنجنات (اختبار باير).'}],
+    steps:['أضف ماء البروم إلى الألكين وارج.','لاحظ زوال اللون البرتقالي دون تصاعد HBr.','أضف KMnO₄ قطرات: يزول البنفسجي ويتكون راسب بني.'],
+    obs:'يزول لون البروم فورًا دون تصاعد HBr (إضافة)، ويختزل الألكين برمنجنات البوتاسيوم إلى MnO₂ بني (اختبار باير).',
+    eq:['CH₂=CH₂ + Br₂ → CH₂Br-CH₂Br (عديم اللون)','2KMnO₄ + H₂O → 2KOH + 2MnO₂↓ (بني) + 3[O]'],
+    x:'الإضافة على الرابطة المزدوجة تزيل اللون دون تصاعد HBr؛ الاستبدال في الألكانات لا يزيله.'},
+ 2:{liq:'rgba(255,245,225,.2)',
+    seq:[{t:2400,liq:'rgba(245,215,60,.65)',o:'نترتة البنزين تعطي نيتروبنزين أصفر ذا رائحة لوز مر.'}],
+    steps:['ضع البنزين في أنبوبة جافة.','أضف مزيج النترتة (HNO₃ + H₂SO₄) بحرص.','سخّن في حمام مائي ولاحظ اللون الأصفر.'],
+    obs:'البنزين مع HNO₃/H₂SO₄ يعطي نيتروبنزين أصفر، ومع AlCl₃/CHCl₃ يظهر لون برتقالي أو أحمر.',
+    eq:['C₆H₆ + HNO₃ (H₂SO₄) → C₆H₅NO₂ (أصفر) + H₂O'],
+    x:'الأروماتيات تستبدل ولا تضيف، لذلك لا تزيل لون البروم بسهولة.'},
+ 3:{liq:'rgba(255,255,255,.04)',flame:'#39ff88',
+    steps:['سخّن سلك نحاس حتى يختفي لونه.','المس العينة ثم أعد السلك إلى اللهب.','لاحظ اللهب الأخضر المزرق.'],
+    obs:'سلك النحاس الساخن مع الهاليد يعطي لهبًا أخضر مزرقًا (اختبار بيليستين).',
+    eq:['R-Cl + CuO → CuCl₂ (لهب أخضر)'],
+    x:'بيليستين يكشف الهالوجين عمومًا، ونترات الفضة الكحولية تميز النوع: أليل/بنزيل فوري، ثانوي بالتسخين، أريل لا يتفاعل.'}
+},
+
+/* ---------- ١٣) الكحولات ---------- */
+alc:{
+ 1:{liq:'rgba(210,240,255,.15)',
+    steps:['ضع 0.2 مل كحول مع 3 مل ماء وارج.','لاحظ الذوبان (قد يظهر تعكر بسيط).','أضف NaOH 5%: الكحول لا يذوب فيها.'],
+    obs:'الكحولات حتى خمس ذرات كربون تذوب في الماء، والكبيرة تذوب في الإيثر، وكلها لا تذوب في NaOH 5%.',
+    eq:['ROH + H₂SO₄ → ROH₂⁺ + HSO₄⁻'],
+    x:'ذوبان الكحول في الماء يعتمد على طول السلسلة الهيدروكربونية.'},
+ 2:{liq:'rgba(255,120,30,.55)',
+    seq:[{t:2400,liq:'rgba(60,180,110,.6)',o:'يتحول البرتقالي إلى أخضر Cr³⁺: أكسدة الأولي إلى ألدهيد ثم حمض، والثانوي إلى كيتون.'}],
+    steps:['أضف كاشف الكروميك (K₂Cr₂O₇/H₂SO₄) إلى الكحول.','سخّن قليلًا.','لاحظ التحول من البرتقالي إلى الأخضر.'],
+    obs:'يختفي اللون البرتقالي المحمر لحمض الكروميك ويظهر أخضر أو أزرق مخضر؛ الكحول الثالثي لا يتأكسد.',
+    eq:['3RCH₂OH + 2CrO₃ + 3H₂SO₄ → 3RCHO + Cr₂(SO₄)₃ + 6H₂O','R₃COH + CrO₃ → لا تفاعل'],
+    x:'الثالثي لا يتأكسد لعدم وجود هيدروجين على الكربون الحامل لمجموعة OH.'},
+ 3:{liq:'rgba(240,250,255,.2)',
+    seq:[{t:2600,ppt:'#f2f4f6',o:'تظهر عكارة/طبقة هاليد الألكيل: الثالثي في أقل من دقيقة، الثانوي نحو 5 دقائق، الأولي ببطء.'}],
+    steps:['ضع 1 مل كحول في أنبوبة جافة.','أضف 5 مل كاشف لوكاس (ZnCl₂ + HCl مركز).','سجّل زمن ظهور العكارة أو الطبقة.'],
+    obs:'لوكاس يعطي عكارة أو طبقة هاليد الألكيل: الثالثي سريع جدًا، الثانوي في نحو خمس دقائق، الأولي ببطء أو لا يتفاعل.',
+    eq:['R₃COH + HCl (ZnCl₂) → R₃CCl↓ (طبقة) + H₂O'],
+    x:'الاختبار يعمل للكحولات الصغيرة (أقل من خمس ذرات كربون) لأنها ذائبة في الكاشف.'},
+ 4:{liq:'rgba(120,40,180,.55)',
+    seq:[{t:2200,ppt:'#6b3f1d',o:'يتكون MnO₂ بني ويزول اللون البنفسجي تدريجيًا.'}],
+    steps:['أضف KMnO₄ قطرات إلى الكحول.','ارج ولاحظ زوال البنفسجي وتكوّن راسب بني.','للكشف عن الجليكول استخدم HIO₄ ثم AgNO₃ لليودات.'],
+    obs:'البرمنجنات البنفسجية تختزل إلى MnO₂ بني مع الكحولات؛ الثانوي أسرع من الأولي، والكحول لا يزيل لون البروم.',
+    eq:['2KMnO₄ + H₂O → 2KOH + 2MnO₂↓ + 3[O]','RCHOH-CHOHR + HIO₄ → 2RCHO + HIO₃ + H₂O'],
+    x:'حمض البيرأيوديك يكسر الرابطة بين مجموعتين كحوليتين متجاورتين فقط.'},
+ 5:{liq:'rgba(255,245,235,.2)',ppt:'#f5f5f5',
+    steps:['أضف ماء البروم قطرة قطرة إلى الفينول.','لاحظ الراسب الأبيض الكثيف.','جرّب FeCl₃: يظهر لون بنفسجي أو أزرق.'],
+    obs:'ماء البروم يعطي راسبًا أبيض كثيفًا من 2,4,6-ثلاثي برومو الفينول، وFeCl₃ يعطي لونًا بنفسجيًا.',
+    eq:['C₆H₅OH + 3Br₂ → C₆H₂Br₃OH↓ (أبيض) + 3HBr','6C₆H₅OH + FeCl₃ → H₃[Fe(OC₆H₅)₆] (بنفسجي) + 3HCl'],
+    x:'الفينول يذوب في NaOH ولا يذوب في NaHCO₃، وهذا يفرقه عن الأحماض الكربوكسيلية.'}
+},
+
+/* ---------- ١٤) الألدهيدات ---------- */
+ald:{
+ 1:{liq:'rgba(255,120,30,.55)',
+    seq:[{t:2400,liq:'rgba(60,180,110,.6)',o:'الألدهيد يؤكسد فيظهر أخضر Cr³⁺، والكيتون لا يتغير لونه.'}],
+    steps:['أضف كاشف الكروميك إلى الألدهيد.','سخّن قليلًا.','لاحظ الأخضر؛ وكرر مع كيتون: لا تغير في اللون.'],
+    obs:'الألدهيد يؤكسد بسرعة فيختفي البرتقالي ويظهر الأخضر، والكيتون لا يتأكسد فلا يتغير اللون.',
+    eq:['3RCHO + 2CrO₃ + 3H₂SO₄ → 3RCOOH + Cr₂(SO₄)₃ + 3H₂O'],
+    x:'هذا اختبار تمييز سريع بين الألدهيد والكيتون.'},
+ 2:{liq:'rgba(240,240,255,.15)',
+    seq:[{t:2200,liq:'rgba(200,30,170,.65)',o:'يعود لون الفوكسين البنفسجي/الماجنتا عند إضافة الألدهيد.'}],
+    steps:['أضف كاشف شف إلى الألدهيد.','لاحظ اللون البنفسجي.','لا تسخّن ولا تضف قلويًا حتى لا يفسد الكاشف.'],
+    obs:'كاشف شف عديم اللون أو وردي باهت يعود بنفسجيًا عند إضافة الألدهيد، ولا يتغير مع الكيتون.',
+    eq:['RCHO + Schiff → استعادة لون الفوكسين البنفسجي'],
+    x:'اللون البنفسجي دليل على الألدهيد؛ الكيتون لا يعطي نتيجة.'},
+ 3:{liq:'rgba(30,90,220,.55)',ppt:'#b3261e',
+    seq:[{t:2400,o:'بالتبريد والتسخين يترسب أكسيد النحاسوز الأحمر.'}],
+    steps:['اخلط محلولي فهلنج A وB.','أضف الألدهيد وسخّن في حمام مائي.','لاحظ الراسب الأحمر؛ وبندكت جاهز وأكثر ثباتًا.'],
+    obs:'محلول فهلنج الأزرق يختزل إلى راسب أحمر من أكسيد النحاسوز عند التسخين مع ألدهيد.',
+    eq:['RCHO + 2Cu(OH)₂ + NaOH → RCOONa + Cu₂O↓ (أحمر) + 3H₂O'],
+    x:'فهلنج لا يعطي نتيجة مع الألدهيدات العطرية، وبندكت أفضل معها.'},
+ 4:{liq:'rgba(230,240,255,.2)',mirror:1,
+    steps:['حضّر كاشف تولنس بكميات صغيرة قبل الاستخدام.','أضف الألدهيد وسخّن في حمام مائي دافئ.','لاحظ المرآة الفضية على جدار الأنبوبة.'],
+    obs:'تتكون مرآة فضية لامعة على جدار الأنبوبة عند تسخين الألدهيد مع كاشف تولنس.',
+    eq:['RCHO + 2[Ag(NH₃)₂]OH → RCOONH₄ + 2Ag↓ + 3NH₃ + H₂O'],
+    x:'المرآة الفضية دليل قاطع على مجموعة ألدهيد مختزلة، ولا تعطيها الكيتونات.'},
+ 5:{liq:'rgba(255,245,225,.18)',ppt:'#e8d44d',
+    steps:['أضف محلول اليود والقلوي إلى الأسيتون.','سخّن برفق.','لاحظ الراسب الأصفر ذا الرائحة المميزة.'],
+    obs:'اليودوفورم يعطي راسبًا أصفر من CHI₃ مع الكيتونات الميثيلية والكحولات الثانوية الميثيلية، والفينيل هيدرازين يعطي هيدرازون بلوري.',
+    eq:['CH₃COCH₃ + 3I₂ + 4NaOH → CHI₃↓ (أصفر) + CH₃COONa + 3NaI + 3H₂O'],
+    x:'اليودوفورم يكشف مجموعة CH₃-CO أو CH₃-CH(OH).'}
+},
+
+/* ---------- ١٥) الأحماض ---------- */
+acid:{
+ 0:{liq:'rgba(255,250,240,.2)',gas:1,
+    seq:[{t:2400,ppt:'#f2f4f6',o:'الغاز يعكّر ماء الجير: راسب أبيض من CaCO₃.'}],
+    steps:['ضع قليلًا من الحمض في أنبوبة.','أضف NaHCO₃ 5% ولاحظ الفوران.','مرّر الغاز في ماء الجير ليتعكر.'],
+    obs:'يتصاعد ثاني أكسيد الكربون على شكل فقاعات عند إضافة بيكربونات الصوديوم إلى الحمض، ويعكّر ماء الجير.',
+    eq:['RCOOH + NaHCO₃ → RCOONa + CO₂↑ + H₂O','CO₂ + Ca(OH)₂ → CaCO₃↓ + H₂O'],
+    x:'الفوران مع البيكربونات هو الفرق العملي بين الحمض الكربوكسيلي والفينول.'},
+ 2:{liq:'rgba(255,250,230,.18)',ring:'#f5e6a8',
+    steps:['ضع 1 مل حمض و1 مل كحول في أنبوبة.','أضف 3 قطرات H₂SO₄ مركز.','سخّن في حمام مائي وشمّ الرائحة بحرص.'],
+    obs:'تسخين الحمض مع الكحول وقطرات H₂SO₄ يعطي استرًا برائحة فاكهية؛ الخليك مع الإيثانول يعطي رائحة تفاح.',
+    eq:['CH₃COOH + C₂H₅OH (H₂SO₄) → CH₃COOC₂H₅ (رائحة تفاح) + H₂O'],
+    x:'الاسترة تفاعل عكسي؛ إزالة الماء أو زيادة الكحول تزيد الناتج.'},
+ 3:{liq:'rgba(245,250,255,.2)',
+    seq:[{t:2200,liq:'rgba(130,50,180,.65)',o:'الساليسيلات تعطي لونًا بنفسجيًا مع FeCl₃؛ الخلات والفورمات تعطي أحمر قاتم يتحول لراسب بني بالغليان.'}],
+    steps:['عدّل المحلول ليكون متعادلًا أو حمضيًا خفيفًا.','أضف FeCl₃ قطرات.','لاحظ اللون البنفسجي أو الراسب البني.'],
+    obs:'الساليسيلات تعطي لونًا بنفسجيًا مع كلوريد الحديديك، والبنزوات راسبًا بنيًا، والأحماض اللاكتيك والطرطريك والستريك لونًا أصفر.',
+    eq:['3C₆H₅COONa + FeCl₃ → (C₆H₅COO)₃Fe↓ (بني) + 3NaCl','ساليسيلات + FeCl₃ → معقد بنفسجي'],
+    x:'الحموضة القوية تعطل اختبار FeCl₃؛ لذلك يُجرى على محلول متعادل.'},
+ 4:{liq:'rgba(255,255,255,.05)',gas:1,
+    steps:['اخلط ملح الحمض مع الجير الصودي.','سخّن بقوة في أنبوبة جافة.','لاحظ البنزين المتصاعد، واختبر الفينول بـFeCl₃.'],
+    obs:'تسخين بنزوات الصوديوم مع الجير الصودي يعطي بنزينًا متصاعدًا، والساليسيلات تعطي فينولًا يُكشف بـFeCl₃ بلون بنفسجي.',
+    eq:['C₆H₅COONa + NaOH (CaO) → C₆H₆↑ + Na₂CO₃','C₆H₄(OH)COONa + NaOH (CaO) → C₆H₅OH↑ + Na₂CO₃'],
+    x:'الجير الصودي ينزع CO₂ من ملح الحمض، فيبقى الهيدروكربون أو الفينول.'}
+},
+
+/* ---------- ١٦) المجهول العضوي ---------- */
+orgunk:{
+ 2:{liq:'rgba(255,245,200,.25)',ppt:'#1f4fd8',
+    steps:['حمّض جزءًا من مستخلص الصوديوم بـHCl.','أضف FeSO₄ ثم FeCl₃ قطرات.','لاحظ الأزرق؛ وجرّب خلات الرصاص للكبريت وAgNO₃ للهالوجين.'],
+    obs:'بعد مستخلص الصوديوم: النيتروجين يُكشف بأزرق بروسيا، والكبريت براسب أسود مع خلات الرصاص، والهالوجين براسب مع AgNO₃ بعد التحميض.',
+    eq:['Fe²⁺ + 6CN⁻ → [Fe(CN)₆]⁴⁻','3[Fe(CN)₆]⁴⁻ + 4Fe³⁺ → Fe₄[Fe(CN)₆]₃↓ (أزرق بروسيا)','S²⁻ + Pb²⁺ → PbS↓ (أسود)','Ag⁺ + X⁻ → AgX↓'],
+    x:'مستخلص لاسين يحوّل العناصر إلى أملاح صوديوم ذائبة تسهّل الكشف.'}
+}
+};
+
+Object.keys(DEMOS).forEach(function(k){var L=CURR.find(function(x){return x.k==k});if(!L)return;Object.keys(DEMOS[k]).forEach(function(i){L.sec[+i].demo=DEMOS[k][i]})});
+
+function setFx(type,colors){const fx=$('fx');if(!fx)return;fx.className='fx '+type;const cs=[].concat(colors);let i=0;const step=function(){fx.style.setProperty('--fx',cs[i%cs.length]);i++;if(cs.length>1&&i<200)S.tm.push(setTimeout(step,1500))};step()}
+function clearP(){const p=$('ppt');p.style.transition='height 1.1s ease-in';p.style.height='0px';$('cloud').style.opacity=0;S.tm.push(setTimeout(function(){p.style.transition=''},1200))}
+function cuStep(st){if(st.liq)$('liq').style.background=st.liq;if(st.decolor)$('liq').style.background='rgba(150,210,255,.16)';if(st.clear)clearP();if(st.ppt)showP(st.ppt);if(st.gas)bubbles();if(st.mirror)$('tube').classList.add('mirror');if(st.flame)setFx('fire',st.flame);if(st.bead)setFx('bead',st.bead);if(st.spot)setFx('spot',st.spot);if(st.ring)setFx('ring',st.ring);if(st.o)$('cuout').insertAdjacentHTML('beforeend','<p class="ob">👁 '+f(st.o)+'</p>')}
+
+function cuDemo(li,si){const L=CURR.find(function(x){return x.k==li});const d=L&&L.sec[si]&&L.sec[si].demo;if(!d||S.busy)return;
+ stageFor('cu');S.k=null;reset();$('tube').classList.remove('mirror');$('cuout').innerHTML='';
+ if(window.innerWidth<=800){try{$('custage').scrollIntoView({behavior:'smooth',block:'start'})}catch(e){}}
+ if(d.liq)$('liq').style.background=d.liq;
+ if(d.flame)setFx('fire',d.flame);if(d.bead)setFx('bead',d.bead);if(d.spot)setFx('spot',d.spot);if(d.ring)setFx('ring',d.ring);
+ pour(function(){
+  if(d.decolor)$('liq').style.background='rgba(150,210,255,.16)';
+  if(d.mirror)$('tube').classList.add('mirror');
+  if(d.ppt)showP(d.ppt);if(d.gas)bubbles();
+  let h='<div class="blk">';
+  if(d.steps&&d.steps.length)h+='<div class="stp"><b>خطوات التنفيذ</b><ol>'+d.steps.map(function(x){return '<li>'+f(x)+'</li>'}).join('')+'</ol></div>';
+  h+='<p class="ob">👁 '+f(d.obs)+'</p>';
+  if(d.eq&&d.eq.length)h+='<div class="eq">'+d.eq.map(fe).join('<br>')+'</div>';
+  if(d.x)h+='<p class="ex">💡 '+f(d.x)+'</p>';
+  h+='</div>';$('cuout').innerHTML=h;
+  if(d.seq){let t=0;d.seq.forEach(function(st){t+=st.t||1500;S.tm.push(setTimeout(function(){cuStep(st)},t))})}
+ });
+}
+
+function cuShow(k){const L=CURR.find(function(x){return x.k==k});if(!L)return;
+ $('culist').hidden=true;$('cuview').hidden=false;
+ $('cuhead').innerHTML='<div class="cu-top"><div><div class="lbl">الدرس '+L.n+' · '+L.tag+'</div><h2 style="margin:2px 0">'+L.t+'</h2><div class="ex">'+L.s+'</div></div><button class="cu-demo" onclick="cuHome()">↩ كل الدروس</button></div>';
+ $('cubody').innerHTML=L.sec.map(function(s,i){return '<div class="cu-sec"><h3>'+s.h+'</h3>'+(s.p?'<p>'+s.p+'</p>':'')+(s.p2?'<p>'+s.p2+'</p>':'')+cuTbl(s.tbl)+((s.eq||[]).map(function(e){return '<div class="eq">'+fe(e)+'</div>'}).join(''))+(s.demo?'<button class="cu-demo" onclick="cuDemo(\''+L.k+'\','+i+')">🧪 نفّذ التجربة</button>':'')+'</div>'}).join('');
+ stageFor('cu');S.k=null;reset();$('tube').classList.remove('mirror');$('cuout').innerHTML='';window.scrollTo({top:0,behavior:'smooth'});}
+
+/* ===== بنك أسئلة دروس المنهج 2026 =====
+   كل درس: ٥ صح/غلط + ٥ اختيار من متعدد + ٥ مقالي
+   آخر سؤال في كل نوع (المعلَّم بـ r:1) مراجعة على الدرس السابق. */
+const QB={
+
+dry:{
+tf:[
+ {q:'يعطي الصوديوم لون لهب أصفر ذهبيًا قويًا يحجب ألوان العناصر الأخرى.',a:true,e:'لون الصوديوم شديد السطوع، ولهذا يُستبعد أو يُنظر عبر زجاجة الكوبلت الزرقاء.'},
+ {q:'تُستخدم خرزة البوراكس للكشف عن الشقوق الحامضية (الأنيونات).',a:false,e:'خرزة البوراكس تكشف عن أكاسيد الفلزات أي الكاتيونات بألوانها المميزة، لا عن الأنيونات.'},
+ {q:'يترك النحاس في تجويف الفحم طبقة بنية أو حمراء داكنة.',a:true,e:'طبقة النحاس على جدار التجويف البارد بنية إلى حمراء داكنة، وتميزه عن الرصاص الأصفر.'},
+ {q:'يحتاج اختبار تلوين اللهب إلى كمية كبيرة من العينة تزيد على جرام.',a:false,e:'تكفي كمية صغيرة من الملح الصلب على طرف سلك مبلل، وهذا من مزايا الاختبار الجاف.'},
+ {q:'تُغني الاختبارات الجافة عن التحليل الرطب في تحديد الكاتيون.',a:false,e:'تعطي توقعًا أوليًا فقط؛ لأن الألوان قد تتشابه أو تتأثر بوجود أكثر من عنصر، فيلزم التأكيد بالمحاليل.'}
+],
+mc:[
+ {q:'أي الأيونات يعطي لهبًا أخضر تفاحيًا؟',o:['Na⁺','Ba²⁺','K⁺','Ca²⁺'],a:1,e:'الباريوم Ba²⁺ يعطي أخضر تفاحيًا، والصوديوم أصفر، والبوتاسيوم بنفسجي، والكالسيوم أحمر طوبي.'},
+ {q:'ما لون لهب البوتاسيوم؟',o:['أصفر ذهبي','بنفسجي باهت','أحمر طوبي','أخضر مزرق'],a:1,e:'البوتاسيوم يعطي بنفسجيًا باهتًا، ويظهر قرمزيًا عبر زجاجة الكوبلت الزرقاء.'},
+ {q:'ما لون خرزة البوراكس مع الكوبلت في اللهب المؤكسد والمختزل؟',o:['أزرق غامق في الحالتين','أخضر زمردي في الحالتين','بنفسجي في المؤكسد فقط','أصفر بني في الحالتين'],a:0,e:'الكوبلت يعطي خرزة زرقاء غامقة في اللهب المؤكسد والمختزل معًا.'},
+ {q:'لماذا تُستخدم زجاجة الكوبلت الزرقاء في اختبار اللهب؟',o:['لتمييز لهب البوتاسيوم في وجود الصوديوم','لتكبير حجم اللهب','لتبريد العينة قبل التسخين','لمنع تطاير الأبخرة السامة'],a:0,e:'زجاجة الكوبلت تحجب اللهب الأصفر القوي للصوديوم فيظهر بنفسجي البوتاسيوم.'},
+ {q:'أيٌّ مما يلي ليس من الاختبارات الجافة؟',o:['تلوين اللهب','خرزة البوراكس','تجويف الفحم','الترسيب بحمض الهيدروكلوريك'],a:3,e:'الترسيب بحمض الهيدروكلوريك اختبار رطب يحتاج محلولًا، أما الثلاثة الأخرى فتُجرى على العينة الصلبة.'}
+],
+es:[
+ {q:'اشرح خطوات اختبار تلوين اللهب.',a:'يُبلَّل طرف سلك بلاتين أو قضيب أسبستوس بالماء المقطر، ثم يُغمس في الملح الصلب ويُعرَض على اللهب المؤكسد. يُلاحظ اللون المميز للعنصر ويُقارن بألوان العناصر الأخرى، وعند وجود الصوديوم يُنظر عبر زجاجة الكوبلت الزرقاء أو تُستبعد العينة.'},
+ {q:'لماذا لا تُغني الاختبارات الجافة عن التحليل الرطب؟',a:'لأنها تعطي فكرة أولية فقط، وقد تتشابه ألوان بعض العناصر أو تتأثر بوجود أكثر من عنصر في العينة. لذلك تُستخدم لتضييق الاحتمالات ثم يؤكد التحليل الرطب كل أيون بكاشف نوعي.'},
+ {q:'كيف تميز بين النحاس والحديد بخرزة البوراكس؟',a:'النحاس يعطي في اللهب المؤكسد خرزة خضراء مزرقاء، وفي المختزل بنيًا محروقًا أو أحمر. أما الحديد فيعطي في المؤكسد أصفر إلى بني، وفي المختزل أخضر فاتحًا.'},
+ {q:'ما دور كربونات الصوديوم في اختبار تجويف الفحم؟',a:'تُخلط مع العينة لتسهيل صهرها واختزالها عند التسخين باللهب المختزل، فتظهر طبقة الفلز الملونة على جدار التجويف البارد.'},
+ {q:'قارن بين الاختبارات الجافة والرطبة من حيث السرعة وكمية العينة والدقة.',a:'الجافة أسرع وتحتاج عينة أقل، لكنها أقل دقة وتعطي توقعًا أوليًا فقط. الرطبة أدق وتؤكد الأيون بكواشف نوعية، لكنها تحتاج إذابة العينة وخطوات أطول.'}
+]},
+
+wet:{
+tf:[
+ {q:'حمض الهيدروكلوريك إلكتروليت قوي يتأين تمامًا في الماء.',a:true,e:'HCl يتفكك تمامًا إلى H⁺ وCl⁻، لذلك يُكتب تفككه بسهم واحد.'},
+ {q:'حمض الخليك CH₃COOH يتأين تمامًا في الماء.',a:false,e:'حمض الخليك إلكتروليت ضعيف يتأين جزئيًا، ويُكتب تفككه بسهم اتزان ⇌.'},
+ {q:'التفاعل العكسي يُكتب بسهم واحد في اتجاه النواتج.',a:false,e:'العكسي يُكتب بسهم مزدوج ⇌ لأنه يصل إلى اتزان تسير فيه سرعتا التفاعل الأمامي والعكسي معًا.'},
+ {q:'تكوين راسب أو غاز أو ماء يسحب التفاعل نحو التمام.',a:true,e:'خروج أحد النواتج من وسط التفاعل يقلل تركيزه فيسير التفاعل في اتجاه تكوينه حتى يقترب من التمام.'},
+ {q:'اختبار تلوين اللهب يكشف عن الكاتيونات في الأملاح الصلبة.',a:true,e:'هذا صحيح، وهو اختبار جاف سريع يعطي توقعًا أوليًا عن الفلز قبل التحليل الرطب.',r:1}
+],
+mc:[
+ {q:'أي مما يلي إلكتروليت ضعيف؟',o:['NaCl','HCl','CH₃COOH','KNO₃'],a:2,e:'حمض الخليك يتأين جزئيًا، أما NaCl وHCl وKNO₃ فإلكتروليتات قوية.'},
+ {q:'ما كاشف المجموعة الأولى في الفصل الجماعي للكاتيونات؟',o:['HCl مخفف','H₂S في وسط حمضي','NH₄OH + NH₄Cl','(NH₄)₂CO₃'],a:0,e:'المجموعة الأولى تُرسَّب بكلوريداتها البيضاء باستخدام HCl المخفف على البارد.'},
+ {q:'ما كاشف المجموعة الثالثة؟',o:['HCl مخفف','H₂S حمضي','NH₄OH مع NH₄Cl','(NH₄)₂CO₃'],a:2,e:'المجموعة الثالثة تُرسَّب هيدروكسيداتها بمحلول النشادر مع كلوريد الأمونيوم.'},
+ {q:'ما الجوهر المعدِّل الذي يضاف مع NH₄OH عند ترسيب المجموعة الثالثة؟',o:['NH₄Cl','NaCl','HCl','NaOH'],a:0,e:'NH₄Cl يخفض تركيز OH⁻ فيمنع ترسب هيدروكسيدات المجموعتين الرابعة والخامسة مع الثالثة.'},
+ {q:'أي ملح يعطي لهبًا بنفسجيًا باهتًا؟',o:['KCl','NaCl','CaCl₂','BaCl₂'],a:0,e:'البوتاسيوم يعطي بنفسجيًا باهتًا، والصوديوم أصفر، والكالسيوم أحمر طوبي، والباريوم أخضر تفاحي.',r:1}
+],
+es:[
+ {q:'عرّف الإلكتروليت القوي والضعيف مع مثال لكل منهما.',a:'الإلكتروليت القوي مادة تتفكك تمامًا في الماء إلى أيونات مثل HCl وNaOH والأملاح الذائبة. الضعيف يتفكك جزئيًا مثل CH₃COOH وNH₄OH، ويُكتب تفككه بسهم اتزان.'},
+ {q:'اشرح حاصل الإذابة SP ومتى يترسب الملح.',a:'SP هو حاصل ضرب تراكيز الأيونات في محلول مشبع، وله قيمة ثابتة عند درجة حرارة معينة. إذا زاد حاصل ضرب الأيونات في المحلول عن SP يترسب الملح حتى يعود إلى قيمة SP.'},
+ {q:'ما تأثير الأيون المشترك؟ اذكر مثالًا.',a:'إضافة أيون مشترك تزيد تركيز أحد أيونات الملح فيتجاوز حاصل الضرب SP فيترسب. مثال: إضافة HCl إلى محلول NaCl مشبع تزيد Cl⁻ فيترسب NaCl أبيض.'},
+ {q:'لماذا نضيف NH₄Cl مع NH₄OH عند ترسيب المجموعة الثالثة؟',a:'لأن NH₄Cl يقلل تركيز OH⁻ فيمنع ترسيب هيدروكسيدات المجموعتين الرابعة والخامسة (مثل Mg(OH)₂) مع هيدروكسيدات المجموعة الثالثة، فيبقى الفصل نظيفًا.'},
+ {q:'اذكر اختبارين جافين يساعدان على التعرف على النحاس.',a:'تلوين اللهب: أخضر مزرق. وخرزة البوراكس: خضراء مزرقاء في اللهب المؤكسد وبني محروق أو أحمر في المختزل. ويمكن إضافة تجويف الفحم: طبقة بنية أو حمراء داكنة.',r:1}
+]},
+
+g1:{
+tf:[
+ {q:'يُرسَّب أفراد المجموعة الأولى بإضافة HCl المخفف على البارد.',a:true,e:'كلوريدات المجموعة الأولى شحيحة الذوبان جدًا، فتُفصل أولًا بـHCl المخفف على البارد.'},
+ {q:'كلوريدات المجموعة الأولى شديدة الذوبان في الماء.',a:false,e:'هي شحيحة الذوبان جدًا، ولهذا تترسب بسهولة وتُفصل في بداية التحليل.'},
+ {q:'يذوب PbCl₂ في الماء الساخن ويعود بلورات لامعة عند التبريد.',a:true,e:'هذه خاصية مميزة للرصاص تُستخدم لتمييزه عن AgCl وHg₂Cl₂.'},
+ {q:'لا يذوب AgCl في محلول النشادر.',a:false,e:'AgCl يذوب في النشادر مكوّنًا المعقد [Ag(NH₃)₂]Cl الذائب عديم اللون.'},
+ {q:'حمض الخليك إلكتروليت ضعيف يتأين جزئيًا في الماء.',a:true,e:'الضعيف يتفكك جزئيًا ويُكتب تفككه بسهم اتزان ⇌، بخلاف HCl القوي الذي يتفكك تمامًا.',r:1}
+],
+mc:[
+ {q:'ما لون كلوريدات المجموعة الأولى؟',o:['أبيض','أصفر','أسود','بني'],a:0,e:'كلوريدات الفضة والرصاص والزئبقوز بيضاء، وهي الراسب الدال على المجموعة الأولى.'},
+ {q:'أي كلوريد يذوب في الماء الساخن ويعود بالتبريد؟',o:['AgCl','PbCl₂','Hg₂Cl₂','BaCl₂'],a:1,e:'PbCl₂ يذوب في الماء الساخن ويعود بلورات لامعة بالتبريد، وهذه علامة مميزة للرصاص.'},
+ {q:'الراسب الأسود الذي يظهر مع النشادر دليل على وجود:',o:['Ag⁺','Pb²⁺','Hg₂²⁺','Cu²⁺'],a:2,e:'Hg₂Cl₂ مع النشادر يعطي زئبقًا حرًا أسود وكلوريد الزئبق الأميني، وهذا يميز الزئبقوز.'},
+ {q:'ما لون راسب يوديد الفضة AgI؟',o:['أصفر باهت','أبيض','أسود','بني'],a:0,e:'AgI أصفر باهت ولا يذوب في النشادر، بخلاف AgCl الذي يذوب.'},
+ {q:'أي مما يلي يزيد تركيز أيون مشترك وقد يسبب ترسيب ملح؟',o:['إضافة HCl إلى محلول NaCl مشبع','إضافة ماء مقطر','تسخين المحلول','إضافة كاشف عضوي'],a:0,e:'أيون Cl⁻ المشترك يرفع حاصل ضرب الأيونات فوق SP فيترسب NaCl أبيض.',r:1}
+],
+es:[
+ {q:'اشرح كيفية التمييز بين كلوريدات المجموعة الأولى الثلاثة.',a:'يُغسل الراسب ويُعامل بالماء الساخن: يذوب PbCl₂ ويعود بلورات بالتبريد، ولا يتأثر AgCl ولا Hg₂Cl₂. ثم يُضاف النشادر: يذوب AgCl مكوّنًا معقدًا ذائبًا، أما Hg₂Cl₂ فيعطي راسبًا أسود من الزئبق الحر وكلوريد الزئبق الأميني.'},
+ {q:'لماذا يُغسل راسب المجموعة الأولى قبل إجراء الاختبارات؟',a:'للتخلص من الأيونات الذائبة الأخرى العالقة بالراسب، حتى تكون النتائج اللونية دالة على أفراد المجموعة وحدها ولا تتأثر ببقايا المحلول الأصلي.'},
+ {q:'كيف تؤكد وجود Pb²⁺؟ واكتب المعادلة.',a:'يُضاف يوديد البوتاسيوم فيتكون راسب أصفر من PbI₂ يذوب في الماء الساخن ويعود بالتبريد. المعادلة: Pb²⁺ + 2I⁻ → PbI₂↓ (أصفر). ويمكن التأكيد بكرومات البوتاسيوم: راسب أصفر PbCrO₄.'},
+ {q:'لماذا يذوب AgCl في النشادر؟ اكتب معادلة التفاعل.',a:'لأن Ag⁺ يكوّن مع النشادر معقدًا ثابتًا ذائبًا [Ag(NH₃)₂]⁺، فينخفض تركيز Ag⁺ الحر تحت حد الإذابة فيذوب الراسب. المعادلة: AgCl + 2NH₄OH → [Ag(NH₃)₂]Cl + 2H₂O.'},
+ {q:'اشرح تأثير الأيون المشترك بمثال NaCl المشبع مع HCl.',a:'إضافة HCl إلى محلول NaCl مشبع تزيد تركيز أيون Cl⁻ المشترك، فيتجاوز حاصل ضرب الأيونات قيمة SP فيترسب NaCl أبيض. المعادلة المختصرة: Na⁺ + Cl⁻ ⇌ NaCl↓.',r:1}
+]},
+
+g2:{
+tf:[
+ {q:'كاشف المجموعة الثانية هو H₂S في وسط حمضي.',a:true,e:'الوسط الحمضي يمنع ترسيب كبريتيدات المجموعتين الرابعة والخامسة، فتترسب كبريتيدات الثانية فقط.'},
+ {q:'كبريتيد النحاس أسود وكبريتيد الكادميوم أصفر.',a:true,e:'CuS أسود وCdS أصفر، وهذا فرق لوني مهم داخل تحت المجموعة (أ).'},
+ {q:'لا تذوب كبريتيدات الزرنيخ والأنتيمون والقصدير في كبريتيد الأمونيوم الأصفر.',a:false,e:'هذه الكبريتيدات تذوب مكوّنة أملاح ثيو ذائبة، وتمثل تحت المجموعة (ب).'},
+ {q:'كبريتيد البزموث Bi₂S₃ بني غامق.',a:true,e:'Bi₂S₃ بني غامق، ويُستخدم لونه للتمييز داخل تحت المجموعة (أ).'},
+ {q:'يذوب كلوريد الفضة في محلول النشادر مكوّنًا معقدًا ذائبًا.',a:true,e:'AgCl + 2NH₄OH → [Ag(NH₃)₂]Cl + 2H₂O، ويبقى الراسب الأسود هو علامة Hg₂Cl₂.',r:1}
+],
+mc:[
+ {q:'أي كبريتيد لونه بني غامق؟',o:['CdS','Bi₂S₃','ZnS','MnS'],a:1,e:'Bi₂S₃ بني غامق، أما CdS فأصفر وZnS أبيض وMnS وردي لحمي.'},
+ {q:'أي العناصر تضمها تحت المجموعة (أ)؟',o:['Cu, Cd, Bi, Hg','As, Sb, Sn','Zn, Mn, Ni, Co','Ba, Sr, Ca'],a:0,e:'كبريتيدات Cu وCd وBi وHg لا تذوب في كبريتيد الأمونيوم، فهي تحت المجموعة (أ).'},
+ {q:'تذوب كبريتيدات تحت المجموعة (ب) في:',o:['HCl مخفف','محلول (NH₄)₂S الأصفر','NaOH','الماء المقطر'],a:1,e:'كبريتيدات الزرنيخ والأنتيمون والقصدير تذوب في كبريتيد الأمونيوم مكوّنة أملاح ثيو.'},
+ {q:'ما الكاشف الذي يميز Cu²⁺ داخل تحت المجموعة (أ)؟',o:['زيادة محلول النشادر','يوديد البوتاسيوم','ثيوسيانات البوتاسيوم','فوسفات الصوديوم'],a:0,e:'زيادة النشادر تعطي محلولًا أزرق غامقًا من [Cu(NH₃)₄]²⁺، وهو مميز للنحاس.'},
+ {q:'أي كاشف يفصل المجموعة الأولى عن باقي المجموعات؟',o:['HCl مخفف','H₂S','NH₄OH','Na₂CO₃'],a:0,e:'HCl المخفف يرسّب كلوريدات المجموعة الأولى فقط، ثم يُرشح ويُكمل على الراشح.',r:1}
+],
+es:[
+ {q:'لماذا تترسب المجموعة الثانية في وسط حمضي؟',a:'لأن حاصل إذابة كبريتيداتها منخفض جدًا، فالتركيز القليل من S²⁻ في الوسط الحمضي يكفي لتجاوز SP. وفي الوقت نفسه يبقى تركيز S²⁻ غير كافٍ لترسيب كبريتيدات المجموعتين الرابعة والخامسة، فيحدث الفصل.'},
+ {q:'اشرح تقسيم المجموعة الثانية إلى (أ) و(ب).',a:'تُعامل الكبريتيدات بمحلول كبريتيد الأمونيوم الأصفر: كبريتيدات Cu وCd وBi وHg لا تذوب وتمثل تحت المجموعة (أ). أما كبريتيدات As وSb وSn فتذوب مكوّنة أملاح ثيو ذائبة وتمثل تحت المجموعة (ب).'},
+ {q:'كيف تميز Cu²⁺ عن Cd²⁺؟',a:'بإضافة زيادة من النشادر: النحاس يعطي محلولًا أزرق غامقًا من [Cu(NH₃)₄]²⁺، أما الكادميوم فيعطي راسبًا أبيض من Cd(OH)₂ يذوب في الزيادة، ويُكشف بعدها بـH₂S كراسب أصفر CdS.'},
+ {q:'اكتب معادلة ترسيب CuS واذكر لونه.',a:'المعادلة: Cu²⁺ + H₂S → CuS↓ + 2H⁺، ولون الراسب أسود. ويمكن كتابتها بالصورة الجزيئية: CuSO₄ + H₂S → CuS↓ + H₂SO₄.'},
+ {q:'كيف تميز AgCl عن PbCl₂؟',a:'بالماء الساخن: PbCl₂ يذوب ويعود بلورات بالتبريد، أما AgCl فلا يتأثر. ثم بالنشادر: AgCl يذوب مكوّنًا معقدًا ذائبًا، أما PbCl₂ فلا يعطي نفس السلوك الواضح.',r:1}
+]},
+
+g3:{
+tf:[
+ {q:'كاشف المجموعة الثالثة هو NH₄OH مع NH₄Cl.',a:true,e:'النشادر يرسّب الهيدروكسيدات، وNH₄Cl يضبط تركيز OH⁻ فيمنع ترسب المجموعة الرابعة.'},
+ {q:'هيدروكسيد الألومنيوم أمفوتيري يذوب في هيدروكسيد الصوديوم.',a:true,e:'Al(OH)₃ يذوب في NaOH مكوّنًا ألومينات ذائبة، وهذه خاصية أمفوتيرية.'},
+ {q:'لا يذوب هيدروكسيد الكروم في زيادة هيدروكسيد الصوديوم.',a:false,e:'Cr(OH)₃ أمفوتيري أيضًا ويذوب مكوّنًا كروميت أخضر، ثم يتأكسد إلى كرومات صفراء.'},
+ {q:'هيدروكسيد الحديدوز أخضر باهت ويسمر بالهواء.',a:true,e:'Fe(OH)₂ أخضر باهت يتأكسد بأكسجين الهواء إلى Fe(OH)₃ البني المحمر.'},
+ {q:'تذوب كبريتيدات الزرنيخ والأنتيمون والقصدير في كبريتيد الأمونيوم الأصفر.',a:true,e:'تكوّن أملاح ثيو ذائبة، وتمثل تحت المجموعة (ب) في درس المجموعة الثانية.',r:1}
+],
+mc:[
+ {q:'ما لون راسب هيدروكسيد الحديديك Fe(OH)₃؟',o:['بني محمر','أبيض جيلاتيني','أخضر باهت','أسود'],a:0,e:'Fe(OH)₃ بني محمر، وAl(OH)₃ أبيض جيلاتيني، وCr(OH)₃ رمادي مخضر، وFe(OH)₂ أخضر باهت.'},
+ {q:'ماذا ينتج عن إذابة Cr(OH)₃ في NaOH ثم إضافة H₂O₂؟',o:['كرومات صفراء','ألومينات','برمنجنات بنفسجية','كبريتات بيضاء'],a:0,e:'يتكون كروميت أخضر يتأكسد بفوق أكسيد الهيدروجين إلى كرومات صفراء Na₂CrO₄.'},
+ {q:'ما الكاشف المؤكد لأيون الحديدوز Fe²⁺؟',o:['K₃[Fe(CN)₆]','KSCN','KI','K₂CrO₄'],a:0,e:'Fe²⁺ مع حديديسيانيد البوتاسيوم يعطي راسب أزرق تيرنبول، أما Fe³⁺ فيُكشف بـKSCN أو K₄[Fe(CN)₆].'},
+ {q:'ماذا ينتج عن إذابة Al(OH)₃ في زيادة NaOH؟',o:['ألومينات ذائبة','كروميت','راسب دائم','غاز هيدروجين'],a:0,e:'Al(OH)₃ + NaOH → NaAlO₂ + 2H₂O، فتتكون ألومينات ذائبة.'},
+ {q:'أي كبريتيد يذوب في محلول كبريتيد الأمونيوم؟',o:['CuS','As₂S₃','Bi₂S₃','HgS'],a:1,e:'As₂S₃ من تحت المجموعة (ب) ويذوب مكوّنًا ثيو زرنيخات، أما الباقي فلا يذوب.',r:1}
+],
+es:[
+ {q:'لماذا يضاف NH₄Cl قبل NH₄OH في ترسيب المجموعة الثالثة؟',a:'لأن NH₄Cl يخفض تركيز OH⁻ الناتج من تأين النشادر، فيمنع ترسيب هيدروكسيدات المجموعتين الرابعة والخامسة (خاصة Mg(OH)₂) مع المجموعة الثالثة، ويضمن فصلًا نظيفًا.'},
+ {q:'اشرح السلوك الأمفوتيري لهيدروكسيد الألومنيوم والكروم.',a:'كلاهما يذوب في الأحماض كقاعدة، ويذوب أيضًا في القلويات كحمض: Al(OH)₃ يعطي ألومينات NaAlO₂، وCr(OH)₃ يعطي كروميت NaCrO₂ أخضر. وهذا السلوك يميزهما داخل المجموعة.'},
+ {q:'كيف تؤكد Fe³⁺ وFe²⁺؟',a:'Fe³⁺: لون أحمر دموي مع KSCN، وراسب أزرق بروسيا مع K₄[Fe(CN)₆]. أما Fe²⁺: راسب أزرق تيرنبول مع K₃[Fe(CN)₆]، ويتأكسد محلوله بالهواء إلى Fe³⁺.'},
+ {q:'اكتب معادلة أكسدة الكروميت إلى كرومات.',a:'2NaCrO₂ + 3H₂O₂ + 2NaOH → 2Na₂CrO₄ (أصفر) + 4H₂O. يتأكسد الكروم من +3 إلى +6 فيظهر اللون الأصفر للكرومات.'},
+ {q:'ما الفرق بين تحت المجموعة (أ) و(ب) في المجموعة الثانية؟',a:'تحت (أ): كبريتيدات Cu وCd وBi وHg لا تذوب في كبريتيد الأمونيوم. تحت (ب): كبريتيدات As وSb وSn تذوب في كبريتيد الأمونيوم الأصفر مكوّنة أملاح ثيو ذائبة.',r:1}
+]},
+
+g4:{
+tf:[
+ {q:'كاشف المجموعة الرابعة هو H₂S في وسط قاعدي نشادري.',a:true,e:'الوسط النشادري يرفع تركيز S²⁻ فيترسب Zn وMn وNi وCo، بينما لا تترسب في الوسط الحمضي.'},
+ {q:'كبريتيد الزنك أبيض ويذوب في حمض الهيدروكلوريك المخفف.',a:true,e:'ZnS أبيض، ولأنه يذوب في الحمض المخفف لا يترسب في مجموعة H₂S الحمضية.'},
+ {q:'كبريتيد النيكل وكبريتيد الكوبلت أسودان.',a:true,e:'NiS وCoS أسودان، وهذا يجعل التمييز بينهما بالكواشف الخاصة لا باللون.'},
+ {q:'كبريتيد المنجنيز بنفسجي اللون.',a:false,e:'MnS وردي لحمي، وليس بنفسجيًا. اللون البنفسجي يظهر في تأكيد المنجنيز بعد أكسدته إلى برمنجنات.'},
+ {q:'يذوب هيدروكسيد الألومنيوم في زيادة هيدروكسيد الصوديوم.',a:true,e:'نعم، لأنه أمفوتيري ويكوّن ألومينات ذائبة، وهذه معلومة من المجموعة الثالثة.',r:1}
+],
+mc:[
+ {q:'ما الكاشف المميز للنيكل؟',o:['ثنائي ميثيل جليوكسيم','ثيوسيانات البوتاسيوم','يوديد البوتاسيوم','فوسفات الصوديوم'],a:0,e:'ثنائي ميثيل جليوكسيم يعطي مع Ni²⁺ في وسط نشادري راسبًا أحمر مميزًا.'},
+ {q:'ماذا ينتج عن أكسدة Mn²⁺ بـPbO₂ في وجود HNO₃ مركز؟',o:['برمنجنات بنفسجية MnO₄⁻','أكسيد منجنيز بني MnO₂','كبريتيد منجنيز وردي','كلوريد منجنيز'],a:0,e:'يتأكسد Mn²⁺ إلى MnO₄⁻ بنفسجي، وهو تأكيد قوي للمنجنيز.'},
+ {q:'ما لون معقد الكوبلت مع ثيوسيانات الأمونيوم في كحول الأميل؟',o:['أزرق','أحمر','أصفر','أخضر'],a:0,e:'يتكون [Co(SCN)₄]²⁻ أزرق، ويُستخرج في كحول الأميل لزيادة وضوح اللون.'},
+ {q:'أي كبريتيد من كبريتيدات المجموعة الرابعة أبيض؟',o:['ZnS','NiS','CoS','MnS'],a:0,e:'ZnS أبيض، وNiS وCoS أسودان، وMnS وردي لحمي.'},
+ {q:'ما الكاشف الذي يعطي لونًا أحمر دمويًا مع Fe³⁺؟',o:['KSCN','KI','K₄[Fe(CN)₆]','NaOH'],a:0,e:'ثيوسيانات البوتاسيوم تعطي مع Fe³⁺ لونًا أحمر دمويًا مميزًا.',r:1}
+],
+es:[
+ {q:'لماذا يترسب ZnS في الوسط النشادري ولا يترسب في الوسط الحمضي؟',a:'في الوسط النشادري يرتفع تركيز S²⁻ فيتجاوز حاصل الضرب SP فيترسب ZnS. أما في الوسط الحمضي فينخفض تركيز S²⁻ (لأن H⁺ يزاحم) فلا يصل الحاصل إلى SP، ولهذا يبقى الزنك في محلول المجموعة الثانية.'},
+ {q:'اشرح الكشف عن Mn²⁺.',a:'يُضاف PbO₂ مع HNO₃ مركز ويُسخن، فيتأكسد Mn²⁺ إلى MnO₄⁻ بنفسجي. المعادلة: 2Mn²⁺ + 5PbO₂ + 4H⁺ → 2MnO₄⁻ + 5Pb²⁺ + 2H₂O. ويمكن التأكيد باللون الوردي اللحمي لـMnS في الترسيب.'},
+ {q:'كيف تميز Ni²⁺ عن Co²⁺؟',a:'النيكل: راسب أحمر مع ثنائي ميثيل جليوكسيم في وسط نشادري. الكوبلت: لون أزرق مع ثيوسيانات الأمونيوم في وجود كحول الأميل. أما كبريتيداهما فكلاهما أسود، فلا يكفي اللون للتمييز.'},
+ {q:'اكتب معادلة ترسيب ZnS.',a:'Zn²⁺ + S²⁻ → ZnS↓ (أبيض)، أو بالصورة الجزيئية: ZnSO₄ + (NH₄)₂S → ZnS↓ + (NH₄)₂SO₄. ويذوب الراسب في HCl المخفف.'},
+ {q:'اذكر سلوك هيدروكسيدات المجموعة الثالثة مع هيدروكسيد الصوديوم.',a:'Al(OH)₃ وCr(OH)₃ أمفوتيريان يذوبان في زيادة NaOH مكوّنين ألومينات وكروميت على الترتيب. أما Fe(OH)₃ وFe(OH)₂ فلا يذوبان في القلوي.',r:1}
+]},
+
+g5:{
+tf:[
+ {q:'كاشف المجموعة الخامسة هو (NH₄)₂CO₃ في وسط نشادري.',a:true,e:'كربونات الأمونيوم في وسط نشادري ترسّب كربونات الباريوم والسترونشيوم والكالسيوم البيضاء.'},
+ {q:'كبريتيد الباريوم BaCrO₄ أصفر اللون.',a:true,e:'الصيغة الصحيحة كرومات الباريوم BaCrO₄، وهي راسب أصفر مميز للباريوم.'},
+ {q:'أكسالات الكالسيوم راسب أبيض.',a:true,e:'CaC₂O₄ أبيض، ويتكون مع أكسالات الأمونيوم ويُستخدم لتأكيد الكالسيوم.'},
+ {q:'تترسب كرومات السترونشيوم بسهولة في المحاليل المخففة.',a:false,e:'SrCrO₄ يترسب في المحاليل المركزة فقط، ولذلك يُزال الباريوم أولًا قبل الكشف عن السترونشيوم.'},
+ {q:'كبريتيد المنجنيز وردي لحمي اللون.',a:true,e:'نعم، وهذا اللون من صفات المجموعة الرابعة التي سبقت الدراسة.',r:1}
+],
+mc:[
+ {q:'ما لون لهب الباريوم؟',o:['أخضر تفاحي','قرمزي','أحمر طوبي','أصفر ذهبي'],a:0,e:'الباريوم أخضر تفاحي، والسترونشيوم قرمزي، والكالسيوم أحمر طوبي.'},
+ {q:'ما الكاشف المميز للكالسيوم؟',o:['أكسالات الأمونيوم','كرومات البوتاسيوم','يوديد البوتاسيوم','ثيوسيانات البوتاسيوم'],a:0,e:'أكسالات الأمونيوم تعطي مع Ca²⁺ راسب أكسالات كالسيوم أبيض.'},
+ {q:'أي أيون يعطي راسبًا أصفر مع كرومات البوتاسيوم؟',o:['Ba²⁺','Ca²⁺','Mg²⁺','Na⁺'],a:0,e:'Ba²⁺ يعطي BaCrO₄ أصفر. والسترونشيوم يعطي أصفر في المحاليل المركزة فقط.'},
+ {q:'أي الأيونات تبقى في الراشح بعد إضافة كربونات الأمونيوم؟',o:['Mg²⁺, Na⁺, K⁺, NH₄⁺','Ba²⁺, Sr²⁺, Ca²⁺','Cu²⁺, Cd²⁺','Fe³⁺, Al³⁺'],a:0,e:'كربونات المغنيسيوم والصوديوم والبوتاسيوم والأمونيوم ذائبة، فتبقى في الراشح وتُدرس في المجموعة السادسة.'},
+ {q:'ما كاشف النيكل المميز؟',o:['ثنائي ميثيل جليوكسيم','ثيوسيانات البوتاسيوم','يوديد البوتاسيوم','فوسفات الصوديوم'],a:0,e:'ثنائي ميثيل جليوكسيم يعطي راسبًا أحمر مع النيكل في وسط نشادري.',r:1}
+],
+es:[
+ {q:'كيف تميز بين Ba²⁺ وSr²⁺ وCa²⁺؟',a:'أولًا بألوان اللهب: الباريوم أخضر تفاحي، والسترونشيوم قرمزي، والكالسيوم أحمر طوبي. ثم بعد إذابة الكربونات في حمض الخليك: كرومات الباريوم صفراء، وكرومات السترونشيوم صفراء في المحاليل المركزة فقط، وأكسالات الكالسيوم بيضاء.'},
+ {q:'لماذا تُذاب كربونات المجموعة الخامسة في حمض الخليك قبل التأكيد؟',a:'لأن الكربونات نفسها بيضاء ومتشابهة، فتُحوَّل إلى محاليل أملاح ذائبة (خليك) لتُجرى عليها التجارب النوعية المميزة لكل أيون مثل الكرومات والأكسالات، دون تداخل راسب الكربونات.'},
+ {q:'اكتب معادلة ترسيب كرومات الباريوم.',a:'Ba²⁺ + CrO₄²⁻ → BaCrO₄↓ (أصفر). ويُجرى التفاعل بعد إذابة كربونات الباريوم في حمض الخليك وإضافة كرومات البوتاسيوم.'},
+ {q:'لماذا لا تترسب أملاح المغنيسيوم مع المجموعة الخامسة؟',a:'لأن كربونات المغنيسيوم ذائبة إلى حد كبير في الوسط النشادري الذي يحتوي على أملاح الأمونيوم، بخلاف كربونات الباريوم والسترونشيوم والكالسيوم شحيحة الذوبان. لذلك يبقى المغنيسيوم في الراشح مع المجموعة السادسة.'},
+ {q:'اشرح الكشف عن الكوبلت.',a:'يُضاف ثيوسيانات الأمونيوم في وجود كحول الأميل، فيتكون المعقد [Co(SCN)₄]²⁻ الأزرق الذي يُستخرج في طبقة الكحول. ويُستخدم هذا اللون للتمييز عن النيكل الذي يعطي راسبًا أحمر مع ثنائي ميثيل جليوكسيم.',r:1}
+]},
+
+g6:{
+tf:[
+ {q:'لا يوجد كاشف جماعي للمجموعة السادسة.',a:true,e:'لأن كربوناتها وأملاحها ذائبة، فتبقى في الراشح ويُكشف عن كل أيون على حدة.'},
+ {q:'راسب فوسفات الأمونيوم والمغنيسيوم أبيض بلوري.',a:true,e:'MgNH₄PO₄ أبيض بلوري، ويتكون بعد إضافة NH₄OH وNa₂HPO₄.'},
+ {q:'يُكشف أيون الأمونيوم برائحة النشادر عند إضافة NaOH.',a:true,e:'NaOH يحرر NH₃ ذا الرائحة النفاذة، كما يزرق ورقة دوار الشمس الحمراء.'},
+ {q:'يعطي البوتاسيوم لهبًا أصفر ذهبيًا.',a:false,e:'البوتاسيوم يعطي بنفسجيًا باهتًا، أما الأصفر الذهبي فللصوديوم.'},
+ {q:'كرومات الباريوم راسب أصفر.',a:true,e:'نعم، وهذا من تأكيدات المجموعة الخامسة السابقة.',r:1}
+],
+mc:[
+ {q:'ما كاشف المغنيسيوم؟',o:['Na₂HPO₄ مع NH₄OH','يوديد البوتاسيوم','ثيوسيانات البوتاسيوم','حمض الهيدروكلوريك'],a:0,e:'فوسفات هيدروجين الصوديوم مع النشادر يعطي راسب MgNH₄PO₄ أبيض بلوريًا.'},
+ {q:'ما الكاشف المؤكد للبوتاسيوم؟',o:['Na₃[Co(NO₂)₆]','Na₂HPO₄','K₂CrO₄','AgNO₃'],a:0,e:'كوبالتينيتريت الصوديوم يعطي راسبًا أصفر مع K⁺، ويُستخدم بعد التأكد من غياب الأمونيوم.'},
+ {q:'ما لون لهب الصوديوم؟',o:['أصفر ذهبي','بنفسجي','قرمزي','أخضر تفاحي'],a:0,e:'الصوديوم أصفر ذهبي قوي يحجب الألوان الأخرى.'},
+ {q:'أي أيون يعطي رائحة نفاذة عند تسخينه مع NaOH؟',o:['NH₄⁺','Na⁺','K⁺','Mg²⁺'],a:0,e:'NH₄⁺ + OH⁻ → NH₃↑ + H₂O، فتظهر رائحة النشادر النفاذة.'},
+ {q:'ما لون لهب الكالسيوم؟',o:['أحمر طوبي','أخضر تفاحي','قرمزي','بنفسجي'],a:0,e:'الكالسيوم أحمر طوبي، والباريوم أخضر تفاحي، والسترونشيوم قرمزي.',r:1}
+],
+es:[
+ {q:'لماذا لا يوجد كاشف جماعي للمجموعة السادسة؟',a:'لأن كربونات وأملاح المغنيسيوم والصوديوم والبوتاسيوم والأمونيوم ذائبة، فلا توجد كربونات أو كبريتيد شحيح الذوبان يجمعها. لذلك تبقى في الراشح بعد فصل المجموعة الخامسة ويُكشف عن كل أيون بكاشفه الخاص.'},
+ {q:'اشرح الكشف عن أيون الأمونيوم.',a:'يُضاف هيدروكسيد الصوديوم ويُسخن، فتتصاعد رائحة النشادر النفاذة. المعادلة: NH₄⁺ + OH⁻ → NH₃↑ + H₂O. كما يزرق غاز النشادر ورقة دوار الشمس الحمراء المبللة.'},
+ {q:'كيف تؤكد وجود البوتاسيوم؟',a:'أولًا باللهب: بنفسجي باهت يُرى عبر زجاجة الكوبلت الزرقاء. ثم بكوبالتينيتريت الصوديوم Na₃[Co(NO₂)₆] الذي يعطي راسبًا أصفر: 2K⁺ + Na₃[Co(NO₂)₆] → K₂Na[Co(NO₂)₆]↓ + 2Na⁺.'},
+ {q:'اكتب معادلة ترسيب MgNH₄PO₄.',a:'Mg²⁺ + NH₄OH + HPO₄²⁻ → MgNH₄PO₄↓ (أبيض بلوري) + H₂O. ويُجرى التفاعل في وسط نشادري بعد إضافة Na₂HPO₄.'},
+ {q:'كيف تميز Ba²⁺ عن Ca²⁺؟',a:'باللهب: الباريوم أخضر تفاحي والكالسيوم أحمر طوبي. وبالكواشف: كرومات البوتاسيوم تعطي راسبًا أصفر مع Ba²⁺، وأكسالات الأمونيوم تعطي راسبًا أبيض مع Ca²⁺.',r:1}
+]},
+
+ani:{
+tf:[
+ {q:'تعطي أنيونات المجموعة الأولى غازًا عند إضافة HCl المخفف.',a:true,e:'الكربونات والبيكربونات والكبريتيد والكبريتيت والثيوكبريتات تتصاعد منها غازات مع HCl المخفف.'},
+ {q:'يعكّر ثاني أكسيد الكربون ماء الجير.',a:true,e:'CO₂ + Ca(OH)₂ → CaCO₃↓ + H₂O، فيظهر راسب أبيض يعكر المحلول.'},
+ {q:'يعطي اليوديد مع حمض الكبريتيك المركز أبخرة بنية.',a:false,e:'اليوديد يعطي أبخرة بنفسجية من I₂، أما الأبخرة البنية فمن Br₂ أو NO₂.'},
+ {q:'يذوب كبريتات الباريوم في الأحماض المعدنية.',a:false,e:'BaSO₄ شديد الشح في الذوبان ولا يذوب في الأحماض المعدنية، وهذه ميزة تأكيد الكبريتات.'},
+ {q:'راسب فوسفات الأمونيوم والمغنيسيوم أبيض بلوري.',a:true,e:'هذا من تأكيدات المجموعة السادسة التي سبقت، ويكون الراسب أبيض بلوريًا.',r:1}
+],
+mc:[
+ {q:'أي غاز يعكّر ماء الجير؟',o:['CO₂','H₂','SO₂','NH₃'],a:0,e:'CO₂ يعطي مع ماء الجير راسب كربونات الكالسيوم الأبيض الذي يعكر المحلول.'},
+ {q:'رائحة البيض الفاسد تدل على تصاعد:',o:['H₂S','CO₂','SO₂','HCl'],a:0,e:'كبريتيد الهيدروجين H₂S له رائحة البيض الفاسد، وينتج من الكبريتيد مع الحمض.'},
+ {q:'ظهور راسب كبريت أصفر مع HCl المخفف يدل على:',o:['الثيوكبريتات','الكبريتات','النترات','الفوسفات'],a:0,e:'S₂O₃²⁻ + 2H⁺ → S↓ (أصفر) + H₂O + SO₂↑، والكبريت الأصفر يميز الثيوكبريتات.'},
+ {q:'ما كاشف الكبريتات؟',o:['كلوريد الباريوم','نترات الفضة','يوديد البوتاسيوم','فوسفات الصوديوم'],a:0,e:'BaCl₂ يعطي راسب BaSO₄ أبيض لا يذوب في الأحماض المعدنية.'},
+ {q:'ما الكاشف المؤكد للبوتاسيوم؟',o:['كوبالتينيتريت الصوديوم','فوسفات هيدروجين الصوديوم','كرومات البوتاسيوم','نترات الفضة'],a:0,e:'Na₃[Co(NO₂)₆] يعطي راسبًا أصفر مع K⁺، وهو تأكيد من درس المجموعة السادسة.',r:1}
+],
+es:[
+ {q:'قسّم الأنيونات إلى ثلاث مجموعات حسب الكاشف.',a:'المجموعة (أ): تتفاعل مع HCl المخفف وتعطي غازًا، وتشمل CO₃²⁻ وHCO₃⁻ وS²⁻ وSO₃²⁻ وS₂O₃²⁻ وNO₂⁻. المجموعة (ب): تتفاعل مع H₂SO₄ المركز وتعطي أبخرة أو غازًا، وتشمل Cl⁻ وBr⁻ وI⁻ وNO₃⁻ وC₂O₄²⁻. المجموعة (ج): لا تتأثر بالحمض المخفف ولا المركز وتُكشف على المحلول المتعادل، وتشمل SO₄²⁻ وPO₄³⁻.'},
+ {q:'كيف تميز الكربونات عن البيكربونات؟',a:'كلتاهما تتصاعد منهما CO₂ مع HCl، لكن الكربونات تعطي راسبًا أبيض مع كبريتات المغنيسيوم على البارد، أما البيكربونات فلا ترسب على البارد وتعطي الراسب بعد التسخين. ويمكن أيضًا تمييزهما بدرجة الفوران وسرعته.'},
+ {q:'اشرح اختبار الحلقة السمراء للنترات.',a:'يُضاف محلول كبريتات الحديدوز حديث التحضير إلى محلول النترات، ثم يُسكب H₂SO₄ المركز بحرص على جدار الأنبوبة دون رج. تتكون حلقة بنية سمراء عند سطح الانفصال من معقد [Fe(NO)]²⁺، وهي دليل على النترات.'},
+ {q:'كيف تكشف الفوسفات؟',a:'يُضاف موليبدات الأمونيوم في وجود حمض النيتريك ثم يُسخن، فيتكون راسب أصفر كناري من فوسفوموليبدات الأمونيوم (NH₄)₃PO₄·12MoO₃. وهذا الراسب الأصفر مميز للفوسفات في المحلول المتعادل.'},
+ {q:'اشرح الكشف عن أيون الأمونيوم.',a:'يُضاف NaOH ويُسخن، فتتصاعد رائحة النشادر النفاذة: NH₄⁺ + OH⁻ → NH₃↑ + H₂O. كما يزرق غاز النشادر ورقة دوار الشمس الحمراء المبللة، وهذا تأكيد بسيط وسريع.',r:1}
+]},
+
+unk:{
+tf:[
+ {q:'نبدأ تحليل المخلوط المجهول بالاختبارات الجافة قبل اختبار الذوبان.',a:true,e:'الاختبارات الجافة تعطي توقعًا أوليًا عن الحالة واللون واللهب قبل اختيار المذيب المناسب.'},
+ {q:'تُكشف الأنيونات على المحلول المتعادل قبل الكاتيونات.',a:true,e:'الأنيونات تُكشف أولًا لأن الكواشف قد تتأثر بحموضة المحلول، ثم يُفصل الكاتيون بالمجموعات.'},
+ {q:'يجوز كشف الكاتيونات قبل طرد H₂S بالغليان.',a:false,e:'يجب التخلص من H₂S بالغليان أولًا حتى لا يتداخل مع كواشف المجموعات التالية ويسبب نتائج خاطئة.'},
+ {q:'الماء الملكي مخلوط من 3 أجزاء HCl وجزء واحد HNO₃.',a:true,e:'الماء الملكي 3HCl + HNO₃، ويُستخدم لإذابة المعادن النبيلة مثل الذهب والفضة.'},
+ {q:'لا يذوب راسب كبريتات الباريوم في حمض النيتريك.',a:true,e:'هذه خاصية BaSO₄ التي تميز الكبريتات عن الكربونات والكبريتيت في درس الأنيونات.',r:1}
+],
+mc:[
+ {q:'ما الترتيب الصحيح لتحليل مخلوط مجهول؟',o:['اختبارات جافة ← ذوبان ← أنيونات ← كاتيونات','كاتيونات ← أنيونات ← ذوبان ← جافة','ذوبان ← كاتيونات ← جافة ← أنيونات','أنيونات ← جافة ← كاتيونات ← ذوبان'],a:0,e:'نبدأ بالجافة ثم الذوبان، ثم كشف الأنيونات على المحلول المتعادل، ثم فصل الكاتيونات.'},
+ {q:'يتكون الماء الملكي من:',o:['3HCl + HNO₃','HCl + H₂SO₄','HNO₃ + H₂SO₄','3HNO₃ + HCl'],a:0,e:'الماء الملكي 3 أجزاء HCl وجزء HNO₃، ويكوّن NOCl وCl₂ القادرين على إذابة المعادن النبيلة.'},
+ {q:'بعد إذابة المخلوط في حمض، نعادل المحلول بـ:',o:['NH₄OH','NaOH','HCl','H₂SO₄'],a:0,e:'يُعادل بالنشادر حتى القلوية الخفيفة ثم يُغلى لطرد النشادر الزائد، فينتج محلول متعادل.'},
+ {q:'ما كاشف المجموعة الأولى؟',o:['HCl مخفف','H₂S حمضي','NH₄OH','(NH₄)₂CO₃'],a:0,e:'HCl المخفف يرسّب كلوريدات الفضة والرصاص والزئبقوز البيضاء.'},
+ {q:'أي غاز يعكّر ماء الجير؟',o:['CO₂','H₂','NH₃','HCl'],a:0,e:'CO₂ يعطي راسب CaCO₃ أبيض مع ماء الجير، وهو من تأكيدات الأنيونات السابقة.',r:1}
+],
+es:[
+ {q:'اكتب ترتيب تحليل مخلوط مجهول.',a:'١) اختبارات جافة: الحالة واللون والرائحة وتلوين اللهب. ٢) اختبار الذوبان في الماء وHCl وHNO₃ والماء الملكي. ٣) كشف الأنيونات على المحلول المتعادل. ٤) فصل الكاتيونات بالمجموعات الأولى إلى السادسة. ٥) تجارب تأكيدية لكل أيون. ٦) تدوين النتائج في جدول.'},
+ {q:'كيف تجهز محلولًا متعادلًا من مخلوط ذاب في حمض؟',a:'يُسخن المحلول حتى الجفاف للتخلص من الحموضة الزائدة، ثم يُضاف ماء مقطر ويُعادل بالنشادر حتى القلوية الخفيفة، ويُغلى لطرد النشادر الزائد. الراشح الناتج هو المحلول المتعادل الصالح للكشف.'},
+ {q:'لماذا لا نكشف الأنيون على محلول حمضي قوي؟',a:'لأن الحموضة القوية تعطل كثيرًا من الكواشف وتزيح توازنات الكشف، وقد تذيب رواسب كانت ستتكون. لذلك يُعادل المحلول أولًا حتى يصبح متعادلًا أو قلويًا خفيفًا.'},
+ {q:'ما وظيفة الماء الملكي؟',a:'إذابة المعادن النبيلة والمركبات شديدة المقاومة مثل الذهب والفضة وبعض الكبريتيدات. يتكون من 3HCl + HNO₃، وينتج NOCl وCl₂ اللذان يهاجمان المعدن ويحوّلانه إلى أيونات ذائبة.'},
+ {q:'كيف تكشف النترات؟',a:'باختبار الحلقة السمراء: يُضاف كبريتات الحديدوز حديث التحضير ثم يُسكب H₂SO₄ المركز بحرص على جدار الأنبوبة، فتتكون حلقة بنية عند سطح الانفصال من [Fe(NO)]²⁺.',r:1}
+]},
+
+sol:{
+tf:[
+ {q:'الذوبان هو الخطوة الأولى للتعرف على مركب عضوي مجهول.',a:true,e:'اختبار الذوبان يضع المركب في مجموعته ويوجه اختيار الاختبارات النوعية التالية.'},
+ {q:'المركبات التي تذوب في الماء والإيثر تحتوي على أقل من خمس ذرات كربون.',a:true,e:'هذه هي المجموعة S1، وتشمل الكحولات والأحماض والأمينات الصغيرة.'},
+ {q:'تذوب الفينولات في محلول بيكربونات الصوديوم.',a:false,e:'الفينولات أضعف من الأحماض الكربوكسيلية، فتذوب في NaOH ولا تذوب في NaHCO₃.'},
+ {q:'تذوب الأحماض الكربوكسيلية في NaOH وفي NaHCO₃ معًا.',a:true,e:'الحمض الكربوكسيلي أقوى من الفينول، فيذوب في القلوي ويطرد CO₂ من البيكربونات، وهذه مجموعة A1.'},
+ {q:'يذيب الماء الملكي الذهب والفضة.',a:true,e:'الماء الملكي 3HCl + HNO₃ قادر على إذابة المعادن النبيلة، وهو من درس تحليل المخلوط المجهول.',r:1}
+],
+mc:[
+ {q:'في أي مذيبات تذوب مركبات المجموعة S1؟',o:['الماء والإيثر','الماء فقط','NaOH فقط','H₂SO₄ المركز'],a:0,e:'S1 مركبات صغيرة تذوب في الماء والإيثر معًا، مثل الإيثانول وحمض الخليك.'},
+ {q:'في أي مجموعة يقع الفينول؟',o:['A2 (NaOH فقط)','A1 (NaOH وNaHCO₃)','B (HCl مخفف)','N2 (لا يذوب)'],a:0,e:'الفينول يذوب في NaOH ولا يذوب في NaHCO₃، فيقع في A2.'},
+ {q:'في أي مجموعة يقع الحمض الكربوكسيلي؟',o:['A1','A2','S2','N1'],a:0,e:'الحمض الكربوكسيلي يذوب في NaOH وNaHCO₃ مع فوران، فهو A1.'},
+ {q:'في أي مجموعة يقع الألكان؟',o:['N2','S1','A1','B'],a:0,e:'الألكانات لا تذوب في الماء ولا في القلويات والأحماض، فتقع في N2.'},
+ {q:'ما أول خطوة في تحليل مركب مجهول؟',o:['اختبارات جافة وملاحظة أولية','كشف الكاتيونات','قياس الكثافة','التحليل الطيفي'],a:0,e:'نبدأ بالملاحظة والاختبارات الجافة (الحالة واللون والرائحة واللهب) لتوقع نوع المركب، كما في درس المخلوط المجهول.',r:1}
+],
+es:[
+ {q:'لماذا ندرس الذوبان؟',a:'لأنه الخطوة الأولى والأسرع في تصنيف المركب العضوي المجهول. نتيجة الذوبان أو عدمه في مذيبات محددة تضع المركب في مجموعة (S1 أو S2 أو A1 أو A2 أو B أو N1 أو N2)، فتُضيّق الاحتمالات وتوجه الاختبارات النوعية التالية.'},
+ {q:'اشرح شجرة التصنيف السبع.',a:'S1: ماء وإيثر (كحولات وأحماض وأمينات صغيرة). S2: ماء فقط (أملاح ومركبات عديدة المجموعات). A1: NaOH وNaHCO₃ (أحماض كربوكسيلية). A2: NaOH فقط (فينولات وأكسيمات وإيميدات وثيولات). B: HCl مخفف (أمينات). N1: H₂SO₄ المركز (ألكينات وألكاينات وأروماتيات وألدهيدات كبيرة). N2: لا يذوب في أي منها (ألكانات وهاليدات ألكيل وإيثرات أروماتية).'},
+ {q:'كيف تفرق بين حمض كربوكسيلي وفينول بالذوبان؟',a:'الحمض الكربوكسيلي يذوب في NaOH ويذوب أيضًا في NaHCO₃ مع فوران CO₂. أما الفينول فيذوب في NaOH فقط ولا يذوب في NaHCO₃ لأنه أضعف حمضية. لذلك الفوران مع البيكربونات هو الفرق العملي.'},
+ {q:'لماذا تُجفف الأنبوبة مع الإيثر وH₂SO₄ المركز؟',a:'لأن وجود الماء يغير نتيجة الذوبان ويسبب حرارة وتفاعلًا غير مرغوب مع H₂SO₄ المركز، وقد يذيب المركب العضوي أو يشتت العينة. الأنبوبة الجافة تضمن أن الذوبان أو عدمه راجع للمذيب نفسه.'},
+ {q:'ما شروط المحلول المتعادل الصالح للكشف؟',a:'أن يكون خاليًا من الحموضة القوية الزائدة ومن H₂S، وأن يكون راشحًا صافيًا بعد الترشيح. يُعادل بالنشادر حتى القلوية الخفيفة ثم يُغلى لطرد النشادر الزائد، مع تسجيل أي راسب يتكون أثناء التعادل.',r:1}
+]},
+
+hc:{
+tf:[
+ {q:'تتفاعل الألكانات بالإضافة مع البروم.',a:false,e:'الألكانات مشبعة وتتفاعل بالاستبدال لا بالإضافة، فلا تزيل لون البروم في الظروف العادية.'},
+ {q:'تزيل الألكينات لون محلول البروم دون تصاعد HBr.',a:true,e:'تفاعل الإضافة على الرابطة المزدوجة يستهلك البروم دون انطلاق HBr، وهذا فرق مهم عن الاستبدال.'},
+ {q:'يعطي اختبار باير راسبًا بنيًا من MnO₂.',a:true,e:'برمنجنات البوتاسيوم البنفسجية تختزل إلى MnO₂ بني عند وجود رابطة غير مشبعة.'},
+ {q:'تتفاعل المركبات الأروماتية بالاستبدال الكهروفيلي.',a:true,e:'حلقة البنزين غنية بالإلكترونات فتهاجمها الكواشف الكهروفيليّة بالاستبدال، مثل النترتة والهلجنة.'},
+ {q:'تقع الألكانات في مجموعة الذوبان N2.',a:true,e:'الألكانات لا تذوب في الماء ولا في القلويات والأحماض المركزة، فهي N2.',r:1}
+],
+mc:[
+ {q:'ما الذي يكشفه اختبار بيليستين؟',o:['الهالوجينات','النيتروجين','الكبريت','الأكسجين'],a:0,e:'سلك نحاس ساخن مع هاليد عضوي يعطي لهبًا أخضر مزرقًا يدل على الهالوجين.'},
+ {q:'أي المركبات يزيل لون محلول البرمنجنات؟',o:['الألكين','الألكان','البنزين','الهاليد'],a:0,e:'الألكين غير مشبع يختزل البرمنجنات إلى MnO₂ بني (اختبار باير).'},
+ {q:'ماذا ينتج عن نترتة البنزين؟',o:['نيتروبنزين أصفر','بنزين أحمر','فينول','حمض بنزويك'],a:0,e:'البنزين مع HNO₃/H₂SO₄ يعطي نيتروبنزين أصفر برائحة لوز مر.'},
+ {q:'ماذا يعطي هاليد الأريل مع نترات الفضة الكحولية؟',o:['لا راسب','راسب فوري','راسب أصفر','غاز'],a:0,e:'هاليدات الأريل والفينيل لا تتأين، فلا تعطي راسبًا مع AgNO₃ الكحولي.'},
+ {q:'في أي مذيب يذوب الفينول؟',o:['NaOH','NaHCO₃','الماء فقط','H₂SO₄ المركز'],a:0,e:'الفينول يذوب في NaOH ولا يذوب في NaHCO₃، فهو من مجموعة A2 في درس الذوبان.',r:1}
+],
+es:[
+ {q:'قارن بين الألكانات والألكينات في السلوك الكيميائي.',a:'الألكانات مشبعة خاملة نسبيًا: تحترق وتتفاعل بالاستبدال (مثل CH₄ + Cl₂ بالضوء)، ولا تزيل لون البروم أو البرمنجنات. الألكينات غير مشبعة: تتفاعل بالإضافة، وتزيل لون البروم دون تصاعد HBr، وتختزل البرمنجنات إلى MnO₂ بني.'},
+ {q:'اشرح اختبار باير.',a:'يُضاف محلول برمنجنات البوتاسيوم البنفسجي إلى المركب. إذا وُجدت رابطة مزدوجة أو ثلاثية يختزل البنفسجي إلى MnO₂ بني ويظهر لون بني، أما المركب المشبع فلا يغير اللون. وهو اختبار سريع لعدم التشبع.'},
+ {q:'كيف تكشف عن الرابطة المزدوجة؟',a:'بإضافة محلول البروم في رابع كلوريد الكربون: يزول اللون البرتقالي فورًا دون تصاعد HBr. ويمكن تأكيد ذلك باختبار باير حيث يتحول البنفسجي إلى راسب MnO₂ بني.'},
+ {q:'اشرح اختبار بيليستين واختبار AgNO₃ الكحولي.',a:'بيليستين: يُسخن سلك نحاس مع العينة، فيظهر لهب أخضر مزرق إذا وُجد هالوجين. AgNO₃ الكحولي: هاليدات الأليل والبنزيل تعطي راسبًا فوريًا، والهاليدات الثانوية راسبًا بعد تسخين، وهاليدات الأريل والفينيل لا تعطي راسبًا.'},
+ {q:'صنف المركبات التالية حسب الذوبان: الإيثانول، الفينول، حمض الخليك، الهكسان.',a:'الإيثانول: S1 (ماء وإيثر). حمض الخليك: A1 (NaOH وNaHCO₃ مع فوران). الفينول: A2 (NaOH فقط). الهكسان: N2 (لا يذوب في الماء ولا القلويات ولا الأحماض).',r:1}
+]},
+
+alc:{
+tf:[
+ {q:'لا يتأكسد الكحول الثالثي بحمض الكروميك في الظروف العادية.',a:true,e:'لا يوجد هيدروجين على الكربون الحامل لـOH، فلا يحدث تأكسد بالكروميك في الظروف العادية.'},
+ {q:'يتأكسد الكحول الأولي إلى كيتون مباشرة.',a:false,e:'الأولي يتأكسد إلى ألدهيد ثم إلى حمض كربوكسيلي، أما الكيتون فينتج من الكحول الثانوي.'},
+ {q:'يميز اختبار لوكاس الكحولات حسب سرعة تكوين طبقة هاليد الألكيل.',a:true,e:'الثالثي يعطي طبقة في أقل من دقيقة، والثانوي في نحو خمس دقائق، والأولي ببطء شديد.'},
+ {q:'يذوب الفينول في محلول بيكربونات الصوديوم.',a:false,e:'الفينول أضعف من الحمض الكربوكسيلي ولا يطرد CO₂ من البيكربونات، فيذوب في NaOH فقط.'},
+ {q:'تزيل الألكينات لون محلول البروم.',a:true,e:'نعم، وهذه خاصية من درس الهيدروكربونات السابق.',r:1}
+],
+mc:[
+ {q:'إلى أي مركب يتأكسد الكحول الثانوي؟',o:['كيتون','ألدهيد','حمض كربوكسيلي','ألكين'],a:0,e:'الكحول الثانوي يعطي كيتونًا، والأولي يعطي ألدهيدًا ثم حمضًا، والثالثي لا يتأكسد عادة.'},
+ {q:'ما مكونات كاشف لوكاس؟',o:['ZnCl₂ مع HCl مركز','KMnO₄','FeCl₃','CuSO₄ مع NaOH'],a:0,e:'لوكاس هو كلوريد الخارصين في حمض الهيدروكلوريك المركز، ويميز الكحولات الثلاثة.'},
+ {q:'ماذا ينتج عن إضافة ماء البروم إلى الفينول؟',o:['راسب أبيض','لون بنفسجي','غاز','لا تفاعل'],a:0,e:'يتكون 2,4,6-ثلاثي برومو الفينول كراسب أبيض كثيف.'},
+ {q:'ماذا يكسر حمض البيريوديك؟',o:['الرابطة بين مجموعتي OH متجاورتين','حلقة البنزين','مجموعة الكربوكسيل','الرابطة الثلاثية'],a:0,e:'يكسر الرابطة بين مجموعتين كحوليتين متجاورتين أو كحول وألدهيد/كيتون، ويعطي ألدهيدات أو أحماضًا.'},
+ {q:'ما الذي يكشفه اختبار بيليستين؟',o:['الهالوجين','الفينول','الكحول','الألدهيد'],a:0,e:'لهب أخضر مزرق مع سلك النحاس يدل على الهالوجين، من درس الهيدروكربونات السابق.',r:1}
+],
+es:[
+ {q:'صنف الكحولات مع مثال لكل نوع.',a:'أولي: R-CH₂-OH مثل الإيثانول. ثانوي: R₂CH-OH مثل البيوتانول الثانوي. ثالثي: R₃C-OH مثل البيوتانول الثالثي. وتُصنف أيضًا حسب عدد مجموعات OH إلى أحادية وثنائية وثلاثية وعديدة.'},
+ {q:'اشرح الأكسدة بحمض الكروميك للأنواع الثلاثة.',a:'الأولي يتأكسد إلى ألدهيد ثم حمض كربوكسيلي، والثانوي إلى كيتون، والثالثي لا يتأكسد في الظروف العادية. يختفي اللون البرتقالي المحمر للكروميك ويظهر أخضر أو أزرق مخضر من Cr³⁺.'},
+ {q:'اشرح اختبار لوكاس.',a:'يُضاف كاشف لوكاس (ZnCl₂ في HCl مركز) إلى الكحول. الثالثي يعطي طبقة هاليد الألكيل في أقل من دقيقة، والثانوي في نحو خمس دقائق، والأولي يحتاج ساعات أو لا يتفاعل على البارد. يُستخدم للكحولات التي لا تزيد ذرات كربونها على خمس.'},
+ {q:'كيف تكشف الفينول؟',a:'بماء البروم: راسب أبيض من 2,4,6-ثلاثي برومو الفينول. وبكلوريد الحديديك: لون بنفسجي أو أزرق. كما أنه يذوب في NaOH ولا يذوب في NaHCO₃، وهذا يفرقه عن الحمض الكربوكسيلي.'},
+ {q:'كيف تفرق بين ألكين وألكان؟',a:'الألكين يزيل لون البروم في رابع كلوريد الكربون دون تصاعد HBr، ويزيل لون البرمنجنات ويعطي MnO₂ بنيًا (باير). الألكان لا يزيل لون أي منهما في الظروف العادية ويتفاعل بالاستبدال.',r:1}
+]},
+
+ald:{
+tf:[
+ {q:'يتأكسد الألدهيد بسهولة بينما تقاوم الكيتونات الأكسدة.',a:true,e:'الألدهيد يحتوي هيدروجينًا على كربون الكربونيل فيسهل تأكسده، أما الكيتون فلا.'},
+ {q:'يعود كاشف شف إلى اللون البنفسجي عند إضافة ألدهيد.',a:true,e:'الألدهيد يستعيد صبغة الفوكسين فيظهر اللون البنفسجي/الماجنتا، والكيتون لا يعطي نتيجة.'},
+ {q:'يعطي فهلنج راسب أكسيد النحاسوز الأحمر مع الألدهيد.',a:true,e:'Cu²⁺ الأزرق يختزل إلى Cu₂O أحمر، وهو دليل على الألدهيد.'},
+ {q:'يعطي كاشف تولنس مرآة فضية مع الكيتونات.',a:false,e:'المرآة الفضية خاصة بالألدهيدات (وحمض الفورميك)، والكيتونات لا تختزل كاشف تولنس.'},
+ {q:'لا يتأكسد الكحول الثالثي بحمض الكروميك في الظروف العادية.',a:true,e:'هذه قاعدة من درس الكحولات السابق، وتُستخدم للتمييز بين أنواع الكحولات.',r:1}
+],
+mc:[
+ {q:'ما الفرق البنائي بين الألدهيد والكيتون؟',o:['وجود هيدروجين على كربون الكربونيل في الألدهيد','وجود حلقة بنزين','عدد ذرات الأكسجين','وجود مجموعة OH'],a:0,e:'إذا كان أحد جانبي C=O هيدروجينًا فالمركب ألدهيد، وإذا كان الجانبان ألكيل أو أريل فهو كيتون.'},
+ {q:'ماذا يحتوي كاشف بندكت؟',o:['Cu²⁺ في وسط قلوي','Ag⁺ في وسط حمضي','Fe³⁺','KMnO₄'],a:0,e:'بندكت مثل فهلنج يحتوي Cu²⁺ في وسط قلوي، لكنه جاهز وأكثر ثباتًا.'},
+ {q:'ما الذي يكشفه اختبار اليودوفورم؟',o:['الكيتون الميثيلي','الفينول','الحمض الكربوكسيلي','الألكان'],a:0,e:'يكشف الكيتونات الميثيلية والكحولات الثانوية الميثيلية، فيتكون راسب CHI₃ أصفر.'},
+ {q:'ماذا ينتج عن تفاعل الفينيل هيدرازين مع الألدهيد؟',o:['فينيل هيدرازون بلوري','مرآة فضية','راسب أحمر','غاز'],a:0,e:'يتكون فينيل هيدرازون صلب بلوري، ويُستخدم للكشف عن الألدهيدات والكيتونات.'},
+ {q:'ما لون المحلول الناتج عن الفينول مع كلوريد الحديديك؟',o:['بنفسجي','أزرق بروسيا','أحمر دموي','أخضر'],a:0,e:'الفينول مع FeCl₃ يعطي لونًا بنفسجيًا، من درس الكحولات والفينولات السابق.',r:1}
+],
+es:[
+ {q:'كيف تفرق بين ألدهيد وكيتون؟',a:'بكاشف تولنس: الألدهيد يعطي مرآة فضية والكيتون لا. وبفهلنج أو بندكت: الألدهيد يعطي راسب Cu₂O أحمر. وبكاشف شف: الألدهيد يعيد اللون البنفسجي. أما الكيتون فلا يعطي هذه النتائج.'},
+ {q:'اشرح تجربة المرآة الفضية.',a:'يُحضر كاشف تولنس من نترات الفضة والنشادر بكميات صغيرة قبل الاستخدام. يُضاف الألدهيد ويُسخن في حمام مائي، فتختزل الفضة إلى طبقة لامعة على جدار الأنبوبة. يجب عدم زيادة النشادر وتنظيف الأنبوبة جيدًا.'},
+ {q:'لماذا يحتاج فهلنج خلط المحلولين قبل الاستخدام؟',a:'لأن محلول فهلنج (أ) يحتوي CuSO₄ ومحلول (ب) يحتوي القلوي والطرطرات، ولا يبقى Cu²⁺ ذائبًا في الوسط القلوي إلا بوجود الططرات. لذلك يُخلطان حديثًا قبل الاستخدام، بخلاف بندكت الجاهز.'},
+ {q:'اشرح اختبار اليودوفورم.',a:'يُضاف اليود في وجود NaOH إلى العينة. الكيتون الميثيلي أو الكحول الثانوي الميثيلي يعطي راسب CHI₃ أصفر ذا رائحة مميزة. المعادلة: CH₃COCH₃ + 3I₂ + 4NaOH → CHI₃↓ + CH₃COONa + 3NaI + 3H₂O.'},
+ {q:'اشرح اختبار لوكاس.',a:'يُضاف ZnCl₂ في HCl مركز إلى الكحول: الثالثي يعطي طبقة في أقل من دقيقة، والثانوي في نحو خمس دقائق، والأولي ببطء شديد. يُستخدم لتمييز أنواع الكحولات الصغيرة من درس الكحولات.',r:1}
+]},
+
+acid:{
+tf:[
+ {q:'تتفاعل الأحماض الكربوكسيلية مع بيكربونات الصوديوم وتتصاعد CO₂.',a:true,e:'هذا الفوران يميز الحمض الكربوكسيلي عن الفينول، لأن الفينول أضعف ولا يطرد CO₂.'},
+ {q:'يعطي الفينول فورانًا مع بيكربونات الصوديوم.',a:false,e:'الفينول لا يتفاعل مع NaHCO₃ ولا يطرد CO₂، لأنه أضعف من الحمض الكربوكسيلي.'},
+ {q:'تحتاج الأسترة إلى قطرات من حمض الكبريتيك المركز كعامل مساعد.',a:true,e:'H₂SO₄ يعمل كعامل مساعد ويسحب الماء، فيدفع التفاعل العكسي نحو تكوين الإستر.'},
+ {q:'تعطي البنزوات راسبًا بنيًا مع كلوريد الحديديك على البارد.',a:true,e:'بنزوات الصوديوم مع FeCl₃ تعطي راسب بنزوات الحديديك البني، بخلاف الساليسيلات التي تعطي لونًا بنفسجيًا.'},
+ {q:'يعطي كاشف تولنس مرآة فضية مع الألدهيد.',a:true,e:'هذه من تأكيدات الألدهيدات في الدرس السابق، وحمض الفورميك يعطيها أيضًا لخواصه المختزلة.',r:1}
+],
+mc:[
+ {q:'الفوران مع بيكربونات الصوديوم يدل على:',o:['حمض كربوكسيلي','فينول','كحول','كيتون'],a:0,e:'الحمض الكربوكسيلي يطرد CO₂ من البيكربونات، أما الفينول والكحول والكيتون فلا.'},
+ {q:'ماذا ينتج عن تسخين حمض الخليك مع الإيثانول في وجود H₂SO₄؟',o:['إستر برائحة تفاح','بنزين','فينول','ألدهيد'],a:0,e:'يتكون إيثيل أسيتات CH₃COOC₂H₅ ذو الرائحة الفاكهية الشبيهة بالتفاح.'},
+ {q:'ما اللون الناتج عن الساليسيلات مع كلوريد الحديديك؟',o:['بنفسجي','أزرق بروسيا','أحمر دموي','أخضر'],a:0,e:'الساليسيلات تعطي معقدًا بنفسجيًا مع FeCl₃، وهو اختبار مميز لها.'},
+ {q:'ماذا ينتج عن تسخين بنزوات الصوديوم مع الجير الصودي؟',o:['بنزين','فينول','إستر','ألدهيد'],a:0,e:'الجير الصودي ينزع مجموعة الكربوكسيل، فيتصاعد بنزين: C₆H₅COONa + NaOH → C₆H₆↑ + Na₂CO₃.'},
+ {q:'ما الذي يكشفه اختبار اليودوفورم؟',o:['الكيتون الميثيلي','الحمض الكربوكسيلي','الفينول','الألكان'],a:0,e:'يكشف الكيتونات الميثيلية والكحولات الثانوية الميثيلية براسب CHI₃ أصفر، من درس الألدهيدات والكيتونات.',r:1}
+],
+es:[
+ {q:'كيف تفرق بين حمض كربوكسيلي وفينول؟',a:'الحمض الكربوكسيلي يذوب في NaOH وNaHCO₃ ويعطي فوران CO₂ مع البيكربونات، بينما الفينول يذوب في NaOH فقط ولا يطرد CO₂ من NaHCO₃. كما أن الساليسيلات تعطي لونًا بنفسجيًا مع FeCl₃، والحمض الكربوكسيلي العادي لا يعطي هذا اللون.'},
+ {q:'اشرح الأسترة واكتب معادلة.',a:'تُسخن الحمض الكربوكسيلي مع كحول في وجود قطرات من H₂SO₄ المركز، فيتكون إستر وماء. المعادلة العامة: RCOOH + R\'OH ⇌ RCOOR\' + H₂O. ومثالها: CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O، ورائحته تفاح.'},
+ {q:'اشرح اختبار كلوريد الحديديك.',a:'يُجرى على محلول متعادل لأن الحموضة تعطل الاختبار. الفورمات والخلات يعطيان لونًا أحمر قاتمًا يتحول إلى راسب بني بالغليان، والبنزوات راسبًا بنيًا على البارد، والساليسيلات لونًا بنفسجيًا. الأحماض اللاكتيك والطرطريك والستريك تعطي أصفر، والأكساليك لا يظهر فرقًا.'},
+ {q:'ما الجير الصودي؟ وما استخدامه؟',a:'خليط من NaOH وCaO يُستخدم لتسخين أملاح الأحماض الكربوكسيلية. ينزع مجموعة CO₂ من الملح، فيعطي الهيدروكربون المقابل: بنزوات الصوديوم تعطي بنزينًا، والساليسيلات تعطي فينولًا. CaO يمنع انصهار NaOH ويحافظ على الوسط.'},
+ {q:'اشرح اختبار فهلنج.',a:'يُخلط محلول فهلنج (أ) المحتوي على CuSO₄ مع (ب) المحتوي على القلوي والطرطرات حديثًا. يُضاف الألدهيد ويُسخن، فيختزل Cu²⁺ الأزرق إلى Cu₂O أحمر. الكيتون لا يعطي النتيجة، وبندكت بديل جاهز وأكثر ثباتًا.',r:1}
+]},
+
+orgunk:{
+tf:[
+ {q:'يكشف مستخلص الصوديوم (لاسين) عن النيتروجين والكبريت والهالوجينات.',a:true,e:'يحوّل هذه العناصر إلى NaCN وNa₂S وNaX الذائبة، ثم تُكشف في المستخلص.'},
+ {q:'ظهور أزرق بروسيا يدل على وجود الكبريت.',a:false,e:'أزرق بروسيا يدل على النيتروجين (CN⁻). أما الكبريت فيُكشف براسب أسود مع خلات الرصاص.'},
+ {q:'يعطي الكبريت راسبًا أسود مع خلات الرصاص.',a:true,e:'S²⁻ + Pb²⁺ → PbS↓ (أسود)، وهو تأكيد الكبريت في المستخلص.'},
+ {q:'يُكشف الهالوجين بنترات الفضة بعد التحميض بحمض النيتريك.',a:true,e:'التحميض يزيل التداخل، ثم يعطي AgX راسبًا: أبيض للكلوريد وأصفر باهت للبروميد وأصفر لليوديد.'},
+ {q:'تعطي الساليسيلات لونًا بنفسجيًا مع كلوريد الحديديك.',a:true,e:'هذه من تأكيدات الأحماض في الدرس السابق، وتُستخدم أيضًا في الكشف عن المجهول العضوي.',r:1}
+],
+mc:[
+ {q:'إلى أي مركب يحوّل مستخلص الصوديوم النيتروجين؟',o:['NaCN','Na₂S','NaX','NH₃'],a:0,e:'يتحد النيتروجين والكربون والصوديوم مكوّنين سيانيد الصوديوم NaCN، الذي يُكشف بأزرق بروسيا.'},
+ {q:'ما الذي يدل عليه أزرق بروسيا؟',o:['النيتروجين','الكبريت','الهالوجين','الأكسجين'],a:0,e:'أزرق بروسيا Fe₄[Fe(CN)₆]₃ دليل على وجود النيتروجين في صورة CN⁻.'},
+ {q:'ما الأيون الذي يعطي راسبًا أسود مع خلات الرصاص؟',o:['S²⁻','Cl⁻','NO₃⁻','SO₄²⁻'],a:0,e:'كبريتيد الرصاص PbS أسود، وهو تأكيد الكبريت في المستخلص.'},
+ {q:'ماذا ينتج عن الهاليد مع نترات الفضة؟',o:['AgX راسب','غاز','مرآة فضية','لون بنفسجي'],a:0,e:'Ag⁺ + X⁻ → AgX↓، ولون الراسب يختلف حسب الهاليد.'},
+ {q:'ماذا ينتج عن تسخين بنزوات الصوديوم مع الجير الصودي؟',o:['بنزين','فينول','إستر','ألدهيد'],a:0,e:'الجير الصودي ينزع الكربوكسيل فيتصاعد بنزين، من درس الأحماض والإسترات السابق.',r:1}
+],
+es:[
+ {q:'اشرح تحضير مستخلص الصوديوم (لاسين).',a:'تُسخن العينة مع قطعة صوديوم حتى الاحمرار في أنبوبة جافة، ثم تُسكب بحرص على ماء مقطر وتُرشح. الصوديوم يحوّل النيتروجين إلى NaCN والكبريت إلى Na₂S والهالوجينات إلى NaX، وكلها أملاح ذائبة في المستخلص.'},
+ {q:'كيف تكشف النيتروجين في المستخلص؟',a:'يُحمَّض جزء من المستخلص، ثم يُضاف كبريتات الحديدوز FeSO₄ ويُغلى، ثم يضاف كلوريد الحديديك FeCl₃. ظهور أزرق بروسيا Fe₄[Fe(CN)₆]₃ يدل على النيتروجين.'},
+ {q:'كيف تكشف الكبريت؟',a:'يُضاف محلول خلات الرصاص إلى المستخلص، فيتكون راسب أسود من كبريتيد الرصاص: S²⁻ + Pb²⁺ → PbS↓. ويُفضل تحميض المستخلص قليلًا قبل الاختبار لتقليل التداخل.'},
+ {q:'كيف تكشف الهالوجين؟',a:'يُحمَّض المستخلص بحمض النيتريك المخفف لطرد أي كبريتيد أو سيانيد، ثم يُضاف AgNO₃. يتكون راسب AgX: أبيض للكلوريد، أصفر باهت للبروميد، أصفر لليوديد. ويُستخدم التحميض لمنع ترسب أملاح أخرى.'},
+ {q:'كيف تفرق بين حمض كربوكسيلي وفينول؟',a:'الحمض الكربوكسيلي يعطي فوران CO₂ مع NaHCO₃ ويذوب فيه، أما الفينول فلا. والساليسيلات تعطي بنفسجيًا مع FeCl₃، بينما الحمض الكربوكسيلي العادي لا يعطي هذا اللون. وهذا يوجه خطوة التأكيد في المجهول العضوي.',r:1}
+]}
+};
+
+/* ===== عرض بنك الأسئلة داخل صفحة الدرس ===== */
+const QZ_TABS={tf:'صح / غلط',mc:'اختيار من متعدد',es:'مقالي'};
+const QZstate={k:null,t:'tf',pick:{}};
+
+function qzHTML(k){
+ return '<div class="cu-sec qz-sec" id="qbank">'+
+  '<h3>📝 أسئلة الدرس</h3>'+
+  '<p class="qz-intro">خمسة أسئلة صح/غلط، وخمسة اختيار من متعدد، وخمسة مقالية. وفي كل درس — ما عدا الأول — أسئلة مراجعة على الدرس السابق. اضغط على الإجابة لتعرف الصواب فورًا، والمقالي اعرض إجابته النموذجية بعد المحاولة.</p>'+
+  '<div class="qz-tabs">'+
+   Object.keys(QZ_TABS).map(function(t){return '<button type="button" data-t="'+t+'" onclick="qzTab(\''+t+'\')">'+QZ_TABS[t]+'</button>'}).join('')+
+  '</div><div id="qzone"></div></div>';
+}
+
+function qzTab(t){QZstate.t=t;qzPaint();}
+
+function qzPick(t,i,v){
+ var b=QB[QZstate.k];if(!b)return;
+ var key=t+i;if(QZstate.pick[key]!==undefined)return;
+ QZstate.pick[key]=v;qzPaint();
+}
+
+function qzReveal(i){
+ var el=$('qza'+i);if(!el)return;
+ el.hidden=!el.hidden;
+ var b=el.previousElementSibling;
+ if(b)b.textContent=el.hidden?'اعرض الإجابة النموذجية':'إخفاء الإجابة النموذجية';
+}
+
+function qzScore(t,n){
+ if(t==='es')return '<p class="qz-note">اكتب إجابتك أولًا، ثم اعرض الإجابة النموذجية وقارن بها.</p>';
+ var arr=t==='tf'?QB[QZstate.k].tf:QB[QZstate.k].mc;
+ var done=0,right=0;
+ arr.forEach(function(q,i){var p=QZstate.pick[t+i];if(p!==undefined){done++;if(p===q.a)right++;}});
+ return '<div class="qz-score">أجبت عن '+done+' من '+n+' — الصحيح: '+right+'</div>';
+}
+
+function qzPaint(){
+ var k=QZstate.k,b=QB[k];if(!b)return;
+ var zone=$('qzone');if(!zone)return;
+ var t=QZstate.t;
+ document.querySelectorAll('#qbank .qz-tabs button').forEach(function(x){x.classList.toggle('on',x.dataset.t===t)});
+ var L=['أ','ب','ج','د'],h='';
+ if(t==='tf'){
+  h=b.tf.map(function(q,i){
+   var p=QZstate.pick['tf'+i],done=p!==undefined;
+   var ok=done&&p===q.a;
+   return '<div class="qz '+(done?(ok?'ok':'no'):'')+'">'+
+    '<div class="qz-q"><span class="qz-n">'+(i+1)+'</span> '+q.q+(q.r?' <span class="rz">مراجعة الدرس السابق</span>':'')+'</div>'+
+    '<div class="qz-opts two">'+
+     [true,false].map(function(v){return '<button type="button" '+(done?'disabled':'')+' class="'+(done&&v===q.a?'ok':'')+(done&&p===v&&p!==q.a?' no':'')+'" onclick="qzPick(\'tf\','+i+','+v+')">'+(v?'صح':'غلط')+'</button>'}).join('')+
+    '</div>'+
+    (done?'<div class="qz-fb '+(ok?'ok':'no')+'">'+(ok?'✔ إجابة صحيحة':'✖ إجابة غير صحيحة')+' — '+q.e+'</div>':'')+
+   '</div>';
+  }).join('')+qzScore('tf',b.tf.length);
+ }else if(t==='mc'){
+  h=b.mc.map(function(q,i){
+   var p=QZstate.pick['mc'+i],done=p!==undefined;
+   var ok=done&&p===q.a;
+   return '<div class="qz '+(done?(ok?'ok':'no'):'')+'">'+
+    '<div class="qz-q"><span class="qz-n">'+(i+1)+'</span> '+q.q+(q.r?' <span class="rz">مراجعة الدرس السابق</span>':'')+'</div>'+
+    '<div class="qz-opts">'+
+     q.o.map(function(o,oi){return '<button type="button" '+(done?'disabled':'')+' class="'+(done&&oi===q.a?'ok':'')+(done&&p===oi&&p!==q.a?' no':'')+'" onclick="qzPick(\'mc\','+i+','+oi+')">'+L[oi]+') '+o+'</button>'}).join('')+
+    '</div>'+
+    (done?'<div class="qz-fb '+(ok?'ok':'no')+'">'+(ok?'✔ إجابة صحيحة':'✖ الصحيح: '+L[q.a]+') '+q.o[q.a])+' — '+q.e+'</div>':'')+
+   '</div>';
+  }).join('')+qzScore('mc',b.mc.length);
+ }else{
+  h=b.es.map(function(q,i){
+   return '<div class="qz">'+
+    '<div class="qz-q"><span class="qz-n">'+(i+1)+'</span> '+q.q+(q.r?' <span class="rz">مراجعة الدرس السابق</span>':'')+'</div>'+
+    '<button type="button" class="qz-reveal" onclick="qzReveal('+i+')">اعرض الإجابة النموذجية</button>'+
+    '<div class="qz-ans" id="qza'+i+'" hidden><b>الإجابة النموذجية:</b> '+q.a+'</div>'+
+   '</div>';
+  }).join('')+qzScore('es',b.es.length);
+ }
+ zone.innerHTML=h;
+}
+
+(function(){
+ var base=window.cuShow;
+ window.cuShow=function(k){
+  base(k);
+  var L=CURR.find(function(x){return x.k==k});
+  if(!L||!QB[k])return;
+  QZstate.k=k;QZstate.t='tf';QZstate.pick={};
+  var body=$('cubody');
+  if(body&&!$('qbank'))body.insertAdjacentHTML('beforeend',qzHTML(k));
+  var head=$('cuhead');
+  if(head&&!head.querySelector('.qz-jump')){
+   head.insertAdjacentHTML('beforeend','<button class="cu-demo qz-jump" onclick="document.getElementById(\'qbank\').scrollIntoView({behavior:\'smooth\'})">📝 أسئلة الدرس (١٥ سؤالًا)</button>');
+  }
+  qzPaint();
+ };
+})();
+
 </script></body></html>
